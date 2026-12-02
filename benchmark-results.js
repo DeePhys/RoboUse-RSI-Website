@@ -358,6 +358,11 @@
     const labelStr = meta.labels.join(' · ');
     noteEl.textContent = slice.note ||
       `${benchmark.name} ${labelStr} evaluation is queued under the unified RoboUse-RSI protocol.`;
+    if (slice.evidenceUrl) {
+      const sourceLink = el('a', '', 'Evaluation details and source versions (JSON)');
+      sourceLink.href = slice.evidenceUrl;
+      noteEl.append(' ', sourceLink);
+    }
     renderTaskBreakdown(slice);
   }
 
@@ -558,7 +563,7 @@
     });
   });
 
-  fetch(new URL('./benchmark-results.json?v=10', document.baseURI))
+  fetch(new URL('./benchmark-results.json?v=11', document.baseURI))
     .then(response => {
       if (!response.ok) throw new Error('Results unavailable');
       return response.json();

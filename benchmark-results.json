@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026.12.01",
+  "updatedAt": "2026.12.02",
   "methods": [
     {
       "id": "robo_probe",
@@ -544,11 +544,19 @@
       ],
       "slices": {
         "libero_10|swap": {
-          "note": "Task-averaged success rates (%) across 10 LIBERO-PRO (LIBERO-10 · Swap) long-horizon tasks (25 runs/task) under the unified RoboUse-RSI protocol.",
+          "note": "Task-averaged success rates (%) across 10 LIBERO-PRO (LIBERO-10 · Swap) tasks, with 25 runs/task. PyRUA-Lean (161/250) and HexaShell (171/250) use gpt-6-astra / high, seeds 0–24, 40 turns and 7,200 s per episode. Their official step limits are 10,000 and 520 (+10 settling), respectively; this is not an equal-step-budget comparison. Native simulator verdicts determine success; 14 PyRUA-Lean infrastructure attempts are excluded.",
           "results": [
             {
               "methodId": "robo_probe",
               "successRate": 0.16
+            },
+            {
+              "methodId": "pyrua_lean",
+              "successRate": 0.644
+            },
+            {
+              "methodId": "hexa_shell",
+              "successRate": 0.684
             }
           ],
           "tasks": [
@@ -556,73 +564,94 @@
               "id": "T063",
               "name": "Put alphabet soup and tomato sauce in basket",
               "values": {
-                "robo_probe": 0.28
+                "robo_probe": 0.28,
+                "pyrua_lean": 1.0,
+                "hexa_shell": 0.84
               }
             },
             {
               "id": "T064",
               "name": "Put cream cheese box and butter in basket",
               "values": {
-                "robo_probe": 0.4
+                "robo_probe": 0.4,
+                "pyrua_lean": 0.96,
+                "hexa_shell": 0.96
               }
             },
             {
               "id": "T065",
               "name": "Turn on stove and put moka pot on it",
               "values": {
-                "robo_probe": 0.32
+                "robo_probe": 0.32,
+                "pyrua_lean": 0.92,
+                "hexa_shell": 1.0
               }
             },
             {
               "id": "T066",
               "name": "Put black bowl in bottom drawer and close it",
               "values": {
-                "robo_probe": 0.16
+                "robo_probe": 0.16,
+                "pyrua_lean": 0.92,
+                "hexa_shell": 0.52
               }
             },
             {
               "id": "T067",
               "name": "Put white mug on left plate and yellow-white mug on right plate",
               "values": {
-                "robo_probe": 0.04
+                "robo_probe": 0.04,
+                "pyrua_lean": 0.16,
+                "hexa_shell": 1.0
               }
             },
             {
               "id": "T068",
               "name": "Place book in back compartment of caddy",
               "values": {
-                "robo_probe": 0.0
+                "robo_probe": 0.0,
+                "pyrua_lean": 0.52,
+                "hexa_shell": 0.96
               }
             },
             {
               "id": "T069",
               "name": "Put white mug on plate and chocolate pudding to the right",
               "values": {
-                "robo_probe": 0.08
+                "robo_probe": 0.08,
+                "pyrua_lean": 0.08,
+                "hexa_shell": 0.8
               }
             },
             {
               "id": "T070",
               "name": "Put alphabet soup and cream cheese box in basket",
               "values": {
-                "robo_probe": 0.16
+                "robo_probe": 0.16,
+                "pyrua_lean": 1.0,
+                "hexa_shell": 0.24
               }
             },
             {
               "id": "T071",
               "name": "Put both moka pots on stove",
               "values": {
-                "robo_probe": 0.16
+                "robo_probe": 0.16,
+                "pyrua_lean": 0.72,
+                "hexa_shell": 0.52
               }
             },
             {
               "id": "T072",
               "name": "Put yellow-white mug in microwave and close it",
               "values": {
-                "robo_probe": 0.0
+                "robo_probe": 0.0,
+                "pyrua_lean": 0.16,
+                "hexa_shell": 0.0
               }
             }
-          ]
+          ],
+          "evidenceUrl": "./data/libero-10-swap-baselines-2026-12-02.json"
         }
       }
     },
