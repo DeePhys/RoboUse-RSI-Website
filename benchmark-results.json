@@ -554,7 +554,7 @@
       ],
       "slices": {
         "libero_10|swap": {
-          "note": "10 LIBERO-PRO (LIBERO-10 · Swap) tasks, 25 episodes/task, gpt-6-astra / high. HexaShell + Skills: 248/250 (99.2%) on held-out states 20–44; the official comparison subset, states 20–29, scores 98/100 versus the upstream 94/100. HexaShell without Skills retains 171/250 (68.4%) and PyRUA-Lean 161/250 (64.4%), both on states 0–24, so their full means are not paired with the Skills run. All use 40 turns and 7,200 s; HexaShell allows 520 control steps (+10 settling), PyRUA-Lean 10,000. Native verdicts determine success; 14 earlier PyRUA-Lean infrastructure attempts are excluded.",
+          "note": "10 LIBERO-PRO (LIBERO-10 · Swap) tasks, 25 episodes/task. HexaShell + Skills: 248/250 (99.2%) on held-out states 20–44; the official comparison subset, states 20–29, scores 98/100 versus the upstream 94/100. HexaShell without Skills retains 171/250 (68.4%) and PyRUA-Lean 161/250 (64.4%), both on states 0–24, so their full means are not paired with the Skills run. The HexaShell and PyRUA-Lean runs use gpt-6-astra / high, 40 turns, and 7,200 s; HexaShell allows 520 control steps (+10 settling), PyRUA-Lean 10,000. Native verdicts determine success; 14 earlier PyRUA-Lean infrastructure attempts are excluded. Spotter scored 41/250 (16.4%) on states 0–24 using Pi0.5 with GPT-6.2-sol / xhigh and a 520-control-step budget.",
           "results": [
             {
               "methodId": "robo_probe",
@@ -571,6 +571,10 @@
             {
               "methodId": "hexa_shell_skills",
               "successRate": 0.992
+            },
+            {
+              "methodId": "spotter",
+              "successRate": 0.164
             }
           ],
           "tasks": [
@@ -581,7 +585,8 @@
                 "robo_probe": 0.28,
                 "pyrua_lean": 1.0,
                 "hexa_shell": 0.84,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.0
               }
             },
             {
@@ -591,7 +596,8 @@
                 "robo_probe": 0.4,
                 "pyrua_lean": 0.96,
                 "hexa_shell": 0.96,
-                "hexa_shell_skills": 0.96
+                "hexa_shell_skills": 0.96,
+                "spotter": 0.28
               }
             },
             {
@@ -601,7 +607,8 @@
                 "robo_probe": 0.32,
                 "pyrua_lean": 0.92,
                 "hexa_shell": 1.0,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.0
               }
             },
             {
@@ -611,7 +618,8 @@
                 "robo_probe": 0.16,
                 "pyrua_lean": 0.92,
                 "hexa_shell": 0.52,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.0
               }
             },
             {
@@ -621,7 +629,8 @@
                 "robo_probe": 0.04,
                 "pyrua_lean": 0.16,
                 "hexa_shell": 1.0,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.84
               }
             },
             {
@@ -631,7 +640,8 @@
                 "robo_probe": 0.0,
                 "pyrua_lean": 0.52,
                 "hexa_shell": 0.96,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.2
               }
             },
             {
@@ -641,7 +651,8 @@
                 "robo_probe": 0.08,
                 "pyrua_lean": 0.08,
                 "hexa_shell": 0.8,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.16
               }
             },
             {
@@ -651,7 +662,8 @@
                 "robo_probe": 0.16,
                 "pyrua_lean": 1.0,
                 "hexa_shell": 0.24,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.16
               }
             },
             {
@@ -661,7 +673,8 @@
                 "robo_probe": 0.16,
                 "pyrua_lean": 0.72,
                 "hexa_shell": 0.52,
-                "hexa_shell_skills": 1.0
+                "hexa_shell_skills": 1.0,
+                "spotter": 0.0
               }
             },
             {
@@ -671,7 +684,8 @@
                 "robo_probe": 0.0,
                 "pyrua_lean": 0.16,
                 "hexa_shell": 0.0,
-                "hexa_shell_skills": 0.96
+                "hexa_shell_skills": 0.96,
+                "spotter": 0.0
               }
             }
           ],

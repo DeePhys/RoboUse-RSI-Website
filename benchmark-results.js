@@ -563,7 +563,7 @@
     });
   });
 
-  fetch(new URL('./benchmark-results.json?v=11', document.baseURI))
+  fetch(new URL('./benchmark-results.json?v=12', document.baseURI))
     .then(response => {
       if (!response.ok) throw new Error('Results unavailable');
       return response.json();
