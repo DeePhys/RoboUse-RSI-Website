@@ -495,7 +495,7 @@
       return tr;
     }));
 
-    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. Select an active benchmark tab above to inspect per-task breakdowns.';
+    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. HexaShell Preview, standard without Skills, and standard + Skills are separate rows. The Skills RoboCasa score is an upstream paper result. Select a benchmark above for protocols and per-task counts.';
     if (tasksBox) tasksBox.hidden = true;
   }
 
