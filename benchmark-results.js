@@ -200,19 +200,30 @@
     return el('span', cls, String(rank));
   }
 
+  function makeMethodLabel(method) {
+    const label = el('span', 'method-label');
+    label.append(el('span', '', method.name));
+    if (method.variantLabel) {
+      label.append(' ', el('sub', 'method-variant', method.variantLabel));
+    }
+    return label;
+  }
+
   function makeMethodCell(method, isPending = false) {
     const th = document.createElement('th');
     th.scope = 'row';
     th.className = 'col-method';
     if (isPending) {
-      th.append(el('span', 'method-pending', method.name));
+      const pending = el('span', 'method-pending');
+      pending.append(makeMethodLabel(method));
+      th.append(pending);
       return th;
     }
     const link = document.createElement('a');
     link.href = method.url;
     link.target = '_blank';
     link.rel = 'noopener';
-    link.textContent = method.name;
+    link.append(makeMethodLabel(method));
     th.append(link);
     return th;
   }
@@ -387,7 +398,10 @@
     const hrow = document.createElement('tr');
     hrow.append(el('th', 'task-col-name', 'Task'));
     for (const m of activeMethods) {
-      hrow.append(el('th', 'task-col-val', m.name));
+      const th = el('th', 'task-col-val');
+      th.scope = 'col';
+      th.append(makeMethodLabel(m));
+      hrow.append(th);
     }
     thead.append(hrow);
 
@@ -563,7 +577,7 @@
     });
   });
 
-  fetch(new URL('./benchmark-results.json?v=11', document.baseURI))
+  fetch(new URL('./benchmark-results.json?v=12', document.baseURI))
     .then(response => {
       if (!response.ok) throw new Error('Results unavailable');
       return response.json();

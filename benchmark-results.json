@@ -19,17 +19,20 @@
     },
     {
       "id": "hexa_shell_preview",
-      "name": "HexaShell Preview",
+      "name": "HexaShell",
+      "variantLabel": "preview",
       "url": "https://github.com/HexaFuture/HexaShell/tree/v1.0"
     },
     {
       "id": "hexa_shell",
-      "name": "HexaShell (Standard)",
+      "name": "HexaShell",
+      "variantLabel": "w/o skills",
       "url": "https://github.com/HexaFuture/HexaShell"
     },
     {
       "id": "hexa_shell_skills",
-      "name": "HexaShell + Skills",
+      "name": "HexaShell",
+      "variantLabel": "w/ skills",
       "url": "https://github.com/HexaFuture/HexaShell/tree/0a2099b227019e15fe2f86cce88aeb0d0d31abe0/skills"
     },
     {
