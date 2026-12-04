@@ -60,6 +60,9 @@
     {
       "id": "robodojo",
       "name": "RoboDojo",
+      "notApplicableMethods": {
+        "hexa_shell_skills": "Task-specific Skills are not allowed by the RoboDojo agent-track protocol, and the official HexaShell RoboDojo Skills are not published."
+      },
       "overviewSubLabel": "Generalization · Random",
       "runsPerTask": 25,
       "defaultFilters": {
@@ -118,7 +121,7 @@
       ],
       "slices": {
         "generalization|random": {
-          "note": "Task-averaged success rates (%) across 12 RoboDojo Generalization (Random) tasks. HexaShell Preview retains the historical task-tool result (78/300, 26.0%); the standard official-runtime rerun is in progress and will be reported separately.",
+          "note": "Task-averaged success rates (%) across 12 RoboDojo Generalization (Random) tasks. HexaShell Preview retains the historical task-tool result (78/300, 26.0%); the standard official-runtime rerun without Skills is in progress and will be reported separately. HexaShell with Skills is N/A: the agent-track protocol excludes task-specific guidance, and the official RoboDojo Skills are not published.",
           "results": [
             {
               "methodId": "harness_vla",

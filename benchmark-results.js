@@ -228,12 +228,13 @@
     return th;
   }
 
-  function makeSrCell(sr) {
+  function makeSrCell(sr, notApplicableReason = null) {
     const td = document.createElement('td');
     td.className = 'col-sr';
     if (sr == null) {
-      td.setAttribute('aria-label', 'Not reported');
-      td.append(el('span', 'cell-empty', '—'));
+      td.setAttribute('aria-label', notApplicableReason ? `Not applicable: ${notApplicableReason}` : 'Not reported');
+      if (notApplicableReason) td.title = notApplicableReason;
+      td.append(el('span', 'cell-empty', notApplicableReason ? 'N/A' : '—'));
       return td;
     }
     const pct = pctNum(sr);
@@ -362,7 +363,7 @@
 
       const rankTd = el('td', 'col-rank');
       rankTd.append(makeRankBadge(rank));
-      tr.append(rankTd, makeMethodCell(method, !r), makeSrCell(r?.successRate ?? null));
+      tr.append(rankTd, makeMethodCell(method, !r), makeSrCell(r?.successRate ?? null, benchmark.notApplicableMethods?.[method.id]));
       return tr;
     }));
 
@@ -500,7 +501,7 @@
       for (const b of catalog.benchmarks) {
         const r = benchMaps.get(b.id)?.get(method.id);
         if (r) anyReported = true;
-        const td = makeSrCell(r?.successRate ?? null);
+        const td = makeSrCell(r?.successRate ?? null, b.notApplicableMethods?.[method.id]);
         td.classList.add('col-bench');
         cells.push(td);
       }
@@ -509,7 +510,7 @@
       return tr;
     }));
 
-    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. HexaShell Preview, standard without Skills, and standard + Skills are separate rows. The Skills RoboCasa score is an upstream paper result. Select a benchmark above for protocols and per-task counts.';
+    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. HexaShell Preview, standard without Skills, and standard + Skills are separate rows. N/A means the setting does not apply under that benchmark protocol. The Skills RoboCasa score is an upstream paper result. Select a benchmark above for protocols and per-task counts.';
     if (tasksBox) tasksBox.hidden = true;
   }
 
@@ -577,7 +578,7 @@
     });
   });
 
-  fetch(new URL('./benchmark-results.json?v=13', document.baseURI))
+  fetch(new URL('./benchmark-results.json?v=14', document.baseURI))
     .then(response => {
       if (!response.ok) throw new Error('Results unavailable');
       return response.json();
