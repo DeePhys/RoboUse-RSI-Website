@@ -1,0 +1,4143 @@
+{
+  "schemaVersion": 1,
+  "methodId": "hexa_shell",
+  "method": "HexaShell",
+  "benchmarkId": "robocasa",
+  "skillsEnabled": false,
+  "model": "gpt-6-astra",
+  "reasoningEffort": "high",
+  "completed": 400,
+  "successes": 167,
+  "successRate": 0.4175,
+  "runsPerTask": 25,
+  "source": {
+    "repository": "https://github.com/HexaFuture/HexaShell",
+    "latestCommit": "761ad63a0a798a090ec1dd6ecd58ba64def9ffb9",
+    "measuredCommit": "761ad63a0a798a090ec1dd6ecd58ba64def9ffb9"
+  },
+  "archiveSha256": "58b7154eb0e4719df5e22999f751b1e92df8249947d3ea80eb14ef68b2e42b85",
+  "sourceVerifiedUnchanged": true,
+  "nativePolicyFailuresRetained": true,
+  "infrastructureAttemptsExcluded": 0,
+  "perTaskResults": [
+    {
+      "task": "DeliverStraw",
+      "completed": 25,
+      "successes": 14
+    },
+    {
+      "task": "GetToastedBread",
+      "completed": 25,
+      "successes": 16
+    },
+    {
+      "task": "KettleBoiling",
+      "completed": 25,
+      "successes": 22
+    },
+    {
+      "task": "LoadDishwasher",
+      "completed": 25,
+      "successes": 3
+    },
+    {
+      "task": "PackIdenticalLunches",
+      "completed": 25,
+      "successes": 2
+    },
+    {
+      "task": "PreSoakPan",
+      "completed": 25,
+      "successes": 3
+    },
+    {
+      "task": "PrepareCoffee",
+      "completed": 25,
+      "successes": 15
+    },
+    {
+      "task": "RinseSinkBasin",
+      "completed": 25,
+      "successes": 6
+    },
+    {
+      "task": "ScrubCuttingBoard",
+      "completed": 25,
+      "successes": 2
+    },
+    {
+      "task": "SearingMeat",
+      "completed": 25,
+      "successes": 19
+    },
+    {
+      "task": "SetUpCuttingStation",
+      "completed": 25,
+      "successes": 16
+    },
+    {
+      "task": "StackBowlsCabinet",
+      "completed": 25,
+      "successes": 14
+    },
+    {
+      "task": "SteamInMicrowave",
+      "completed": 25,
+      "successes": 6
+    },
+    {
+      "task": "StirVegetables",
+      "completed": 25,
+      "successes": 14
+    },
+    {
+      "task": "StoreLeftoversInBowl",
+      "completed": 25,
+      "successes": 14
+    },
+    {
+      "task": "WashLettuce",
+      "completed": 25,
+      "successes": 1
+    }
+  ],
+  "nativeCases": [
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 20,
+      "success": false,
+      "sha256": "e31e72d38eeffe742da0a7af61f58cc3279e63382e4baefe1569ccccc5af5ef9",
+      "step_limit": 2550,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 21,
+      "success": true,
+      "sha256": "bd4478b91c74202f1cb61e06049bd79fcf9efaf1f0c34972cacee3a90665be90",
+      "step_limit": 2550,
+      "layout_id": 15,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 22,
+      "success": true,
+      "sha256": "0f15cdeb51d28e6f3e07f1c7730314d5a47825d063cfae0d2fad6aa26d27fc2e",
+      "step_limit": 2550,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 23,
+      "success": true,
+      "sha256": "f0865f5adb51cbecd45e629c82d84b7cfdb20cd27f3074ede5bf754ac3823bc8",
+      "step_limit": 2550,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 24,
+      "success": false,
+      "sha256": "144bf58b0106a359d679ebbe40a8a6de4d6ba956cb269ed9e5be59f115540f04",
+      "step_limit": 2550,
+      "layout_id": 14,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 25,
+      "success": true,
+      "sha256": "bcc7559a7d4e026fa4584b9029d9d6bed78bd2f473c538f71846e0262bdbe21b",
+      "step_limit": 2550,
+      "layout_id": 14,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 26,
+      "success": true,
+      "sha256": "40074add1a44f9aece807fd4a0c1ac2472c4a2aa44323fb7c6885eb3831a79b3",
+      "step_limit": 2550,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 27,
+      "success": false,
+      "sha256": "474461372614c10963d7b92e86d346b145ff13c8f9cd32f8b878ffb4767bbe97",
+      "step_limit": 2550,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 28,
+      "success": false,
+      "sha256": "eb43c938141fd0db64dbddb0a905cf6db3896147653c976aeef1f05110adfef0",
+      "step_limit": 2550,
+      "layout_id": 21,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 29,
+      "success": true,
+      "sha256": "3aedddf21d91bf1fab0709cf7a42d27bc471665967b5c4846b995e9306002291",
+      "step_limit": 2550,
+      "layout_id": 21,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 30,
+      "success": false,
+      "sha256": "39e3c0497cb9ca330e84bb0be486abcf390925978ade294da25db9affaa9c428",
+      "step_limit": 2550,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 31,
+      "success": true,
+      "sha256": "ac8c2cd9b94d2c56fcd7300653c1d22d4d49a763f70c157def7d8b12e43b0777",
+      "step_limit": 2550,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 32,
+      "success": false,
+      "sha256": "25fd141e8ad34df02facf08a30f2449dc58ddd7e40908dd4913ae94f13659151",
+      "step_limit": 2550,
+      "layout_id": 46,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 33,
+      "success": true,
+      "sha256": "d4ed8a66368a20710362aad8de601e63daa45fd89d641ee0470fc64ae5c47b99",
+      "step_limit": 2550,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 34,
+      "success": true,
+      "sha256": "d6db1d25a529be7deeea6d2430debfff50ac20bc32826992d6d7bac93c3f22a1",
+      "step_limit": 2550,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 35,
+      "success": true,
+      "sha256": "b2100b6ecca1fb2190996cc82fd76f64ec84f5d89f86ba1020363525f7378927",
+      "step_limit": 2550,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 36,
+      "success": false,
+      "sha256": "9711f2e4f314a805b721ef46f53f1647c250f6c5db2611ad598982625793febd",
+      "step_limit": 2550,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 37,
+      "success": true,
+      "sha256": "9a11ebbb140d98533c2619a5472feac36c2bc2ac20f6c05cd9412e0f784cefe7",
+      "step_limit": 2550,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 38,
+      "success": true,
+      "sha256": "b74568bda10153f80a8b196763aa682f1333277335e08b8d21a59b722986fa9d",
+      "step_limit": 2550,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 39,
+      "success": false,
+      "sha256": "91c2dfeeed4edf26153b72f490aa45226e2ef01e1e14cbe3d73b13cc8fa3500f",
+      "step_limit": 2550,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 40,
+      "success": false,
+      "sha256": "3d37c6c738279ca4eab09f238d8c562cd79f859acea74f746cc8a7751c7f2bb1",
+      "step_limit": 2550,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 41,
+      "success": true,
+      "sha256": "9cc6e47c938205b7efef09274a84a9d954d04e639ce55468b78fc3040a481b6a",
+      "step_limit": 2550,
+      "layout_id": 44,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 42,
+      "success": false,
+      "sha256": "380c5cd871e4e952b29873b3c5410acd2f9f128c6cc11516548feb6f7fdf12d4",
+      "step_limit": 2550,
+      "layout_id": 44,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 43,
+      "success": true,
+      "sha256": "d5fee8227f8fa3e382aa5a07802c8714fdb93dec59cdac69790e10c145f35101",
+      "step_limit": 2550,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "DeliverStraw",
+      "seed": 44,
+      "success": false,
+      "sha256": "61fe16950e2dc40f349e1860c980b61bfdad962d7a05cee179ff33d02c404699",
+      "step_limit": 2550,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 20,
+      "success": true,
+      "sha256": "c825fedf7a67d09cb509dca6cce885dbbe5b76140477519d740f05c781004405",
+      "step_limit": 3000,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 21,
+      "success": true,
+      "sha256": "8b5e6fc6b038af5b2274150cdc65f4c82bd5f5e58158e91b91d3697279633741",
+      "step_limit": 3000,
+      "layout_id": 15,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 22,
+      "success": false,
+      "sha256": "ad7f967f306cb17874b33c9ae67558d5b907e040a5a674c34d7ad50d24e16292",
+      "step_limit": 3000,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 23,
+      "success": true,
+      "sha256": "566291ca8d0c9713fd89f452d74d02e947ee9e9d7037047ef5eda5dfda5324e0",
+      "step_limit": 3000,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 24,
+      "success": false,
+      "sha256": "6effe62a2ff444a1a97d8da8ce43e8b95fbb5cc5caa312dab88b9271dcf56a8c",
+      "step_limit": 3000,
+      "layout_id": 14,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 25,
+      "success": true,
+      "sha256": "3ea6ebe00082fea1c570250112e28463d52fda707510d89f7194c165b9f5a881",
+      "step_limit": 3000,
+      "layout_id": 14,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 26,
+      "success": true,
+      "sha256": "bb1737b066fa7c5dc76820a969733e86b323cae3c368f101bdd69541754d9f45",
+      "step_limit": 3000,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 27,
+      "success": true,
+      "sha256": "9cadfdeb404904dd3ef8481f4c4552b915458f18608436885d02aacc8a344e9c",
+      "step_limit": 3000,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 28,
+      "success": true,
+      "sha256": "af8c336e36c6d06082a90461f8fe9794a5e9a4fbcb46bce4d309fd04bdea7bba",
+      "step_limit": 3000,
+      "layout_id": 21,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 29,
+      "success": true,
+      "sha256": "5b893b2c1b62c70dd69946d3bc936d4419acf090aa2bce470faae765e8beb334",
+      "step_limit": 3000,
+      "layout_id": 21,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 30,
+      "success": true,
+      "sha256": "3edcfe3d9b236e752b7a240fb273b20f3ca3459ef117f7bdac33734ae80a4553",
+      "step_limit": 3000,
+      "layout_id": 46,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 31,
+      "success": false,
+      "sha256": "f7ce99e1f0472aa1abdb5f64afdfe2b032049711aa37f6e16e4cf06509121989",
+      "step_limit": 3000,
+      "layout_id": 46,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 32,
+      "success": false,
+      "sha256": "c2502cd05336d560f35a935f70ece9a36e74e8a9a934462d3a6d24d271dcae60",
+      "step_limit": 3000,
+      "layout_id": 46,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 33,
+      "success": false,
+      "sha256": "99b8f83d071292f0b4f0cb0a9b1ea12d131b86df32c846910149eae0f6a22b78",
+      "step_limit": 3000,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 34,
+      "success": true,
+      "sha256": "03c0e8bc9b462015b6f1bd9e0937ed4e5671020b90f6137ee867910798063afa",
+      "step_limit": 3000,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 35,
+      "success": true,
+      "sha256": "ad2f35fd6466d8ae040fdf5bd43012bbd6288d6fda73ab941624765a60074016",
+      "step_limit": 3000,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 36,
+      "success": false,
+      "sha256": "161061304b276264f5fe5756245eb61db8206737a89b08d38826f4ce42c2407b",
+      "step_limit": 3000,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 37,
+      "success": true,
+      "sha256": "3e049b8f15e342ac4314f218ae9ec87e04d92f146981ad14a2092a45955b8822",
+      "step_limit": 3000,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 38,
+      "success": true,
+      "sha256": "6534ced7fa8dc27e6723e07fed322eacf2a1272363dd527c953a40ef333eaa21",
+      "step_limit": 3000,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 39,
+      "success": true,
+      "sha256": "f57081a31c769613cae46ebd9211930e5ec0130c00e78684f21cce1902e27702",
+      "step_limit": 3000,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 40,
+      "success": false,
+      "sha256": "a95856276b77aabf290580f80fc0bf7e9b0a7881811245473dabfc8f10891c29",
+      "step_limit": 3000,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 41,
+      "success": true,
+      "sha256": "a436f448ef8fac3f944a22ed376aa622b2ddde71373188e4616211b6a9cde27a",
+      "step_limit": 3000,
+      "layout_id": 44,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 42,
+      "success": true,
+      "sha256": "6b3dcdc0fa6ff4a2dc2c9dc80824df2004962f5b68050773d057df891caa285c",
+      "step_limit": 3000,
+      "layout_id": 44,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 43,
+      "success": false,
+      "sha256": "d7d15f18e90f5951eb8bcd59ce680647a139c60d9533e6e8ddd7aca38c1af003",
+      "step_limit": 3000,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "GetToastedBread",
+      "seed": 44,
+      "success": false,
+      "sha256": "4d4a89baf07dc5b1db9d706c90d68b6c72c319043a2037c4ccf17b24487d2a2d",
+      "step_limit": 3000,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 20,
+      "success": true,
+      "sha256": "08eff8cb3511e843d4213ef21ea4318ebddffe4f10b68336733343920cfa41dd",
+      "step_limit": 1500,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 21,
+      "success": true,
+      "sha256": "aa63725fc5fc802109ef89879c1c4276c409727ebc2442792b118d52199b310e",
+      "step_limit": 1500,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 22,
+      "success": true,
+      "sha256": "e80ff272951abac4cd84064bc9b0db1a833fb1cad078a5f6044653161bbfa9d0",
+      "step_limit": 1500,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 23,
+      "success": true,
+      "sha256": "3c6c5e697e06fbccd08c316e148ae83a7e86238e612544e1423081d62f621768",
+      "step_limit": 1500,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 24,
+      "success": true,
+      "sha256": "a5d693a055bf6325909089de3741f915a357fafc18c0d3aa2f4a3fa04c3b5ecc",
+      "step_limit": 1500,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 25,
+      "success": true,
+      "sha256": "b1fd5b976ae58d09b0d61d8eb74c6e95fc79552404dd4d7eec7da4709a8a6870",
+      "step_limit": 1500,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 26,
+      "success": true,
+      "sha256": "5088c791a05ab57c075bc964ca1944e865b7eac391b2cf27fab3c311e5837d59",
+      "step_limit": 1500,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 27,
+      "success": true,
+      "sha256": "6c1afccaa457786e9d884b5a0e5791f17611d727535de680467c514014c23a62",
+      "step_limit": 1500,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 28,
+      "success": true,
+      "sha256": "68f7e4e65299d3b7b7865945811d797d015a24e39a0b84b213cfcc8ff8eae947",
+      "step_limit": 1500,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 29,
+      "success": true,
+      "sha256": "f080fb6583e112c514e32a4095ef4f80c4123aa390f0cd7fd92bd458ea2dc9ec",
+      "step_limit": 1500,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 30,
+      "success": true,
+      "sha256": "91d932c8b57e496bd62db92ee262fe1df0a1ed70888d2874fa556572c52b2ecd",
+      "step_limit": 1500,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 31,
+      "success": true,
+      "sha256": "1609702f477d4387714b0217ac2dc61f10ff2cc0ef39be735bba8bd0167796ec",
+      "step_limit": 1500,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 32,
+      "success": true,
+      "sha256": "4011ac149ac72e805747e62daaf886cc58e6b7aaf3007322f7b25a58dc29f263",
+      "step_limit": 1500,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 33,
+      "success": false,
+      "sha256": "0e08687c7d7c55ca1e0e27f63a274b5f5c2da99936fcba11c6d5980502c11b7d",
+      "step_limit": 1500,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 34,
+      "success": false,
+      "sha256": "10f8277c826abf5e0c925fb29d766baff331a7fba2bce7f6e0e10bc458ac446f",
+      "step_limit": 1500,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 35,
+      "success": true,
+      "sha256": "c710595a29bb05bfc399353cb88722624722a5658cc7b8c904e2990f3744c551",
+      "step_limit": 1500,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 36,
+      "success": true,
+      "sha256": "69eaee7e8456bed0060f567678f33c6563cbb2cd8d87c78930b9720aded901e7",
+      "step_limit": 1500,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 37,
+      "success": true,
+      "sha256": "cc7cf2f6db70f5573bb6fb64e5b4719fc5de86eea647386ae9bb90e47119b116",
+      "step_limit": 1500,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 38,
+      "success": false,
+      "sha256": "bea2a6746699547d1b0e40fce5bc77da919f77f24cc211467595ef03f1596403",
+      "step_limit": 1500,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 39,
+      "success": true,
+      "sha256": "178bf37f6c9a88671a7e186d4ef8287cf88a27633559764e4ec103f1ad674e53",
+      "step_limit": 1500,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 40,
+      "success": true,
+      "sha256": "4c231386af8e06fbd286feb3662d89b2710305254087e4f6c367362f9c71ddcf",
+      "step_limit": 1500,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 41,
+      "success": true,
+      "sha256": "f497281ad0ef45d2383aa10578b032f1d677af1bc5cb9fa8869f4a53736ef7ba",
+      "step_limit": 1500,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 42,
+      "success": true,
+      "sha256": "e7e6d0d195874a60229cbade2cfa02b86bd0d7bb02855e935749fff911aabdae",
+      "step_limit": 1500,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 43,
+      "success": true,
+      "sha256": "618e681f9ad61383633cc85085affcc38cd41a77c7c3e26e966bd99bb209b7d9",
+      "step_limit": 1500,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "KettleBoiling",
+      "seed": 44,
+      "success": true,
+      "sha256": "1c60fb441bf68b6276b3dc0f7a7fa94ed8a7e2c9a2693dc62587c38df705fc48",
+      "step_limit": 1500,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 20,
+      "success": false,
+      "sha256": "a6de99957eccb7388b6c9e148a9662613cbe7e0e2bf634827b3c1c80d18232ac",
+      "step_limit": 1800,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 21,
+      "success": false,
+      "sha256": "48aea0c63de0ad49613764c401dceb8ab5bd883419666b2929fd5677f895d53f",
+      "step_limit": 1800,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 22,
+      "success": false,
+      "sha256": "d6a3fffea3da4676af6f3d15a76bcbbbbcf7fdbd4a02f514d32ddbbaef76cc66",
+      "step_limit": 1800,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 23,
+      "success": true,
+      "sha256": "ad89020b818864ad4bc18962072d5f696b60b544cde91b2ccdf518f27d5a9fff",
+      "step_limit": 1800,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 24,
+      "success": false,
+      "sha256": "de3445aa6ca7a650b06d7b6304ab9848a7d03d7fa831e177b4ee8de322f12b23",
+      "step_limit": 1800,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 25,
+      "success": false,
+      "sha256": "ff93532ec36766bb150dc76e8a8758224a18076a331d536200c0ad7c851936a6",
+      "step_limit": 1800,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 26,
+      "success": false,
+      "sha256": "16c85ba58a71461875c7069e930fc06ad53be16896ac106de17c8870ae681223",
+      "step_limit": 1800,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 27,
+      "success": false,
+      "sha256": "88926e3319688ff06d200906509b3a501ab8e8da7d6560a7fa84201eeac03cdb",
+      "step_limit": 1800,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 28,
+      "success": true,
+      "sha256": "c85f8f6ad1503e996a1b28ae368f6c246c50aecf77a2ebead0a66df66381f2c6",
+      "step_limit": 1800,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 29,
+      "success": false,
+      "sha256": "ffe68114f91b3ba6b303cbfe55d5877ce356befc07413938a5575d511e49ac46",
+      "step_limit": 1800,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 30,
+      "success": false,
+      "sha256": "8ddcd3a1d5562b4694b687a5bf8d7c8813f705c2d87dbfc728addc08c0a181c6",
+      "step_limit": 1800,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 31,
+      "success": false,
+      "sha256": "bbde8978c54957d9099eab77a94830e39d037bf3ef8d73290fc38fb33af9e0e0",
+      "step_limit": 1800,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 32,
+      "success": false,
+      "sha256": "1f6f005a7d1546cebf7a025e8ef9b8769b30920e316b38542fa41529b6cbf77f",
+      "step_limit": 1800,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 33,
+      "success": false,
+      "sha256": "3ecce1a6d2ba9e9a8c84786187a180c65492e5f861c3fb81c020793f4b3d11a7",
+      "step_limit": 1800,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 34,
+      "success": true,
+      "sha256": "622d0fa280c5983064585bf32c1d81a029a8f7c1025d2bc4cc0430a2d8e42aa9",
+      "step_limit": 1800,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 35,
+      "success": false,
+      "sha256": "3384ac28e34365a031b53ef78c10d510103c702163028b79d7cea719799c2d97",
+      "step_limit": 1800,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 36,
+      "success": false,
+      "sha256": "2d9a9b995286add508dba25f292dbc05f127cba604a838489885dcad54e9c3d8",
+      "step_limit": 1800,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 37,
+      "success": false,
+      "sha256": "e45039fe6377efe4153f04312f3e42bddbb224bb6c8b54d8942fbe90cff5321b",
+      "step_limit": 1800,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 38,
+      "success": false,
+      "sha256": "4db768f3e72c819dfb67236b00c10eb4b52773eb9459bd8f2dd0db1ea6c1b435",
+      "step_limit": 1800,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 39,
+      "success": false,
+      "sha256": "1f99951942303b2eca6d00ecdb51e3e6eada8e2cd1f5aa1affeda40fcec29c88",
+      "step_limit": 1800,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 40,
+      "success": false,
+      "sha256": "677b317b3bc042da939a39ddfd130a7cf240b2395caa81d205339fa1ae1451d5",
+      "step_limit": 1800,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 41,
+      "success": false,
+      "sha256": "f4de4f85969ef90eba4eef262be6be90bca620fd8db4e7c0ec59d4a859e3ce82",
+      "step_limit": 1800,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 42,
+      "success": false,
+      "sha256": "7f3f8c211d5ba8c3485e992186758ba68d3bacecdbb459eca190673da11890b1",
+      "step_limit": 1800,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 43,
+      "success": false,
+      "sha256": "480d8527f38dffac6437b90cb63d3fdcc549bf5ea84893179a434881a8eb854d",
+      "step_limit": 1800,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "LoadDishwasher",
+      "seed": 44,
+      "success": false,
+      "sha256": "dccb8c8fe42ebe1dc21a438265849150ed58a8d3d5e9877f461979117a1a3397",
+      "step_limit": 1800,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 20,
+      "success": false,
+      "sha256": "b586572b2247af6a73bf30093c6373d741ba061f3b8fe7d37cdcb4f498ad47d2",
+      "step_limit": 3900,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 21,
+      "success": false,
+      "sha256": "6b555967c7c611c3e37513f0a199d7432d139a4104031497157610cc02977b08",
+      "step_limit": 3900,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 22,
+      "success": false,
+      "sha256": "1677fd704cda518020849ead840b112a34804de9fe6ef565e463a91493aeb8a4",
+      "step_limit": 3900,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 23,
+      "success": false,
+      "sha256": "29bc54a5da39a1ffd71d7cf9bff47a136a34baa0735b7708408df67d85a9c158",
+      "step_limit": 3900,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 24,
+      "success": false,
+      "sha256": "57e1e457731fc7edfea443453bba86942a4088a043b00de38aed324032509f9e",
+      "step_limit": 3900,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 25,
+      "success": false,
+      "sha256": "6d585f7f27c7cdcef3e0585ddaf579fba910f2e4b9ab24ec533cf186557b09e5",
+      "step_limit": 3900,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 26,
+      "success": false,
+      "sha256": "d173655d85e76fe492c8de08a8a1a96baa72a8289c5a38d359b4066f4497397a",
+      "step_limit": 3900,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 27,
+      "success": false,
+      "sha256": "1151335637892fb000002b0c3c4609365421910bd7c2193274dd5091211551d7",
+      "step_limit": 3900,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 28,
+      "success": false,
+      "sha256": "a8bf738854915d5a03b44ef6e70907e73fa47ccd08c8b8bb46d4af42e1e7c67b",
+      "step_limit": 3900,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 29,
+      "success": false,
+      "sha256": "6cd01e1db1e0d763e53333fe4bd765f5854136db1d466a23814010f87cc33045",
+      "step_limit": 3900,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 30,
+      "success": false,
+      "sha256": "9941752ba79038d46c723ab489cf13599c52d707d5d5b9a30c7983caf349c576",
+      "step_limit": 3900,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 31,
+      "success": false,
+      "sha256": "2662accd0e38d6a03cb1a1c1d259591d4ebbe0ef435d4b5d1b5e97ffab492019",
+      "step_limit": 3900,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 32,
+      "success": false,
+      "sha256": "60ef258ffc8f93c9e6d6e920faeb03be4b4c21156c4b995488dadf9404ceb21b",
+      "step_limit": 3900,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 33,
+      "success": false,
+      "sha256": "eaefb2e3e05a833fb96570530e4277719e1c2824375bca9db54c910b952afc1e",
+      "step_limit": 3900,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 34,
+      "success": false,
+      "sha256": "61b6dc0475a9ea6bacf01a47b68bf0d868580289a6856f2f1454f9e07d4e5cd9",
+      "step_limit": 3900,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 35,
+      "success": false,
+      "sha256": "0a478ab47d6bb5730d9cae98917b250f3e415e35af8607850019733e98db3d1c",
+      "step_limit": 3900,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 36,
+      "success": false,
+      "sha256": "3e3dfeb329afc960369b3bfcaafb1950168b8fa62ca4267feb9151828e1d6233",
+      "step_limit": 3900,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 37,
+      "success": true,
+      "sha256": "4d06bdfc2beb929948fa1df227c8663c767cf5422ff3b44025311e6fadf71ca2",
+      "step_limit": 3900,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 38,
+      "success": false,
+      "sha256": "b77cc9a85f7296c61cc9d690fffd70448816248bf52606a4303edee209d53c41",
+      "step_limit": 3900,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 39,
+      "success": false,
+      "sha256": "a19a99cf8160aef637143dc8f921238a7642bd0fa30a2c141e81995ab1111423",
+      "step_limit": 3900,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 40,
+      "success": false,
+      "sha256": "4c07784ddd3180601d43e352a3ba3b2c54958ce831fd5e139625f9e654567d59",
+      "step_limit": 3900,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 41,
+      "success": false,
+      "sha256": "b1925e808b0c4a6c2c19f1ffdf8b692f94a8c50525fb41de0902125b82f23618",
+      "step_limit": 3900,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 42,
+      "success": true,
+      "sha256": "67795a4684c8f196d000ec2350469b6c8acc664b910a5eba8cf68d62c61687fa",
+      "step_limit": 3900,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 43,
+      "success": false,
+      "sha256": "b404f5e8cf76cf9099500ef2de47f0dc5d5d5a4a8c8dcdcf3958fad0bef65254",
+      "step_limit": 3900,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "PackIdenticalLunches",
+      "seed": 44,
+      "success": false,
+      "sha256": "4fbcf66ebecc41b6d83e24d526ddbec9bec5f33a5e66a79a2c790352a758bf8f",
+      "step_limit": 3900,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 20,
+      "success": false,
+      "sha256": "6bbae8608b07617ec593b2331a94046021bb71562a522a497f2c8c951f388e6f",
+      "step_limit": 2400,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 21,
+      "success": false,
+      "sha256": "8463c6bb2bdc446ee6f9574626b88fd82179dc41b4457f004a27b1aeec2c1179",
+      "step_limit": 2400,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 22,
+      "success": false,
+      "sha256": "9e19efca1c008eb5b01dbadedef87bc1db009af66e6b54f7bc79709b2b69e332",
+      "step_limit": 2400,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 23,
+      "success": false,
+      "sha256": "ec960a7ae07fb475f69867722409af129ffc8ee3e4ef76703bdbd6a93e641e3f",
+      "step_limit": 2400,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 24,
+      "success": false,
+      "sha256": "57809f4aaa4e3dcc8091f1e930bd77ca77a2d07c925913c15ef43a2d21295d7a",
+      "step_limit": 2400,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 25,
+      "success": false,
+      "sha256": "814169e298c7199ec0821e0ee11d0f7f13a89e109e189cc277ce317a49d43137",
+      "step_limit": 2400,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 26,
+      "success": true,
+      "sha256": "dae7cd1d8470e065b9ab46bf0cdc3ce0772a836f6c305b37e6e9b31c359f6901",
+      "step_limit": 2400,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 27,
+      "success": false,
+      "sha256": "1fdb472ce6c0e5dd068e63549c47619f19a255f436c6b10fd37a4c714d23c380",
+      "step_limit": 2400,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 28,
+      "success": false,
+      "sha256": "e61d922739befa8cb8643d18edbaf629ca55f19d4263dcc61634b8def389475a",
+      "step_limit": 2400,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 29,
+      "success": false,
+      "sha256": "1fd1d77dbcff106be2541f36111d3915cc5cad3d8091276d4a1ead5a32eee454",
+      "step_limit": 2400,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 30,
+      "success": false,
+      "sha256": "194be98d45947fba5b19ce2e08c05208f339563bdb39257d79c86637cebee4f8",
+      "step_limit": 2400,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 31,
+      "success": false,
+      "sha256": "ef4f4690fb7d5706fd72c2daf9a6b2728707da081cce8a99677508691bd58efb",
+      "step_limit": 2400,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 32,
+      "success": false,
+      "sha256": "9099d9ca2524670e0c693de952caa8db03f32d65bc86fe64d532ec94c7f211e6",
+      "step_limit": 2400,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 33,
+      "success": false,
+      "sha256": "6ff349a5bab9729d92faaca9e8e4143c9467d3e0da6587153a0673e4c983f76a",
+      "step_limit": 2400,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 34,
+      "success": false,
+      "sha256": "6c230ebca1bc374569966eb9ddb4d8af4ba3525bc61301dbe075310e1fc4d482",
+      "step_limit": 2400,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 35,
+      "success": true,
+      "sha256": "b909096a919d6feb0a8eac85e11dd67d47fe63aff2e3bdf17d83c8fac3893b96",
+      "step_limit": 2400,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 36,
+      "success": false,
+      "sha256": "85b0ef9eb7f3034947a6f454ff6eda281a00740bff2556b7c008c546cf27bc0e",
+      "step_limit": 2400,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 37,
+      "success": false,
+      "sha256": "e02907b752561a4553b1d3580b679c1fd252c29639f2a19319b0d099c174d114",
+      "step_limit": 2400,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 38,
+      "success": false,
+      "sha256": "0abe208762e2f02e5589359df12ddde7c0d650d16e1599329fcb6f6381d1ad85",
+      "step_limit": 2400,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 39,
+      "success": true,
+      "sha256": "ba34482f6f7256a4d6ae6aeb7cc5a0eb97b2e5f37a1ca19f87c70d981ecbfeaa",
+      "step_limit": 2400,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 40,
+      "success": false,
+      "sha256": "a5422501924137cfd92f15d541ac63a4001eef86175df424e7b772cf4a1112b1",
+      "step_limit": 2400,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 41,
+      "success": false,
+      "sha256": "f93b144f4c68c83a79d3214d20994d1047b334ea6aba47821128e8992f44859e",
+      "step_limit": 2400,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 42,
+      "success": false,
+      "sha256": "f3e002b77a363ab2f15c4bcb38e8f532fb4cb5e16540b0ace63e74e86e23914a",
+      "step_limit": 2400,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 43,
+      "success": false,
+      "sha256": "03dce64ee5ea2eb2f4fa92f884c93a34189016f239e1d2c7354758ddbad1899d",
+      "step_limit": 2400,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "PreSoakPan",
+      "seed": 44,
+      "success": false,
+      "sha256": "45992665844ae1122d95faa7bc9fe5557930d7a7e262e294781c59c53d25a492",
+      "step_limit": 2400,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 20,
+      "success": false,
+      "sha256": "2d7866321a4061d16f9e3598a378e5d5bd24bc17d00b1bc1e5daa51b11d7c594",
+      "step_limit": 1800,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 21,
+      "success": true,
+      "sha256": "106c558961cfa5fa8ea6061e3c9098659f26e360d4d83f2549ce849c18d867c5",
+      "step_limit": 1800,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 22,
+      "success": true,
+      "sha256": "9842f7cf7ddd131d44d1dcd848a9e9db90a6e5a5b0557cf30de3a75635553e1e",
+      "step_limit": 1800,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 23,
+      "success": false,
+      "sha256": "ad5275845ecd271ec9f843251d61a12050d6de9e37143539e5c4539b637f50d1",
+      "step_limit": 1800,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 24,
+      "success": false,
+      "sha256": "d5b5fc9b9971bb98491f12e4379b5d109719f99fbe8a1ea3812df3bea5e505c8",
+      "step_limit": 1800,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 25,
+      "success": false,
+      "sha256": "763c6383e1120a0381482b59a298cc0be3a770f4b7e57a74bd6b9940af1503fb",
+      "step_limit": 1800,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 26,
+      "success": false,
+      "sha256": "39b9e61cac0745172e33739ee6ff0ea72873a06297f2c303416f162021e2f770",
+      "step_limit": 1800,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 27,
+      "success": true,
+      "sha256": "2556263ee0b2642ecf51000301c1baf3752442e5d0cbfd9390a1f261f82199d3",
+      "step_limit": 1800,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 28,
+      "success": true,
+      "sha256": "814e3ac7eac6df7a57720743a9426c1a5133c05dd7403d8520c8a7ca03127931",
+      "step_limit": 1800,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 29,
+      "success": true,
+      "sha256": "748d805886f24ba027f8dd78740a0795dfe01b73bffa017de158c1026b4c14d6",
+      "step_limit": 1800,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 30,
+      "success": true,
+      "sha256": "1b7a1e5bf928209c9ce8daff23f4b458ee2df0dda24535d3ee2b0cd9e0f0e4bd",
+      "step_limit": 1800,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 31,
+      "success": true,
+      "sha256": "bf15092769b7097b1f78e26b7c7ad98b67149f5872dc42a488aa8d15c0e17aeb",
+      "step_limit": 1800,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 32,
+      "success": false,
+      "sha256": "73e2c289ed1ee840f36c0fc535d20d1781fb1beec82411a26a21e9be1bf8fe0b",
+      "step_limit": 1800,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 33,
+      "success": true,
+      "sha256": "532ce855068bc769674f502dbefbc43d431913981834b14b6398adefb9005db4",
+      "step_limit": 1800,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 34,
+      "success": true,
+      "sha256": "fe23531f91bf4275ecde4c59cf715c6376ba795795d1eb304feb3c72f785d4b6",
+      "step_limit": 1800,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 35,
+      "success": true,
+      "sha256": "a854e2c387354c42f47044c6e442070c2491b855e5e6f9248328e9d9fa5b989c",
+      "step_limit": 1800,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 36,
+      "success": true,
+      "sha256": "66e8fb17528797f36c933cfc88f676a84336fd381832772fd27f4c779ecd07e6",
+      "step_limit": 1800,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 37,
+      "success": true,
+      "sha256": "dd55cb3f8bbd840b341f69cb0c32900d0815411486ceee3ed563686aac293677",
+      "step_limit": 1800,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 38,
+      "success": true,
+      "sha256": "482923ee7cfcf2aa11d459e0c86c390d149f09311054f3465aa7c1683dc3cfe1",
+      "step_limit": 1800,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 39,
+      "success": false,
+      "sha256": "113248fe4b9c416002fec44931ae2855882082cb3dcdff5b49cde8e4b88f1416",
+      "step_limit": 1800,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 40,
+      "success": false,
+      "sha256": "165f2e9758bf7ff710aae97b12489747392b0ee70830ff9e2e9599965e64c9ad",
+      "step_limit": 1800,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 41,
+      "success": false,
+      "sha256": "8125c1805a8c4a8671459e4036c2def359109174f2b3f94d0a2435952441482c",
+      "step_limit": 1800,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 42,
+      "success": true,
+      "sha256": "a808ca4c497bc68aa948d209d1571965e3f898d3dea8e49d4fa8f16b93ea8442",
+      "step_limit": 1800,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 43,
+      "success": false,
+      "sha256": "d6116a4e5227cb577d041327a2c70221ba616a29d7d8c752c383e1e6000b24bb",
+      "step_limit": 1800,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "PrepareCoffee",
+      "seed": 44,
+      "success": true,
+      "sha256": "a1b0620d6da18e0a6c7b7af810cb8f8d679048998779d7e98fec0ade1c21f268",
+      "step_limit": 1800,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 20,
+      "success": false,
+      "sha256": "b8f5897271f17c2508399877a9a962528d37f79766364891335fa2b8e4bef926",
+      "step_limit": 1350,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 21,
+      "success": false,
+      "sha256": "c8240a385f662d1777373c6da6b033086ec065354bd91ddcc6002cf1f6836a22",
+      "step_limit": 1350,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 22,
+      "success": false,
+      "sha256": "e14f0f9ae669cc605427e5cc8b27ddd15a787df9d10fc7607d842bef24b04716",
+      "step_limit": 1350,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 23,
+      "success": false,
+      "sha256": "df1dac9a93bab8eac5815bd1e300ef4b59b3bccf717767b0ac5add78966e5d78",
+      "step_limit": 1350,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 24,
+      "success": false,
+      "sha256": "278ffb16fa8b23f313535fd44021140d5ba6d96f09ed2c3a18050e36b8885fba",
+      "step_limit": 1350,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 25,
+      "success": false,
+      "sha256": "e295d74ec24ba1018484e7190f33a1987f880fc797f972f293b9cf4d2552b243",
+      "step_limit": 1350,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 26,
+      "success": false,
+      "sha256": "a877882563b239da3a2912412c6651c0b28faa8072a16dd1e3d36882fcc0ae4c",
+      "step_limit": 1350,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 27,
+      "success": false,
+      "sha256": "20a4bc5cbc543c4cbc2758af482909ad7d4ffe43df340ebffb514ada8932a00a",
+      "step_limit": 1350,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 28,
+      "success": false,
+      "sha256": "3c9c8672dd46ee3c03ede4f101ddfda406a244ae1685f81f146ce4a187632d9e",
+      "step_limit": 1350,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 29,
+      "success": false,
+      "sha256": "dbf532d9a41124866e828398216c5381431b90b8cdb14b2aa76292d96005ff44",
+      "step_limit": 1350,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 30,
+      "success": false,
+      "sha256": "fb5a651dbee02c7d1084f49f1ecb7eede956ff4343e05b22ac4434718c058aa2",
+      "step_limit": 1350,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 31,
+      "success": false,
+      "sha256": "df3bbea50dfd8be38bfde9791c64101c17e0cbba7da056f5d6b429b284fe6429",
+      "step_limit": 1350,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 32,
+      "success": false,
+      "sha256": "3e6a51390fc5418d5e192be0902056ab8e9dcb934477d7ad76ae48cf2cfd8442",
+      "step_limit": 1350,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 33,
+      "success": false,
+      "sha256": "882ae04e30f044fb424a8229933f28a86378045b5257fdf452400b635c494342",
+      "step_limit": 1350,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 34,
+      "success": true,
+      "sha256": "dc849c133c9c70cd6ea101a381db43d6274e3f6209b9a04132570a923dd479ff",
+      "step_limit": 1350,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 35,
+      "success": true,
+      "sha256": "ae70432dbada52e5826c71156e7f3b151aa52e9ab9353740e2b21c1855558f07",
+      "step_limit": 1350,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 36,
+      "success": false,
+      "sha256": "c17f086bb1320b18be40cfeb6c87592c3cd66eeb9aebdc9d7832fd9acfcf2251",
+      "step_limit": 1350,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 37,
+      "success": false,
+      "sha256": "cbfff3f5b93ca52cf56c414e8c979f8b1299b13a555f626e542ffacb0345acd9",
+      "step_limit": 1350,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 38,
+      "success": true,
+      "sha256": "19b9c8ad71f36780cf354a6ead1e33ea828b99dd8a8ccd562023d81e0f1a4c00",
+      "step_limit": 1350,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 39,
+      "success": false,
+      "sha256": "993e2889dde42e62ef0f5dd691f366a988bfcce025e15f06df58cc1e90e5320d",
+      "step_limit": 1350,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 40,
+      "success": false,
+      "sha256": "88dc676e3941ceabe7083b74881c6dcbdaf0b32a2033487232f7084eb8302799",
+      "step_limit": 1350,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 41,
+      "success": false,
+      "sha256": "80ba2c6b12d48f4154be6a5e32946b79fceb433d546796b25e5353ff1d3fc702",
+      "step_limit": 1350,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 42,
+      "success": true,
+      "sha256": "c7275de6cb11ff723336f696049b5b0b84955af22de620c6f7a6e1271850405a",
+      "step_limit": 1350,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 43,
+      "success": true,
+      "sha256": "76da9437398b727b82d1ae0c1ff04575c4f569b9a9ed1b338d4339f4b114e194",
+      "step_limit": 1350,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "RinseSinkBasin",
+      "seed": 44,
+      "success": true,
+      "sha256": "287e6b121da5e14dd780aaf933c05e7a71bf5a671dbfa603de58d1206a77c42b",
+      "step_limit": 1350,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 20,
+      "success": false,
+      "sha256": "e941a3ee80a0ef1d799f1e10f9ace25fdc0d210ccbae24a648db105841390252",
+      "step_limit": 1200,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 21,
+      "success": false,
+      "sha256": "46c3e228e1692ad98c57c717532df466658555fceefb892b20cb8349d644a817",
+      "step_limit": 1200,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 22,
+      "success": false,
+      "sha256": "6d0a83ff8679d08ff06c4d2ec088ab421b450e5c7825b38de3a9f7d79c538629",
+      "step_limit": 1200,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 23,
+      "success": false,
+      "sha256": "26d7f268f3b517b77f2fb0d716f0c954b5e9f6a93413bfeec279f283cf79b543",
+      "step_limit": 1200,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 24,
+      "success": false,
+      "sha256": "d44c545279a2f73ddbc8c48d17cb9f72b25e8d0b183e64f586a5a05e84b8c9df",
+      "step_limit": 1200,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 25,
+      "success": false,
+      "sha256": "9b64c1f6ec0377eda8710c2de3805b9fd9e26909279199862950aa903ab30cec",
+      "step_limit": 1200,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 26,
+      "success": false,
+      "sha256": "f219b297469e7d7f31c28a1bb60616b8405662f23dfca183d68e748c67374aae",
+      "step_limit": 1200,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 27,
+      "success": false,
+      "sha256": "2c39d8e43ef5cac6a87be7d31a91a26e813152aa65c3f70741fa3770ecc07453",
+      "step_limit": 1200,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 28,
+      "success": false,
+      "sha256": "5044d76d0640ee0645a23e8c120c100fe888cfe065dd5d66dcea34f78159aa3f",
+      "step_limit": 1200,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 29,
+      "success": false,
+      "sha256": "da749401c7f0832d9e9423258ae08fbc081ce2d48fe2e0179bbec5c97a76eff0",
+      "step_limit": 1200,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 30,
+      "success": false,
+      "sha256": "334e40ef74e4fd079e8927c7891d8e950aa2e48765dcb2ab7382f7e6f0a36e80",
+      "step_limit": 1200,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 31,
+      "success": false,
+      "sha256": "445112ba7f86e0a1ade0eabf09962b925b2f919f248d5df9eaf7591f7f6aecb8",
+      "step_limit": 1200,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 32,
+      "success": false,
+      "sha256": "18a002597a5f2eba0e324a7444eee6b10f50db2ac693c444e05d45d35ec952a5",
+      "step_limit": 1200,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 33,
+      "success": false,
+      "sha256": "2b84a710caefb37b669ade71c275ad3cfe891ac3e3658986f981dfaccc329342",
+      "step_limit": 1200,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 34,
+      "success": false,
+      "sha256": "486159328cb95f0bff35d789c89336d71a253682dec446e893e59b33f9b4d1cd",
+      "step_limit": 1200,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 35,
+      "success": false,
+      "sha256": "3829abc27630483da3ec6768106519b254e68aa8bca88e709bb7f32e453fd7c6",
+      "step_limit": 1200,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 36,
+      "success": false,
+      "sha256": "b5cc705b662426ddf0e06d5205caaa1988971b03363dfa8e8ca762ad54be3d96",
+      "step_limit": 1200,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 37,
+      "success": false,
+      "sha256": "76572b6659256eec1a78ffdff3d9d8fe6eb9a614d53f86f0389fda3021315965",
+      "step_limit": 1200,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 38,
+      "success": false,
+      "sha256": "838edd6a57262cd943df844e686615e9bca1f5ffe18b9e86dbf7582caa04b84a",
+      "step_limit": 1200,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 39,
+      "success": false,
+      "sha256": "4fa0962e69e4aaab486163686409ce00ef7240ee4ad36cda45a5d3071ea22d82",
+      "step_limit": 1200,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 40,
+      "success": true,
+      "sha256": "a510270fc3da848af899430474bf27bb3de32e0caf6b4b736e8c38ad5a783469",
+      "step_limit": 1200,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 41,
+      "success": false,
+      "sha256": "9204778a4e8a426d1003cd9b2064e0bb3174d7dbe752a2aa8bfcedcc352cad67",
+      "step_limit": 1200,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 42,
+      "success": false,
+      "sha256": "7a102f0600dcc909fdf7224125842dab904a56f18d5fb3428ff81ea2c50f58de",
+      "step_limit": 1200,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 43,
+      "success": false,
+      "sha256": "62fb70e685e2a3cf5a7b6c51763ce35fa83673cf73fb39d016b795a24dd119dd",
+      "step_limit": 1200,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "ScrubCuttingBoard",
+      "seed": 44,
+      "success": true,
+      "sha256": "dda2790605592728c3b41bf5861149ce9e66a42a84c3188735a35fd3b6660d26",
+      "step_limit": 1200,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 20,
+      "success": false,
+      "sha256": "b9d19f937c9ae518afd8986772a526880238f67b8d83ee0624831b6911321192",
+      "step_limit": 4350,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 21,
+      "success": false,
+      "sha256": "7c09f51afd3ce9ac82de3b56573697a47aa43fd22cb9b27e595c0e57415d3cce",
+      "step_limit": 4350,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 22,
+      "success": true,
+      "sha256": "dce32a1325ee86447ee71c6bdf62f26731d92f740b29a17a24b694a7b876295b",
+      "step_limit": 4350,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 23,
+      "success": false,
+      "sha256": "cb7b0596ca077bec52c3e3453f83522fab4feea7a4c00bcb9dd870af17042bae",
+      "step_limit": 4350,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 24,
+      "success": true,
+      "sha256": "53714e9494d8a1778bd84812bd295a49df8bb77c1a7667b9d9ee800342bd1172",
+      "step_limit": 4350,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 25,
+      "success": true,
+      "sha256": "5938cf91f4b9f8111ec06ae1a4698c936446600d015f99071f612038985fa76c",
+      "step_limit": 4350,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 26,
+      "success": true,
+      "sha256": "9005f47263d879f5904ab59e96f1bf155441df7907bb264ddc9c571872885bca",
+      "step_limit": 4350,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 27,
+      "success": true,
+      "sha256": "c742158ff3dd2eee959cde518eaaeb5f2728d2d761c98e35ecb9b1b03f6f0dcd",
+      "step_limit": 4350,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 28,
+      "success": true,
+      "sha256": "da138605addd3d363ebe8b5ee582af30ac5ab2b807ab80c1cdfccd8b5c802bac",
+      "step_limit": 4350,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 29,
+      "success": true,
+      "sha256": "b6d0041f8be1b0056025deb495f2b4317e8d63ed7f4ee60a4e0a9d16290c6b39",
+      "step_limit": 4350,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 30,
+      "success": true,
+      "sha256": "fa7241938baf7b917ca1403aaad6e69ee45319803f88442e171617b7793001ad",
+      "step_limit": 4350,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 31,
+      "success": true,
+      "sha256": "5423d6d4c9f7d396d97488f1f8d06322b4b7faa42340785daadd41b3003fb0c9",
+      "step_limit": 4350,
+      "layout_id": 47,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 32,
+      "success": false,
+      "sha256": "1da06e02052192da76534ace19f285f260640742872c607e14a677a6da3e3d6d",
+      "step_limit": 4350,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 33,
+      "success": false,
+      "sha256": "2192bde0d84d0a48433b05106a29ea093afaba2c0b60badb6ed6bdeff3d9ab9d",
+      "step_limit": 4350,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 34,
+      "success": true,
+      "sha256": "9c92411c5836519cc4caf0b2df8e3ff393b8fed1d9286a4cf0372da8475654af",
+      "step_limit": 4350,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 35,
+      "success": false,
+      "sha256": "91b030971c78b2c10c0fdb430ad25fdeddb781ded70ffa230f92d2ed7958ae4b",
+      "step_limit": 4350,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 36,
+      "success": true,
+      "sha256": "dd0bfa83cccb3b268ac9457161d0326003cf02aecfcf4656c48e94ce9fdee012",
+      "step_limit": 4350,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 37,
+      "success": true,
+      "sha256": "fdcb8e8fb43d9f26d58f04cdeb1b29a260b3db364b8ef220df3c9aa62c41679b",
+      "step_limit": 4350,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 38,
+      "success": true,
+      "sha256": "9f7dcaf9d8d9fc85928a4f2c0196bc3ed8564ac6a5275d4db643563e8e2c2769",
+      "step_limit": 4350,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 39,
+      "success": true,
+      "sha256": "e59b2098efa906b1a6fefc374c4a431f605d0a677016dc803aaf13254f8eccb2",
+      "step_limit": 4350,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 40,
+      "success": true,
+      "sha256": "eb1a65bfcb237aa9d046c17f18eecd6255eae52325b2fa8cd0678c1ec63a232b",
+      "step_limit": 4350,
+      "layout_id": 18,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 41,
+      "success": true,
+      "sha256": "0a1bd4498ab2616edd196921d16c3fc9cedea6652e9a1d1d0489f3faef744515",
+      "step_limit": 4350,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 42,
+      "success": true,
+      "sha256": "5472d9d87e7634e13e1e38ef42d7caaffc4c25f5896d97ab122c2aab76f166bf",
+      "step_limit": 4350,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 43,
+      "success": true,
+      "sha256": "f6d265774da4aa6ae204e2b7ccd28184ce3d439bff291afc133034839f98e8f3",
+      "step_limit": 4350,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "SearingMeat",
+      "seed": 44,
+      "success": true,
+      "sha256": "0538b1d02ae49ddc35b708258a5f22cee295a46e66b2b7512fdb4cd7e7eb7334",
+      "step_limit": 4350,
+      "layout_id": 42,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 20,
+      "success": false,
+      "sha256": "d9afd70423bddfd8580181919d0f61a02d5855b21878a04bf13af6959dce3b8f",
+      "step_limit": 2400,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 21,
+      "success": true,
+      "sha256": "0e0b303b6dcbc24e7cd0689dc8c12d5c208afd2a0cfe1edf81f4598ca118d593",
+      "step_limit": 2400,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 22,
+      "success": true,
+      "sha256": "39c6f59e0052f453bbbd73980304cc505e097091e8615ddf8d262d08965366db",
+      "step_limit": 2400,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 23,
+      "success": false,
+      "sha256": "f6d36bb73edce107c1dab76193503b86879de482bc394550e1de6b4bd32f4e72",
+      "step_limit": 2400,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 24,
+      "success": true,
+      "sha256": "4ef5eb072354818f9c3a9f4ed32671616d4699b6710ac46941480782fb3e4cba",
+      "step_limit": 2400,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 25,
+      "success": true,
+      "sha256": "f15940a9609251f0c55a4eda2077d70c94916c2a58cd2130e0e6be6493b2866f",
+      "step_limit": 2400,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 26,
+      "success": false,
+      "sha256": "bb854d97ebbc734bacedd0e560c3b6cd8a6561c8fbb34f633ac2cac190b26860",
+      "step_limit": 2400,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 27,
+      "success": true,
+      "sha256": "70845c5164768864851d7202bc0bd31465871ff978c234a014cb3bbcac2c8ac3",
+      "step_limit": 2400,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 28,
+      "success": true,
+      "sha256": "47ddeb033bc23235ffde3e3aa9a3289ac2b311b5ab06fc6ce344acf4268de8ec",
+      "step_limit": 2400,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 29,
+      "success": true,
+      "sha256": "a059d12faff061b925194ef70f309ec312571228c94f39f4daa626be3e223d7f",
+      "step_limit": 2400,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 30,
+      "success": true,
+      "sha256": "122c69c01ce862c7f1c5f481d4921970c46e5e0383e78be0642d0d585fba2b54",
+      "step_limit": 2400,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 31,
+      "success": false,
+      "sha256": "bf580edfdff9e0fee99b152c3c3657d1c9abff871a266ce023e35d7a24332f97",
+      "step_limit": 2400,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 32,
+      "success": false,
+      "sha256": "ad271f2a3fd2950ed2e298958c141e5fc6dd52055f830f48b646fff79964026d",
+      "step_limit": 2400,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 33,
+      "success": false,
+      "sha256": "4b2fca6b4df7fdd37d9826ecb43fedcb705be70bdac262578f2c64baefcfb705",
+      "step_limit": 2400,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 34,
+      "success": false,
+      "sha256": "bf4daf8eee50cc157076e3c819794d47e6bc3f5c2a41730f390d7a8a5a7ef41b",
+      "step_limit": 2400,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 35,
+      "success": true,
+      "sha256": "59761c83ddb8c25cc1bb2cf116a4a2e7148d4daae54cc851a179c113eb434b8f",
+      "step_limit": 2400,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 36,
+      "success": true,
+      "sha256": "4da69aeca42812f99b7659ec88a3dc0bd942bded8a480383dc99242ff399f981",
+      "step_limit": 2400,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 37,
+      "success": false,
+      "sha256": "8e1cf4aa9a8e93f1c93bfdf078057fe6f236cf97d68c0b58f5e0b6fd31e8dbfc",
+      "step_limit": 2400,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 38,
+      "success": true,
+      "sha256": "07a49a1d9a31ec8d2462a2b39c3c71ade8e6467bdb6c5af4d7cf7f025b4560a0",
+      "step_limit": 2400,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 39,
+      "success": true,
+      "sha256": "607d4e780a4da52e247ded992646f56a9ebb23248ef8da30ae06a3c77584eb06",
+      "step_limit": 2400,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 40,
+      "success": true,
+      "sha256": "5545e3e52cd4b98a736842e9e2d0c6d087cde820517dbe7bc549cdc448942dfa",
+      "step_limit": 2400,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 41,
+      "success": true,
+      "sha256": "ac9ef470fdccb68279b1437d52ef43067d6cceb72329ef062069d622182dcd8f",
+      "step_limit": 2400,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 42,
+      "success": false,
+      "sha256": "f5729dfa70c207f0934268151e64a0b7806d20e51a4949739d1974b32043191d",
+      "step_limit": 2400,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 43,
+      "success": true,
+      "sha256": "3977b89263de8310da10a4e24593bcae4d64d5a0128cd1c42059cbc2339c3651",
+      "step_limit": 2400,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "SetUpCuttingStation",
+      "seed": 44,
+      "success": true,
+      "sha256": "98f3f7e5ea13c2d9d84816aede08bc4596bc18d8a6875ae2fd944ec629ad9900",
+      "step_limit": 2400,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 20,
+      "success": false,
+      "sha256": "c26f725d80f44a42288c74c53fa37b9ba526af56e588bcd71e12a93001547448",
+      "step_limit": 2100,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 21,
+      "success": true,
+      "sha256": "7c211e99f91f1c7dc0a059bafc72fe89454ec10f04a53e337858e45b6102d47b",
+      "step_limit": 2100,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 22,
+      "success": false,
+      "sha256": "ac3ff20ea44dccd14bfbee02cb4b631e222c83963b9a071e9402795912888d16",
+      "step_limit": 2100,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 23,
+      "success": false,
+      "sha256": "8adb480b5454cf92bb0050d25b242b41791905888510f56c686eac0e25aaa5bb",
+      "step_limit": 2100,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 24,
+      "success": false,
+      "sha256": "1172fad664e2df3df798960fcc9cf7de9b9d5c68e63e9f56094381e46dfbfbe1",
+      "step_limit": 2100,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 25,
+      "success": true,
+      "sha256": "bd7687622ffffe999eeb7913901bdbc45b7e3c695fb78decd347d10921fdab31",
+      "step_limit": 2100,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 26,
+      "success": true,
+      "sha256": "8b1041c070b1f7504ba017f9c8f1c85ec0b524adee551e72e94ed0e7e6b84736",
+      "step_limit": 2100,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 27,
+      "success": false,
+      "sha256": "c082b17ce67286208646a866da19d79b344fe5f515602d79bbdb15c2056d43eb",
+      "step_limit": 2100,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 28,
+      "success": true,
+      "sha256": "827425707993761bc8f5e0a9e2c3646d9341ad5280fcdcc6398d41aaca4ce3f5",
+      "step_limit": 2100,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 29,
+      "success": true,
+      "sha256": "68adb1a44a56ddb64ecd39d73bcb774c2f1bc1461a2d4783c72e20ceee748af7",
+      "step_limit": 2100,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 30,
+      "success": true,
+      "sha256": "c3d4ca6c41facbebd1c077a3b8b5874161713f60f8e81812eac9ed9c31e30a01",
+      "step_limit": 2100,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 31,
+      "success": true,
+      "sha256": "c190786cc014fa939d88e1449685d6c1366de8b7feb5e5bf473fe8ca315078c6",
+      "step_limit": 2100,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 32,
+      "success": true,
+      "sha256": "794ed7401d359472f6b4dc140c758addae7e3c15b3e33fe86a604d440f6f4561",
+      "step_limit": 2100,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 33,
+      "success": false,
+      "sha256": "730b7d80de6fd340caeb21612bb8fe391ee76e2a9027c2c8344a985a8de3c095",
+      "step_limit": 2100,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 34,
+      "success": true,
+      "sha256": "4c78301391d8a91c38b26e7a779ecd1c0868933e1a3e158c0bc36e4ae3bb6988",
+      "step_limit": 2100,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 35,
+      "success": true,
+      "sha256": "6faed59fa10548df46b8fdd73830eb843816c884aae45477e090baa441477e94",
+      "step_limit": 2100,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 36,
+      "success": false,
+      "sha256": "0575aaa881f6e369b48d55cc6769101a423a35d50bdd22f6daf60721d1f67905",
+      "step_limit": 2100,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 37,
+      "success": true,
+      "sha256": "9314a28dbf3beeced5cce12ea823142d71538bcf896057f9761dc0112ccef584",
+      "step_limit": 2100,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 38,
+      "success": true,
+      "sha256": "c148fd81e19004b78e77fb592b97bf1582d2128619f20327324b5ce11d1be26f",
+      "step_limit": 2100,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 39,
+      "success": false,
+      "sha256": "f77b559d40fcdeb5adae69d7d32866ce8b29007dbededa3d7d02bd5ba07e9531",
+      "step_limit": 2100,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 40,
+      "success": true,
+      "sha256": "6d87f56befac6dede4335f07adeece7561e1aecba84584f6ff6b01a42c61c5cc",
+      "step_limit": 2100,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 41,
+      "success": false,
+      "sha256": "7f59758d958f07437a3c6c3d70f3f94971d0f769176f4c48557d37cd158b3729",
+      "step_limit": 2100,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 42,
+      "success": false,
+      "sha256": "de09d5ab1368caf941c0bfb05e79a5b4e5422b39ab00b296abcb5ac53e8ab5bc",
+      "step_limit": 2100,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 43,
+      "success": true,
+      "sha256": "d515e265e0142ee87dbb3bf531fe0811c22e7d08460cc774146a5dec846ef4d6",
+      "step_limit": 2100,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "StackBowlsCabinet",
+      "seed": 44,
+      "success": false,
+      "sha256": "dda44e7cd61cb8cdca5d8c4862cf45054490f2b69115434f01b363c739961cbe",
+      "step_limit": 2100,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 20,
+      "success": false,
+      "sha256": "1494bb28315577f426639e1e10897af359c1e52bfc5303cc39100e3750b6879b",
+      "step_limit": 2100,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 21,
+      "success": true,
+      "sha256": "3508d8896a1d7c2f6971032656cc90d83cc8253b0e480e16ea4e276eb75490fd",
+      "step_limit": 2100,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 22,
+      "success": false,
+      "sha256": "1f596082e01ac06f62101646ad2103fece178c05f10d4176af7565a281113089",
+      "step_limit": 2100,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 23,
+      "success": false,
+      "sha256": "286e29d3f157c4d814adf8503d31eebc886a214509ae5cc8b0723a26b060e0ba",
+      "step_limit": 2100,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 24,
+      "success": false,
+      "sha256": "6d80f10259408fa8cba547a1cf4a04d00820d097b4e6ee43a558df4e65f670b8",
+      "step_limit": 2100,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 25,
+      "success": false,
+      "sha256": "5bb4f431290b5f7cfd4035252003a8fab2d1a61b142ac78b88bc41c80103ca14",
+      "step_limit": 2100,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 26,
+      "success": false,
+      "sha256": "65f454c9cf6cafde7544d94ad55cc67c82661a597f13d78569b875521c88651e",
+      "step_limit": 2100,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 27,
+      "success": false,
+      "sha256": "ba7767b3f127c21b62a616050489af65c446680882b0fc7aa67f3e6d403bbb2a",
+      "step_limit": 2100,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 28,
+      "success": false,
+      "sha256": "44e15eafab074b2fe20d680dc0a0c4ee9a2a0160713a22587e0f1db8eb7dbfb4",
+      "step_limit": 2100,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 29,
+      "success": false,
+      "sha256": "d87b6d25f788ab061d7d9a9622451f6b81bf2f8275434073d40b06a5162181b9",
+      "step_limit": 2100,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 30,
+      "success": false,
+      "sha256": "c907ab7e7ee48cf5ed2424c0ac4da4b391e4fc75a3539ead6d3253c1f83f25a1",
+      "step_limit": 2100,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 31,
+      "success": false,
+      "sha256": "2f642c3bc7d375bcb027f25ac07fc3a89abaa74b922c3cff82432ff5cfbefccb",
+      "step_limit": 2100,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 32,
+      "success": false,
+      "sha256": "6eacfdea6b4fc094cd1341371e1df06d20fb6702e825d9af454370e0f16a1eb5",
+      "step_limit": 2100,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 33,
+      "success": true,
+      "sha256": "951f9891acb0c1c9a600967c05e54445746807c3944ebede0cb1a2d988b976f2",
+      "step_limit": 2100,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 34,
+      "success": false,
+      "sha256": "b3b994614e5fb32006390724308fd343b0743643c3a815d57ec1c673ec72d6ac",
+      "step_limit": 2100,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 35,
+      "success": false,
+      "sha256": "27a62dd044b7702c17972589ff0475046a5eca35e9f1a5efab21e0de9daf300b",
+      "step_limit": 2100,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 36,
+      "success": false,
+      "sha256": "339e89af2aefceaf3b5bc198d528af7d5d763e9470bbe68dfaafc3f7644d088b",
+      "step_limit": 2100,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 37,
+      "success": false,
+      "sha256": "60c0fbb31bc33d0c51b66b4ab2f3ec12a1cb3c547297dd5031e8ace4b3411ab4",
+      "step_limit": 2100,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 38,
+      "success": true,
+      "sha256": "e0b33339a3a0eb6f4e92cb8590c8c48f365a04aacca7d4972bd5176ee660a157",
+      "step_limit": 2100,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 39,
+      "success": false,
+      "sha256": "82dae182fe5916fadcfea27ab1de10bf6d63175496201a281b302b5bf45b28d2",
+      "step_limit": 2100,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 40,
+      "success": false,
+      "sha256": "7ed8ed901ed5d3506a9b0ab29a1794f8a4c0072e67577b3b8c18558c2687af74",
+      "step_limit": 2100,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 41,
+      "success": true,
+      "sha256": "fa16f6be408658ee25bb180bb150dcf5014c24e37aa55e20ca7ce6c6b35edbf0",
+      "step_limit": 2100,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 42,
+      "success": false,
+      "sha256": "2ccb1f8d71141dc1e5d4412ce53c7f04c23a46b2bc0dae2a505d8cb4c6b8917a",
+      "step_limit": 2100,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 43,
+      "success": true,
+      "sha256": "30a47d18f1c3009f4851ac8aecf2ddf27fa7ca8695b01c5207db5dc78774dedc",
+      "step_limit": 2100,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "SteamInMicrowave",
+      "seed": 44,
+      "success": true,
+      "sha256": "9196e5fd6debe16daa4a9f01383c70bdee0c9e0edfddd6645c6b355fbd15f5c5",
+      "step_limit": 2100,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 20,
+      "success": false,
+      "sha256": "e8864b75140a52b0c65e98bbbdaf7118ec326ef8d1daf476f905cc77a87e64c4",
+      "step_limit": 2400,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 21,
+      "success": false,
+      "sha256": "feefa581b4d305d2861c1512cfb7c116e40e0a3912073ed48dc35fa8593c4881",
+      "step_limit": 2400,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 22,
+      "success": true,
+      "sha256": "884f99d4b0fc2081c5af9a425e33a7082be4fde320a0f6d5cb8bc7d1e90a84a9",
+      "step_limit": 2400,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 23,
+      "success": true,
+      "sha256": "d018ad86e8f164a3e13f23c1254020d64a3b22963fe6298e8f79f0979d1bf1fc",
+      "step_limit": 2400,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 24,
+      "success": true,
+      "sha256": "75981f994b1ed8b1c89c5b2d3e0b286efe5c1e8d187bec8a837d7b83fd9df7fa",
+      "step_limit": 2400,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 25,
+      "success": false,
+      "sha256": "f81b0babe1f169a473b26453e08df367df33e27f8674153c35186a5371579be7",
+      "step_limit": 2400,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 26,
+      "success": false,
+      "sha256": "1f2c692f61146a6d0817c6168b36890097eb38b548843274505d2f3994327c7d",
+      "step_limit": 2400,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 27,
+      "success": true,
+      "sha256": "7667b654c0508338a15ca0127c170d536281a62b83f39e58b71074d64163e95d",
+      "step_limit": 2400,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 28,
+      "success": true,
+      "sha256": "a670c915fc162efb7d0ebb7e34fe3bb59b1637a862ae47a9ba7ac10a8fb4bf56",
+      "step_limit": 2400,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 29,
+      "success": true,
+      "sha256": "6ed77c72da6617ab7aae2c8a7823d68c9616444e13cf6c821fa76833082c241d",
+      "step_limit": 2400,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 30,
+      "success": true,
+      "sha256": "6bb6c8f8ec7ff3c06bf3efa5c08925ba2e9506d6382a2969118d8225b812efe0",
+      "step_limit": 2400,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 31,
+      "success": true,
+      "sha256": "edff2806769afa57ba648dc131acf2d10999987db0424e232902898d8dce1818",
+      "step_limit": 2400,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 32,
+      "success": false,
+      "sha256": "ce67066267e895f44bf499d90e5024285a6c976085504cb1d14ae1d95e50472b",
+      "step_limit": 2400,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 33,
+      "success": true,
+      "sha256": "d1986147d75baa8afa80a85e1682392ace33d57368cf6e373bd8a080614a03e1",
+      "step_limit": 2400,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 34,
+      "success": true,
+      "sha256": "9c56e6a6ee420ca500f6b8df47a3aeba435c9d9c91e75b8824ee6bb1e787cf62",
+      "step_limit": 2400,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 35,
+      "success": false,
+      "sha256": "19a89579805f998789a1e95a8c3fadb65938542600012475d530615901ddfb82",
+      "step_limit": 2400,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 36,
+      "success": false,
+      "sha256": "33d6462bec165900d5feb50aa251652c927f98c320afdd6469e4b0e532013325",
+      "step_limit": 2400,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 37,
+      "success": false,
+      "sha256": "4853e3fffa3ee0d842b155aff679a36976cd300d7ba8425b379c324bc5d4a627",
+      "step_limit": 2400,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 38,
+      "success": false,
+      "sha256": "ffd1481d1afd7bf96d92e81d3322c5ea25e228543c4c8ee455e64c2e28cbb4ed",
+      "step_limit": 2400,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 39,
+      "success": true,
+      "sha256": "e2eefd8bb6ee4398b6c3b06f64e0194a1c683167795e4ae8db4f655541bdb67e",
+      "step_limit": 2400,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 40,
+      "success": false,
+      "sha256": "a22cfae8724dfcdeb2cfd907141ba09b514d00be90cd866a754cf330dd98c296",
+      "step_limit": 2400,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 41,
+      "success": true,
+      "sha256": "20a5ade03fa7be416c54cef595a66df217d865fd04bbae9841eb29299719398b",
+      "step_limit": 2400,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 42,
+      "success": true,
+      "sha256": "b34067a1366e703f590ea3956f0da7bef4be86f9a04f781fc83b0b91da7c4fc6",
+      "step_limit": 2400,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 43,
+      "success": false,
+      "sha256": "592615c7fa4007f01cb08f1a1c23505451316b4aa0252979f3b9c4d46bc9ad20",
+      "step_limit": 2400,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "StirVegetables",
+      "seed": 44,
+      "success": true,
+      "sha256": "2b736e6d9f6b5bbcf47a7d4ec8773360ef1cdd91d194c75dee80a775e902ad33",
+      "step_limit": 2400,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 20,
+      "success": false,
+      "sha256": "0b80b00ec952b435d0c9458326ab2fc93319cbf4dbc96b0a413aea10c493b006",
+      "step_limit": 2550,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 21,
+      "success": true,
+      "sha256": "01fee3cbeeba44497c7bff9d4923782dc0940ade5174a6cf2fd9e0f75e1976c6",
+      "step_limit": 2550,
+      "layout_id": 15,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 22,
+      "success": true,
+      "sha256": "860f894fd999af2a1d60c768b9c1ff6e9acd348078c01da55f71c49176e30a47",
+      "step_limit": 2550,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 23,
+      "success": true,
+      "sha256": "82dda2756957626ba2870acf87cc8c129deffa18fc1e4951ac21600ce0c77343",
+      "step_limit": 2550,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 24,
+      "success": true,
+      "sha256": "af276752ee4e2bfa71b08c3ec724ad49b528bcf2f420a51b8d23426cea747b29",
+      "step_limit": 2550,
+      "layout_id": 14,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 25,
+      "success": true,
+      "sha256": "3ba47608bd5ca7c44bbbe3e1f1ab39b5fab99e769841535ba75d77ee5f3443ea",
+      "step_limit": 2550,
+      "layout_id": 14,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 26,
+      "success": true,
+      "sha256": "33022c61790ae4001f5edd019f46a7e468f975f9493c131fef4c32290d8fc062",
+      "step_limit": 2550,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 27,
+      "success": true,
+      "sha256": "bcfc10627d9fbbb660adfb88b98be3e119b962f0e97851dfca56c9000e8f7220",
+      "step_limit": 2550,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 28,
+      "success": false,
+      "sha256": "a901fca2944e2638ad1b76fe0fee2712ee5efa26b036f9ad9aeabc7ebe588b72",
+      "step_limit": 2550,
+      "layout_id": 21,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 29,
+      "success": false,
+      "sha256": "c796cff1ea62f3f6d302dc902b8286dfe590bf88df6b738ac2be5fd55c6e8e04",
+      "step_limit": 2550,
+      "layout_id": 21,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 30,
+      "success": false,
+      "sha256": "1c439d53c72d163ca02ff8a098e4c03b787f2fee5fea83451b4ccc8f638e44da",
+      "step_limit": 2550,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 31,
+      "success": true,
+      "sha256": "0af4cf59aee4a0b658ade51d6f66d5a9e9dec51e2ecd565dd75ed29f7cb9418d",
+      "step_limit": 2550,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 32,
+      "success": false,
+      "sha256": "6ef5b8fb1b54fc2dde92e0af7da92e4356d237538006426a3f8a3c36aa2ce873",
+      "step_limit": 2550,
+      "layout_id": 46,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 33,
+      "success": true,
+      "sha256": "e15c4e8760244cf21cbc5846914d5c61baa4ba1f0fb797d4d4406c33fedf1222",
+      "step_limit": 2550,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 34,
+      "success": false,
+      "sha256": "a709c44124dd77947003922272dcef0d757231fb1cc518e969a78e297ef16a1b",
+      "step_limit": 2550,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 35,
+      "success": true,
+      "sha256": "5e16c1961b19be83a3b17e3a46954ab5b8e84d3ce5cd3d85d47967ee4ae8a098",
+      "step_limit": 2550,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 36,
+      "success": true,
+      "sha256": "33ebe4c25b2da3491c364bfba61540318f9cea916523ae0d6497751c401af456",
+      "step_limit": 2550,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 37,
+      "success": true,
+      "sha256": "4690d06a178833b75430d56bf07c6e4e1c387d11bf6fa3e9cdacab31f60a72b4",
+      "step_limit": 2550,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 38,
+      "success": true,
+      "sha256": "5b23e98e7234b297fdea6f1739b5698ac12797c67001dd03755ae62af372f9ea",
+      "step_limit": 2550,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 39,
+      "success": true,
+      "sha256": "2532f176dca89e18c927bfbfb69600d4cb27939ea21ef3acaf4898c4cf20dc04",
+      "step_limit": 2550,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 40,
+      "success": false,
+      "sha256": "a99fb24d4f6c66c322dd3bdb35dce7596eaa2621d5991e366082b3a206105036",
+      "step_limit": 2550,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 41,
+      "success": false,
+      "sha256": "7557fd7cd3b2e3070b79b72a9d4ad9ac7eee1d08fc4c20bb9ffb89f00bc6b294",
+      "step_limit": 2550,
+      "layout_id": 44,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 42,
+      "success": false,
+      "sha256": "631e42273754831fc1f3b3db76630a2c920eba7ddd77a39f0a6ec6b835cb1b9b",
+      "step_limit": 2550,
+      "layout_id": 44,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 43,
+      "success": false,
+      "sha256": "20b130da0ea766d2a3990324bae1860392942934067b8b1dee5050dfd0e4f90f",
+      "step_limit": 2550,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "StoreLeftoversInBowl",
+      "seed": 44,
+      "success": false,
+      "sha256": "e29e8eb1b47eae0055391147b41af142daa32f42254cecc2d5ce698ba86ff175",
+      "step_limit": 2550,
+      "layout_id": 59,
+      "style_id": 45
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 20,
+      "success": false,
+      "sha256": "730770a55c6f28d777dc5eba18da244c18e51f15eabe1b63f2b729d6e927aaa7",
+      "step_limit": 1650,
+      "layout_id": 25,
+      "style_id": 47
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 21,
+      "success": false,
+      "sha256": "7cd57ff6ad8c41b71edd836aac14ace4f744891478775783063379df3dd94dfd",
+      "step_limit": 1650,
+      "layout_id": 36,
+      "style_id": 41
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 22,
+      "success": false,
+      "sha256": "c32fe6937a456e8f1c7770d86a44d9be2f4f573d044a12e2ce9bf241dc0d50cf",
+      "step_limit": 1650,
+      "layout_id": 15,
+      "style_id": 39
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 23,
+      "success": false,
+      "sha256": "93263e1df6e5fd23769e662af6381e4a1f8531c725c0839e4b07e1f9a698075f",
+      "step_limit": 1650,
+      "layout_id": 57,
+      "style_id": 31
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 24,
+      "success": false,
+      "sha256": "b8bf2304516d061e5d6ce108c5b7d17d9f8bba875c94f9ee6930cf94a7dc0260",
+      "step_limit": 1650,
+      "layout_id": 43,
+      "style_id": 36
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 25,
+      "success": false,
+      "sha256": "93ca353da31cd45975602c8876b35e78e0bb36fbecde630af180b4a491321778",
+      "step_limit": 1650,
+      "layout_id": 40,
+      "style_id": 12
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 26,
+      "success": false,
+      "sha256": "cdf73e57e8978d636b6f7b7a8e9e41581e8a4146f21d5cc0efc4066d4ca8109c",
+      "step_limit": 1650,
+      "layout_id": 14,
+      "style_id": 27
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 27,
+      "success": false,
+      "sha256": "269f8e39337a8ad6c028443f58e15079f264a5fb7ac7a0a6a5a9b1c47d6bd3cd",
+      "step_limit": 1650,
+      "layout_id": 31,
+      "style_id": 52
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 28,
+      "success": false,
+      "sha256": "8b655efceeedaecb7b372113ee28ab776aa86509a3e3f631f4c55f3296803794",
+      "step_limit": 1650,
+      "layout_id": 50,
+      "style_id": 53
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 29,
+      "success": false,
+      "sha256": "139eafab2f80c77905a596d54ac25b9e05a52f26882f93e246a87e11a6e093e2",
+      "step_limit": 1650,
+      "layout_id": 20,
+      "style_id": 40
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 30,
+      "success": false,
+      "sha256": "ac59ae326672367f153313fef63c0746da40532e05a283c95554dc135fa87cbb",
+      "step_limit": 1650,
+      "layout_id": 21,
+      "style_id": 21
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 31,
+      "success": false,
+      "sha256": "76e033de175f06a01cb06f4cf7e532d5a9813685cc0328e71ff811660f6f6910",
+      "step_limit": 1650,
+      "layout_id": 41,
+      "style_id": 32
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 32,
+      "success": false,
+      "sha256": "45bb2cebc6f3315f792f91afeceeb7c090ce69fe47f5c10f253afcc894323a3f",
+      "step_limit": 1650,
+      "layout_id": 47,
+      "style_id": 23
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 33,
+      "success": false,
+      "sha256": "782bc83d7181d9836a2b2418c2bef3796105955975b57d7c0a05244b182c9a1d",
+      "step_limit": 1650,
+      "layout_id": 46,
+      "style_id": 15
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 34,
+      "success": false,
+      "sha256": "d2b6e3e6dc007eb20394a4542957cab0eaf0ac2b8310c5fa44b87a0d2c60bab3",
+      "step_limit": 1650,
+      "layout_id": 24,
+      "style_id": 24
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 35,
+      "success": false,
+      "sha256": "d78b5b0fe899a7a50f9026ee7c3d8a1368331d18e6c52670448d34c247429ac4",
+      "step_limit": 1650,
+      "layout_id": 22,
+      "style_id": 22
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 36,
+      "success": true,
+      "sha256": "0937503d8f55ebd50e36e51389c913aee1f135aaa4d36cf4ce6afa19b3ecf7aa",
+      "step_limit": 1650,
+      "layout_id": 30,
+      "style_id": 37
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 37,
+      "success": false,
+      "sha256": "6c896ef9d2f9d490308f71186181aa096f2647994b75df472d710b03934a6ba6",
+      "step_limit": 1650,
+      "layout_id": 23,
+      "style_id": 44
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 38,
+      "success": false,
+      "sha256": "14bc64b6e211e98e0ae492f514bc006ae04381be1b79396bea83990e972f0966",
+      "step_limit": 1650,
+      "layout_id": 37,
+      "style_id": 42
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 39,
+      "success": false,
+      "sha256": "35deb0c3d45f266cd7e57ed72b9c7e34f047c345d265c225793d274927a386c7",
+      "step_limit": 1650,
+      "layout_id": 27,
+      "style_id": 51
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 40,
+      "success": false,
+      "sha256": "ba6e9c5919245264526776539295201b75e23218f1e11eec479c55120e1b2bca",
+      "step_limit": 1650,
+      "layout_id": 32,
+      "style_id": 55
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 41,
+      "success": false,
+      "sha256": "f6ced15bbb5aca49b0c4808753948b9f4e2458330007fd2c8d84fae3550e8092",
+      "step_limit": 1650,
+      "layout_id": 18,
+      "style_id": 56
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 42,
+      "success": false,
+      "sha256": "67ac8a068c1d6a4f936fa6e93a4423d0ef8699e290342525407f54decc783b25",
+      "step_limit": 1650,
+      "layout_id": 52,
+      "style_id": 16
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 43,
+      "success": false,
+      "sha256": "86df6075b0200ec5a31befb7883dc364b4df2df0222cbe5b879af354fe6d75c2",
+      "step_limit": 1650,
+      "layout_id": 44,
+      "style_id": 49
+    },
+    {
+      "bench": "robocasa",
+      "task": "WashLettuce",
+      "seed": 44,
+      "success": false,
+      "sha256": "b0483227e81e7f88950105470c19fcb650cb35fa18b92b721d9db3c04c9d136d",
+      "step_limit": 1650,
+      "layout_id": 59,
+      "style_id": 45
+    }
+  ],
+  "initialStates": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "protocol": {
+    "maxTurns": 100,
+    "budgetSeconds": 7200,
+    "imagesMax": 20,
+    "imagesLow": 14,
+    "maxTokens": 8192,
+    "motion": "v1",
+    "ladder": false,
+    "stepLimits": "Unchanged native task horizons."
+  }
+}
