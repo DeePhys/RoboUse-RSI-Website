@@ -1,0 +1,2530 @@
+{
+  "schemaVersion": 1,
+  "methodId": "hexa_shell",
+  "method": "HexaShell",
+  "benchmarkId": "robodojo",
+  "skillsEnabled": false,
+  "model": "gpt-6-astra",
+  "reasoningEffort": "high",
+  "completed": 300,
+  "successes": 182,
+  "successRate": 0.6066666666666667,
+  "runsPerTask": 25,
+  "source": {
+    "repository": "https://github.com/HexaFuture/HexaShell",
+    "latestCommit": "761ad63a0a798a090ec1dd6ecd58ba64def9ffb9",
+    "measuredCommit": "761ad63a0a798a090ec1dd6ecd58ba64def9ffb9"
+  },
+  "archiveSha256": "8c0b8ce29d5a13e8a977c0e1d8ef9aef7d2b7f024a82b79e05d2b3d31e5bf05a",
+  "sourceVerifiedUnchanged": true,
+  "nativePolicyFailuresRetained": true,
+  "infrastructureAttemptsExcluded": 0,
+  "perTaskResults": [
+    {
+      "task": "arrange_largest_number_random",
+      "completed": 25,
+      "successes": 20
+    },
+    {
+      "task": "fold_clothes_random",
+      "completed": 25,
+      "successes": 15
+    },
+    {
+      "task": "hang_mugs_random",
+      "completed": 25,
+      "successes": 2
+    },
+    {
+      "task": "make_toast_random",
+      "completed": 25,
+      "successes": 16
+    },
+    {
+      "task": "pack_objects_into_box_random",
+      "completed": 25,
+      "successes": 9
+    },
+    {
+      "task": "pour_liquid_into_cup_random",
+      "completed": 25,
+      "successes": 12
+    },
+    {
+      "task": "push_T_random",
+      "completed": 25,
+      "successes": 25
+    },
+    {
+      "task": "sort_nesting_dolls_by_size_random",
+      "completed": 25,
+      "successes": 23
+    },
+    {
+      "task": "stack_blocks_random",
+      "completed": 25,
+      "successes": 25
+    },
+    {
+      "task": "stack_bowls_random",
+      "completed": 25,
+      "successes": 22
+    },
+    {
+      "task": "store_laptop_and_headphones_random",
+      "completed": 25,
+      "successes": 0
+    },
+    {
+      "task": "sweep_blocks_random",
+      "completed": 25,
+      "successes": 13
+    }
+  ],
+  "nativeCases": [
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 5,
+      "success": true,
+      "result_sha256": "fda9d87ce1dd7c719f928b080f78789c7ee398e9021783f46158bc8becac9751",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 6,
+      "success": false,
+      "result_sha256": "6c489cd7c8c7306548cc81190c5a313971e9961ec887120f3a0a9fffc2cc4c30",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "88f63cdf69a5ac80e720833261b366792126fe5a7a4fdc8a97a0e01b18b7b7d6",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 8,
+      "success": true,
+      "result_sha256": "fdda9b72344693e3e32b81220391e3e5f29f57ad53f1a888babf05bc22e6bd9a",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 9,
+      "success": true,
+      "result_sha256": "58d64eb518af4a5ae31f56f96c476c5b5024aec2622ae21ae5b57966df71431b",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 10,
+      "success": true,
+      "result_sha256": "e8829ee84fb54c6657cf15524159624745bfc22e532148df847266696ba5660c",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 11,
+      "success": true,
+      "result_sha256": "2eca29acc63875bd734f0fd2d28079ac8ad6065223e7233b01f70d74c4115038",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 12,
+      "success": true,
+      "result_sha256": "dd9198edb9d302ffa694eb20074f91e04438c12f561d7fe024a5adc77288015c",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "187e45b1ac01ed1e64c29007f4f4a7a99d3ed5d4c0aff7ee449ef9757ecab744",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "570d17f7922c65a91446cea45984dfefda0ef18ac011b8512c9ebc4ba74fb642",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "aa6ade3254476b887bd0e5f8574e9d5fbefcca5630fffb614f2369fd9ed9789c",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 16,
+      "success": true,
+      "result_sha256": "ea8419d04785231a4c1673f9e5827a6058387eb09cfcca9b31a1d330290acb02",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 17,
+      "success": false,
+      "result_sha256": "b8f6e2a0831b1b7e2cfc4e5dce8dab71e786d53ec27b624203770d396f6c03ab",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "97a8180798f7d72f5385200618bdb08cf20bae6325320f639ce105c0e1d00555",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 19,
+      "success": true,
+      "result_sha256": "8bf44cfd58aa84e836237b1375a64f638e0ca352f4357d3a7a41f34ccd120ef5",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "5b343a6553beb810641b24a00b3bb107fc49493bc803fc34095a0c097c906b04",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 21,
+      "success": false,
+      "result_sha256": "9c91ecd679dea05de0d4098bf95c758855050479678577d2a707f4885536ce79",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "ed339ae5740ead078f7124251f6fa5ee7a5763d68b4ca463669e81b25df27347",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 23,
+      "success": true,
+      "result_sha256": "4d416c9eaf466bc8f35ccfa6225f99e5c245a997768d266f48b3458318688b08",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "79cbf3b86bdcdcef2f75bc64541fcd29f8b737192ff5fc8c90a1e3943f8d4a96",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 25,
+      "success": false,
+      "result_sha256": "7043269087f66001106d08e8e6676c3c42f3c50d8111567da6d8a6c9cd6d1e0f",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "d1a3d969174a1ac8b0842835543e019a133862036c86e59a1e46bbb62552c341",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "07c467bb6faf04e25e077c2cba669f7dc32a359cc52a1725f367c2a02f0c7d81",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "01f6015f137d358b47d4f1843ba718e258642e58010d706e0543ac504cf9abb6",
+      "step_limit": 1050
+    },
+    {
+      "task": "arrange_largest_number",
+      "seed": 0,
+      "layout": 29,
+      "success": true,
+      "result_sha256": "e98e6fce011a20a012aed1ac94659a977e26356749b99021884ccfa33a37122a",
+      "step_limit": 1050
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 5,
+      "success": true,
+      "result_sha256": "e73c423fafc7ff2f1c7f39099be8242b01587b3d202dd4171e0cae25c4c8d723",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 6,
+      "success": false,
+      "result_sha256": "ec4206d584d261b4890647ec2fd61fa4d31992668747256731f5dc112b41bd07",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 7,
+      "success": false,
+      "result_sha256": "b7b6b39e0b54ff24ec9de118c9cbcb214e64e82e71cb75cb84341df56818f44d",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 8,
+      "success": true,
+      "result_sha256": "a408f9208459b8c247af7d5ac4ae92e8d51a48b50633f871159ae1b7df4be16d",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 9,
+      "success": false,
+      "result_sha256": "ff1a9a52b0276541d0acae78c915b098860fad1b1c645d135a7e283ca805807a",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 10,
+      "success": false,
+      "result_sha256": "2e51b561b3931efa3a4f5b5b46e1aa3ff276e669feeb49110b7ccb51e9dc63a2",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 11,
+      "success": true,
+      "result_sha256": "a4ae203a2cfcdf7da7bb9b8941663f7bc5e28f7027258ee7b6b96b03b4657fdc",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 12,
+      "success": true,
+      "result_sha256": "62cdcba55823019b76020b831d4bb375a06fd35f5aba65563105c663cbb0c6ae",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 13,
+      "success": false,
+      "result_sha256": "3b7ac748fa5b3a9b4733bb180e84b35c7118a5b2bc5bf5cb57e215ac163b2557",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "d6d36ad67189d93648839e895d6b5daaae9ef6585c53cc0e2dfb5a9afdac9130",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "d413ca73fd792b5b9ab31f8dae105afba4fa50716657bfb41fbe81fe0d3a3d2e",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 16,
+      "success": false,
+      "result_sha256": "7b4256a9d6730aa5abab81d32c6ce532b8074313a1efa1c9aafc0e811e74ae35",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 17,
+      "success": true,
+      "result_sha256": "c9969c95fe45d59c2b6fb3630369a2ec2949766fbf9b8b9d84781f92a2373a05",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "0a818988c2ead8e490faafd886b02a34a4fa97b128d2750fa580af83e8e35ef9",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 19,
+      "success": false,
+      "result_sha256": "c1053f731fb7cb20b188d39ccb44be9c5b881acfbfeb1abd6bb33ffc3cff50a2",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "f42da3428ebf23322408a37b3dba30b6624d3004e35fb145967ee19022beb285",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 21,
+      "success": true,
+      "result_sha256": "62f2cf3b70a6662ce2a8dee559686e172c5a898166a0c8726aa6ca0f6d4afd94",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "b0c4824b4f1202faa2f4e75d707de9583c330dccf1eba6a1a259f545a1821dc9",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 23,
+      "success": false,
+      "result_sha256": "e27bd7731a3b8d90b9f7c6f4cf00649494e3e979f945f2838835afd3c5088463",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "12db1ae6c8d423f9fa15f3c6dd2519f280e23f295280194be5c6e4f2b7f5515e",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "09c9109e3c68e708549520ca0fac28246991221c2b4ca142ed1fa3f6a855ec3b",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "6d450c2fbbe9dbeeaf20d57c2d8295f0dff9b3798998a232d5a626d9cb514916",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "88b6ecdf9645f217512caef25fbc6412f96b42e7e6c74fcf60991e385fc4fa4e",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "558cdd07878abbed5da1af2541fab2f50b297a81d5d15889be6663599f89f107",
+      "step_limit": 500
+    },
+    {
+      "task": "fold_clothes",
+      "seed": 0,
+      "layout": 29,
+      "success": false,
+      "result_sha256": "1904046c21aea668b616fc8379256c9bfb0d43a3747296bdfbd50ea9d0b79785",
+      "step_limit": 500
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 5,
+      "success": false,
+      "result_sha256": "8e097945353555a95f633d9a80ab47660508ced0af9d534fd3a5e7c6051cdaab",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 6,
+      "success": true,
+      "result_sha256": "3a606b030dc56106c11180512411413a2df48048b471fa44ef83d84e996c7ce0",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 7,
+      "success": false,
+      "result_sha256": "8457170ac3a86e2d8495c0828e9f6a05d2f2a30a42d70d4bc5952f35a9a83955",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 8,
+      "success": false,
+      "result_sha256": "ebee1777aad97cff99e8202763680b9b55e8b8d6ef2b2a210500dcadc64115ef",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 9,
+      "success": false,
+      "result_sha256": "a61b395333498a96c6496b8cee1236bde3c8bf9d8422f4129aedc87edd2f6b27",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 10,
+      "success": false,
+      "result_sha256": "51387f6d2cafefec8ca6185ddfcc6d7d73575448557a896aa0990e2e91f8be3c",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 11,
+      "success": false,
+      "result_sha256": "b54f167f07554865060cbcbb7136879fd864e9b99bf380a7cf70c2fae7429a11",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 12,
+      "success": false,
+      "result_sha256": "421b2cde5701fa2f98fc7ba9343566af8f1bd93c367e257f3b0fadcabd5b92f0",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 13,
+      "success": false,
+      "result_sha256": "3daa4cb9cf6149c0859547c3ca1923b1766785acf6f28dface8cb08299044a8f",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 14,
+      "success": false,
+      "result_sha256": "ba42f268251f420669d6851979a3d4e3ef3c5e3613ef04260b750d40546c9cca",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 15,
+      "success": false,
+      "result_sha256": "8a0467ed27e89d27954265a9222a7e698a5d70db6f9a4f4fb8b46453650a20d6",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 16,
+      "success": false,
+      "result_sha256": "115ac0fca8a47f05a68352d676776fdaa56d0c028a93e1a6fd4366959b45484b",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 17,
+      "success": false,
+      "result_sha256": "5fe44d56a94ca9bf4d6da2b9b674a9ef151da4d2dd7efc81acae31d2bee5f7d5",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "78a7d3f2901011d076e0b567697724db55830b68b14f9919add785b67b50df4d",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 19,
+      "success": false,
+      "result_sha256": "6d5b61bc15aaa579479fa95c9fca40f661f40c2362b90f583fed6667cc6ccfc0",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 20,
+      "success": false,
+      "result_sha256": "1ffd96e32367ccc810bf94d110c502f83b3c92ed575b4a29ecaecd8e24a6ae03",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 21,
+      "success": false,
+      "result_sha256": "35833f0d06dc2ed236783595b19fa752f6d8e7bfd13d3158cc8a4db083c389a0",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 22,
+      "success": false,
+      "result_sha256": "b23f9b9c472d9ed5eb1c017578f15f3a283325e0788d747fc6416fb0aa07d1fb",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 23,
+      "success": false,
+      "result_sha256": "5fc868008d1cbcc6c1e85a6112a3004ac50201da1d41252b51136b9a79f7c417",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 24,
+      "success": false,
+      "result_sha256": "8041c69721432ffe42f0888c0603403a0abb486a6449c5ee4625b2216a68e22a",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "5fb0f93388edd2954070c21d7410e8bb96d10963d099d5586885b106ce98135b",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 26,
+      "success": false,
+      "result_sha256": "3f409247bf97ab2a2c452900e5c21c14e78385a5acd8ece93b61b199136b094d",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 27,
+      "success": false,
+      "result_sha256": "d922d94b8cc6ce7dbb6c42d8a5b95838e1aa8402a32f355ce804cf0786651894",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 28,
+      "success": false,
+      "result_sha256": "63f4c9a6b28db9b58181aa6c1804d13810c65f5f970c780667c2e585df3c1ba8",
+      "step_limit": 800
+    },
+    {
+      "task": "hang_mugs",
+      "seed": 0,
+      "layout": 29,
+      "success": false,
+      "result_sha256": "0790682c234adb71699aed126bca15fa71022575ae28812944a43d5b24a2fa9a",
+      "step_limit": 800
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 5,
+      "success": false,
+      "result_sha256": "715b383097b45b7ea0c61ab23deed5ca70f8124a8cd16405f942c98c3f8013ec",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 6,
+      "success": true,
+      "result_sha256": "4fe50654e2bfc832cd9778e8e637608cd8d72732f25461d733e762df281fe607",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "614df7ba94721148f795e90b58922eacef1306f634597246178830ffb937e9f3",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 8,
+      "success": false,
+      "result_sha256": "4085d69ac3268e3681db218195d6d3306d1ebbec308d73acf0d0b4e37e4c8085",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 9,
+      "success": true,
+      "result_sha256": "46dbecec9faf646fb15a432e9c8ca6089d5e1c5249314c7c3e8ee4cea855d6ea",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 10,
+      "success": true,
+      "result_sha256": "799810ebf8b15dc4a7597adf4e312bd21278d7b96d770125244723ee72b21d04",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 11,
+      "success": false,
+      "result_sha256": "84e86b536a6615566c6955561a3d70d86800decb0f1411e819a80453233df2c7",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 12,
+      "success": true,
+      "result_sha256": "a5ed88586aad3d4cb8b0ff72c1a00c6a8ae9d1fc695f01f0653116161ace02dd",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "82b29429b443d1b4cf387fbba424d7865961d12a7fba27feac23b7615f4b300d",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "aa5c27a73123effc08b738999655653d6daf23968dd4b8af1a55f5fb27561c9d",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 15,
+      "success": false,
+      "result_sha256": "21cf6ebba41bdf20999b224ed0b51a5a410fd8c6d39ed5ad85895b60b18f1263",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 16,
+      "success": false,
+      "result_sha256": "4bb9a0dfed267936f15d845dde8bdc9de129d240e0a570699f1cb21717789693",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 17,
+      "success": true,
+      "result_sha256": "46cb6ddd7785851cb9f49207e2410d8d75720ad626d6621b5737a1f8682a3d9b",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "dbd03e1f5b3181cdb4b6a3448a404bd75586e0a00f7b3390469c97d1bdc8804e",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 19,
+      "success": true,
+      "result_sha256": "440e65a20f6d7c60ae29974b747acd2784d3ad9bc7881a1eed9a6890348157bb",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "78dc996db4c8bddcff537af5276faf4718d4cd4531fe1bf9d8bc2bde5d299a60",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 21,
+      "success": true,
+      "result_sha256": "b36c28b981289e98441ff58573cac1e9651091d86b8566f9dd9f84f202782814",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "8d6b38ec44b47ba91cb021d4e7d689f8457d0ba225208caa5f3b030ec087b7b3",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 23,
+      "success": true,
+      "result_sha256": "d7c4c2344a799a0b407ca3746294799050ecedc0f3c88691d0711d39a7700479",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "697e3adaac9a984b03d838d4f55093406abe851ba0ec6b1fc5b7c6771f76a81c",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 25,
+      "success": false,
+      "result_sha256": "4f7a6ffc6fb1902dc21248864461b6afdf7688d05fe47553792bc0b8d13e7a8f",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 26,
+      "success": false,
+      "result_sha256": "e6452a35cf35e822d188c30e717ece7c5e3b97cf55ade6d8533d722e377ac039",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "f1e28519c61f6b176e3486b622e7d79b9320a9885b95c1d554ada74f0e89dae4",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "d125ed64d0e60509b16fb2b840e7bf242e9f9db1f6cc92c1e01b85091e2c4d6f",
+      "step_limit": 1400
+    },
+    {
+      "task": "make_toast",
+      "seed": 0,
+      "layout": 29,
+      "success": false,
+      "result_sha256": "f8d033511bbf353eccfd9d28b2c9f1d9e9e02dcbf043147035893d5245b39e4c",
+      "step_limit": 1400
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 5,
+      "success": true,
+      "result_sha256": "54ff6dfc0c422817efd4c8814834ff5fcb7d03b886707efa46c06d88bbe061e3",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 6,
+      "success": true,
+      "result_sha256": "50490d7f6964ddb96f65022bd8cdf5619b6d35f09c1ade303fd9456c1b506fbf",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "d3f91819468a21866a95efd1190ccb6f37f18b9944bb9e2e51c6f8774d7c51f0",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 8,
+      "success": true,
+      "result_sha256": "796cfa41a59025e800e32712f71c3b578e31a90a5a721747cb52e8ee9307bde5",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 9,
+      "success": false,
+      "result_sha256": "fb075dc555012cf666be5c085f2b061849830b2d0d6b75c3c2f252960c8c1966",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 10,
+      "success": false,
+      "result_sha256": "2f077264c67ebc592dd3c4112da4e6df32d205d5aa45e65174398a7101d27f86",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 11,
+      "success": false,
+      "result_sha256": "2669b9986ec31fa3b4002c813a468dbc174cc5a47eef960ae595e9a0b4131080",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 12,
+      "success": false,
+      "result_sha256": "79d4860640d95674a1c03575f2e816750aa668917bf191d14684391d8ace70e7",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 13,
+      "success": false,
+      "result_sha256": "fcde68491c513be3de916002273c1d8454252a541bee6383fde77e3d05d20e3d",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 14,
+      "success": false,
+      "result_sha256": "9cdf10abf34b9510996e4ccc1ed7f73fcbf9e60c5825ad2311f1842db73e1bb3",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "dbbef73491d7f575c4e7a3ba64586929c57b5086367a55f7cc388c4ad4e490bb",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 16,
+      "success": true,
+      "result_sha256": "1cebb78f4f940fc225ca22b211b8619b4f2f9cbba3431f846ad9265f74cac3e2",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 17,
+      "success": true,
+      "result_sha256": "fa03c59f001884c00493b30e04fa9b8855ea39f81493fac4c56fc1988e78cd39",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "0fdb328efef30314a6e3238edc40bf04bc0c8d193b72eccd6bdb048337008875",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 19,
+      "success": false,
+      "result_sha256": "8a6f8e6b35814f81380bccd4a8abef7ba8df5d065d49a53fb175cc8a8d7e9d8e",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "82bee331f28eafd89553bbbc2396bf64206ebef9e33d7b9cca48918ace37e94f",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 21,
+      "success": false,
+      "result_sha256": "72c8ed8e53df68e21aef3df24f63540f2f70543ff9b0ed07457ac5604b896244",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 22,
+      "success": false,
+      "result_sha256": "2ef90324999fa78ab51205132282b17717fc9c4847e8ef2dbefb671502850b49",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 23,
+      "success": false,
+      "result_sha256": "93fb51e64e3a40041cd7f640bc34f142784cedec531572068a57daf882998792",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 24,
+      "success": false,
+      "result_sha256": "43b8e4a5155ee6b712dd072eb680f3e0ade92bbfa87384172462142d309282f5",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 25,
+      "success": false,
+      "result_sha256": "4ddc35aebc280f58b396c0d8ab52047606ef4f4c692316005f2bf01bb795af19",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "a69e75eed61dc9a433c982b8becf67c2a4925ac485af5fc2e0b37c8e2ba3d11e",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 27,
+      "success": false,
+      "result_sha256": "3b78d96b4611bf6439490498edfb39cf889da224a8ced418252831a62014d868",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 28,
+      "success": false,
+      "result_sha256": "5a5192d95dc607e38d3177fd6f7612e0fe29cdfd9346642ff082701e7af843c8",
+      "step_limit": 1300
+    },
+    {
+      "task": "pack_objects_into_box",
+      "seed": 0,
+      "layout": 29,
+      "success": false,
+      "result_sha256": "27e299969958d193a2ca7b280a21e14145c41482142b43e34a20a8ad5b25c450",
+      "step_limit": 1300
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 5,
+      "success": false,
+      "result_sha256": "6d8e07f727d40427d5ac7c6f48217b8f8fce13a3088cb48a7bc622c64a94f388",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 6,
+      "success": false,
+      "result_sha256": "827755f5275b44ca743045288ba10aedc28301018918917fe6a8bb4fa0b1f175",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "985302cb0efad8a5bbbbaa7ad2c077c4ff7cab7b3c3b93b98aaf077879e19d11",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 8,
+      "success": false,
+      "result_sha256": "8a1344d65badf44e0acff703b47845403ad74ebaf2e3e422718bc2e97bb1b06b",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 9,
+      "success": false,
+      "result_sha256": "da6ab02df4ff7d1d4557ce4095e6996d83f85bc111047725b99bf11a36b355c7",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 10,
+      "success": false,
+      "result_sha256": "ad6bcef59ee1daf6a982a1768c01a8da0a7c35913a893d4411981b09dfa93453",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 11,
+      "success": true,
+      "result_sha256": "7de15f076917f020ea3a0bb2a950258c7972d03541de27f884f807ac1cfb881f",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 12,
+      "success": false,
+      "result_sha256": "16c4f0e406bd1a2ae584321b83a85a7e73934aff8bad93d1e5408ddd5b295267",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "576a12c8c2d864567c9d5ff323b53730cd3b36fb69e8f6036a7d108473b499ed",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 14,
+      "success": false,
+      "result_sha256": "c5d20d8f11104734dd022121d17a952e85ee4be7a20b96c1023b889bec5aaf5b",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 15,
+      "success": false,
+      "result_sha256": "a3057dc63d0622637c89b8df6412d04eaeae99802c1d2082dc40a862b035671d",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 16,
+      "success": false,
+      "result_sha256": "37d1c77ace27b1fe7ad051b1f98fc3bea1894fd55984a6ec123428a2292693dd",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 17,
+      "success": false,
+      "result_sha256": "c7a96cff25507b0e73e3bf9836ec72492bd415ec57d1862bfafe8b0c58e5398f",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "8d710c3ce5836183179364e5dc4f6907fc598b2c37505132ec98d8073231a5d2",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 19,
+      "success": true,
+      "result_sha256": "f34694133c2c35291f4baab9de3e480dca3d8501b11218a719411ef51e4d736c",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "e643df33236ac27dc27a87e03735b03fb537b323481b5686b2754198f5ce1528",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 21,
+      "success": true,
+      "result_sha256": "3438a822636aee34aa2c9c2e38204526f16ccec1db795d7fcb6b4f556a2e54a0",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 22,
+      "success": false,
+      "result_sha256": "f31b892939c09289bd75d25f0395e2c5a41fd9e82864da202847a4c79cf14280",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 23,
+      "success": true,
+      "result_sha256": "5871f7862ad8091d89b554bb5e1cfa43fdf066532f106ca34984d580feeca4d0",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "7c8311363e42c60c686166dac8fd9326b940fa7471fdb9dac4309bdb39e9ee0b",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "db3146dcf6f0ff997a4ce2064851bef7fdaf30d6a4c0d1d6c42de32e1cf85ea4",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "f02801890bc410cdff12de206e9d969f491a6904faf932a0ca94ecb41e10c59d",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "aa2d7ba7ce14a753696a4efac596d97130aba99034e01ecc80ba17f04ac5d653",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "07f00097328bacb341460967a5ce85fe0e79a3b462f1e7e4ab33f07a0d29563f",
+      "step_limit": 400
+    },
+    {
+      "task": "pour_liquid_into_cup",
+      "seed": 0,
+      "layout": 29,
+      "success": false,
+      "result_sha256": "d084e50826df1787040d9cb386182d043b523b61f36706ab659dfec6b4a33273",
+      "step_limit": 400
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 5,
+      "success": true,
+      "result_sha256": "9986c065393a1a8734bf5fb72920f06c5a830b0e3a546f894194eb2afdb226d0",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 6,
+      "success": true,
+      "result_sha256": "42004dec99110e409ebf48cfb39d006a6c92c4723e859fa5ce3706f7670d7482",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "2d11e2de23b90990c1f05ee00c4a5f0a6a64d6c16a3747d4d6c046e645c69e2b",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 8,
+      "success": true,
+      "result_sha256": "9c24e2c0a1962cf561636bb15176f1b289c2053fcaf3e723c60c8e8dce423af8",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 9,
+      "success": true,
+      "result_sha256": "c2735457aa56f389749edcf0f5ebdc39d2289cb2dce06a12cb7a5b99b36a1cf7",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 10,
+      "success": true,
+      "result_sha256": "fc89a83d8cf95323dc13541d65343f30d1ef36b7e08d64aadec5c016b86f1082",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 11,
+      "success": true,
+      "result_sha256": "653448993eb199f023a2b8c58b7a5b3318eef1082a1568cf4e6c4c544c8168f5",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 12,
+      "success": true,
+      "result_sha256": "33202ebeb684a4f1145d6f002dd4248e4bb790d54d223e505b8433f5e8f170a4",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "4f3c593826149c3eff59a963a68b826fa00bdae1578c73563059b51eeea5d2dc",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "c695832e38aafe5514793d7f2cbc34444beb7731add822a76bf2aac8765b8b51",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "73b2961740de03a7f419077a80318db35a3c23723385df2793430bc30cccb0c0",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 16,
+      "success": true,
+      "result_sha256": "347e9b0522e1975c09e4689cd981d0cf9ce5106a6f6680c2a7496cfdfc39670b",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 17,
+      "success": true,
+      "result_sha256": "0225605612796dbcc69aa8242ec544599114bb509c113f34b96ae824f33aa81b",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 18,
+      "success": true,
+      "result_sha256": "104e7faa8487469bcffb08bd811cac3e8bb162c4246d099aca741c0e20c5991b",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 19,
+      "success": true,
+      "result_sha256": "4808bbd66a6bde90c753face8d1bf76baf19b715cf21b17db0e9486c10a8d5ec",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "181f97e3cf1e3d27afff41d2e4b323489c9064e953517e6acf9fcd19d2e74cce",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 21,
+      "success": true,
+      "result_sha256": "48d4e7aac90c2b86af7b2e8754b01b6ebc0c3136cf207a15875cbec094ba87fe",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "1c1f0aaa0ddc01b36da0fc631e0ea1efd5e90be05be74b39f50307e78826c2db",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 23,
+      "success": true,
+      "result_sha256": "8c7fc2bca1be55fbf4a109b67f3639993dd3605d3e754aadc4c75e55c60cfeff",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "84a06bce5f4dd8f9a126e42138529d91fbb4ccc96d440ee27c55ba6dbd609c66",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "60ea3ba60873a239964712ea80aaadb24cf8dbf52cd4eafe5ddbf79d2a29411a",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "0c80e6f1c89fd94ec156d0c81f94d6a6252f7f295ea5cf69d118461d120d4e53",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "6b45271df21ed3f97aaaf5d11ce0fa225ad63a7682e4743392bcef333e32ddef",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "3f8498d73f875500859464af47304acb389a2926169dbe57166fad77e04d85a9",
+      "step_limit": 600
+    },
+    {
+      "task": "push_T",
+      "seed": 0,
+      "layout": 29,
+      "success": true,
+      "result_sha256": "35acce80cb92b10bcca14b117344377ee08929fd6b990c5c97b46f403e2a2bf0",
+      "step_limit": 600
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 5,
+      "success": true,
+      "result_sha256": "2f902e8a3f8664f87ecba7d2e04744b72486f14dbd510a3616f085fdb52b3f57",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 6,
+      "success": true,
+      "result_sha256": "350727c2fe18e77614713be84c76c08dff09c0483341274cfc9c7ad3bbec3bca",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "b948ecd1a42d7f53d78545cbf13397678aeda277b4025a56fdfc8118dbf62056",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 8,
+      "success": false,
+      "result_sha256": "7f0b6b32fb44b32982f3390485bcf5ad0639a7d4b6512f46be27daf72d57f3b6",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 9,
+      "success": true,
+      "result_sha256": "de9d926051e055086ace000adc9a09f3292a097447d551b5dbdbc4776ba09c4f",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 10,
+      "success": false,
+      "result_sha256": "2c8d0455f9220ad9ca2c0df843d4a12d3471a2c73780c78f9a35b367440db178",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 11,
+      "success": true,
+      "result_sha256": "1eb71b9f275a2b68b6d9d00db6b9f041019e07e5487c45014e687df63036dfbb",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 12,
+      "success": true,
+      "result_sha256": "f812c46205f83e2a73b8c4774997c061a0380ac4f3e59b157801f94c100482d3",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "f4ce82fcea219f03856a618c83fc46fd2f800df917cec6d3565af53360817865",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "4bdb34ee5ddd5700f19ba3b03dd5ec39d126644edae08178f12fe7ea6f4921ec",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "63b7f95cfc5c04e5d7f0aa3db09f4860ede05a1240919f5e31b591870a0df002",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 16,
+      "success": true,
+      "result_sha256": "cb8e1e2a0454062cfdbf4ab5e7563b92ffe6f230c3da38bc577b14367e9216e6",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 17,
+      "success": true,
+      "result_sha256": "f5101eaf50f09334481e627d7fb6304e1753ce6bdf5e692e50e86dcebed7fe2a",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 18,
+      "success": true,
+      "result_sha256": "2c878407a72274bea1eb03dc25bab2c00f1ce5a43bf0308615e2dfcaee7283ef",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 19,
+      "success": true,
+      "result_sha256": "4d6b1847f71a258f7fdd2c6368b4ef5fb38ca7c41c5c8d159dc3ec6f5ee907fd",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "bb765c0f6868dc4e63f4d5d687614a4e41b2f2cc92a05c3567ef4c8155cff809",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 21,
+      "success": true,
+      "result_sha256": "71feb3edf2e911d2b8bb3af3b714f0f0bce8e38e4213c8c9be2f170dae0517fc",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "fa4c0e18528e8c347f4af7069f628a4bad0dcb4e548015fde94a77779fd9ce44",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 23,
+      "success": true,
+      "result_sha256": "ec4f1c2103bfbb580c03606fbfab72a47239c95ded0bc93302c4277c14eb544e",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "e65c7f27e74ce3531deb8a4aead20d66a00ea8d92baf3e42d972e6e089ce6267",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "d430fe7efe177d8a45b497726970593d52037966633dd4f51c63095c9df9d14f",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "99a91af16288188ad5d1803bfe3e1abc1fcc02b626b16af3e95716d9a33a2c92",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "29017690d7138a51187efceb935abaa3711ed110262c7fa94e05b84f4bee430d",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "53a135cb73637a33c99e43f226d3ed74eab41df0c0867fa06704bfcc4a7d54c8",
+      "step_limit": 1050
+    },
+    {
+      "task": "sort_nesting_dolls_by_size",
+      "seed": 0,
+      "layout": 29,
+      "success": true,
+      "result_sha256": "212495302b44ab96ddcddcca71d6aa63f520cbcb08cb9203a7423b79f93ed4f8",
+      "step_limit": 1050
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 5,
+      "success": true,
+      "result_sha256": "385e9bf8970282efa67d943f6e6c60c1c963663e8381e47d657133e42a6675b3",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 6,
+      "success": true,
+      "result_sha256": "bfee1f7f3d2c438e255db8388d7c9f358be4b477f08320abec588d3d3c99abf3",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "af9ec9f0d066c219e1f404375917cf11c60a18a38c0aa40df806f521c85d35aa",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 8,
+      "success": true,
+      "result_sha256": "124df9731761e9c1bf8223542c8fabb3807edac41f8df4b5e20f6f1d9b2a3930",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 9,
+      "success": true,
+      "result_sha256": "9f2f117e53dee7a30856235afb7c4d0f2af62cb1aeb5e62aea5b407c9ddffeb3",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 10,
+      "success": true,
+      "result_sha256": "2d562867987b0eb0b5873503514c7ae0040b89c560124d9c9adc11c982065ad6",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 11,
+      "success": true,
+      "result_sha256": "9e279034a01c640e7c23f10dc2b0e8d1c0e852e451a48391253fada1d66b0901",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 12,
+      "success": true,
+      "result_sha256": "0509a72dac0dd06b238faafb4211cc5469fe6b34df0da9dab6f91e5b156e9d4b",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "a463f1c88e5a9c7d56c0b652f6043e9033251b5d139fe27e51879c37fd3f2577",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "a92301401331ddde8be27619f23b652b56b6e48c3dde7b0bfebc3d86de9cece6",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "373794632000916a734d14ad5650eda17055620c2dfd8937ca033223c1fcfb09",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 16,
+      "success": true,
+      "result_sha256": "49b65000371d2fac12165f8c98227848954b762ad955de69eb1c37136534c734",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 17,
+      "success": true,
+      "result_sha256": "9b9d300e7164f23846c9c8d1736298ae43ff71f05e0bab1fc82a13be1107e987",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 18,
+      "success": true,
+      "result_sha256": "64856926dc5bc5bed2e806a743a3400e2e73b86086629268908671e07b01087a",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 19,
+      "success": true,
+      "result_sha256": "41ae7446aa7836ae2c2f96f4f0420c3c3bccb2a62afca78464d5d41a384bdc01",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "a6fedc6e77e06ba823b2fcfb8870e9244edc34a05039bf159974e57502bd4c9c",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 21,
+      "success": true,
+      "result_sha256": "8e669698e7bde701afc6f8990d51dfd646381609161f92a9dd15f7ed531a2a94",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "8124e4d971249bf7ef048eedcdf8e2868631a664844d760cf79906c8c46ff7bb",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 23,
+      "success": true,
+      "result_sha256": "5d95ceff26a0f66c8a0504f43478eb4a3134a4478c6c2f0cc5e3564d9619be95",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "ee6cdbdc181b50e879a262956b14f5e9e777beec2d247e425806429b6ebf7ba3",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "ea4798ec0c5b3f66fc0e73842f1f49553c2d527874303b56064893b0460813de",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "77a76cb1668b84a0e55e8191386d244895d0c9ed053d1337732dc7a31f36bbd8",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "b9090bb76a3a0c4978d3d1a039aae64dab171590d425d7cc4b13726e2610b23d",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "544d369fc35dbaddd15b294a46d7d1cf13e4d4e33e480438f5ceb7a6184582aa",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_blocks",
+      "seed": 0,
+      "layout": 29,
+      "success": true,
+      "result_sha256": "ecdeac4f91954cd873782326ce677d13cbecdc216df3ce1ca1e52b738feaf89d",
+      "step_limit": 550
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 5,
+      "success": false,
+      "result_sha256": "8524efdcfb08e2e827431b45d849bbb499c3cddf0c3c6cac5ba1b613a958bf5f",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 6,
+      "success": false,
+      "result_sha256": "67f28c506fce01f88222b4e64d50714929ed74745f083c0eae32060972621c35",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 7,
+      "success": true,
+      "result_sha256": "da52448737b847c775b1c37752af587abdddada5647fcf5afecd63102d2986a4",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 8,
+      "success": true,
+      "result_sha256": "c24826e3888677c25bdfcf80020ce7661cda9d0e3f81373c02a12048799e0ce6",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 9,
+      "success": true,
+      "result_sha256": "52fb06f32b0a527d36ab4b0738f5b16698755725707e9584078320478c0ad429",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 10,
+      "success": true,
+      "result_sha256": "42d8b5c664d98f74bca36066bc78e9dd1e73b5079c8077cf90374e5442446540",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 11,
+      "success": true,
+      "result_sha256": "373d07352b827ddd13c26f0970f76b30252cca2ae85b5ba23cf4088e2c900fb3",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 12,
+      "success": false,
+      "result_sha256": "d91fb800b2ae40c802c9aa225cf52e3666bef6828c30adf20802cc74bfd76217",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "b36af3fe224b646320459fb12b575d26fdedde51b87dbc2e6ab081b7e7c0fbee",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "58cc822cae4b4fad72aa4e1ccc4cf2d8f7c8b80e7adffbf6880798af4ee0e380",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "7605fda3332199578c74ad11bd344c8d5d0b367a40cf3971dd5e164d77ab0f70",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 16,
+      "success": true,
+      "result_sha256": "2bc49a023fa4a1b24de3c032bd502d73ee1e2e427d0358c655419b289dda4b91",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 17,
+      "success": true,
+      "result_sha256": "645b822999b35997a5be582bf58c77b931a72720c58ce1df01be2d38b38a9a66",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 18,
+      "success": true,
+      "result_sha256": "e264c9b23c3352eb1c4461f3704305906ebd44cce9f0138ff740c8f28cb2136c",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 19,
+      "success": true,
+      "result_sha256": "8b54476587263ab2a6bd3c173e2af9ec21bab4e6678d5b266d1463100a1a48fe",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 20,
+      "success": true,
+      "result_sha256": "fb4c8eaa1a284ba33eb65a77a0e69bd262b5cd15563c9e85c6fc4aeed52a4d0e",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 21,
+      "success": true,
+      "result_sha256": "9797850f50e45b6b539dec93e6bc46cb865ff6e16db8b547117053485617b0e3",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "f1bbe3fae9653d7a60163937faed98ea356913ef44317417799b4487f73db27a",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 23,
+      "success": true,
+      "result_sha256": "f10c398342e3f0075836fc4656c0e1635c41b061f634de74b51f73698a26b716",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "ad5b443f1f676cfe29e4e8556b736cf777232a2057debd720bda6243155f2363",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "f4aea179b987b16fada1b0f3eb03d8fa2ce603e1638159d39abd4be367c38963",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "dd23fe212a2b9d3b805a572814142e8c26d9f9888b542565c15bacf11f47ced7",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "88a465f4f32befc7d81a167e2ea17f5bf8dc261a26cbc151ca048ca6bed0950c",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "aec2f2c93c524061dededc205100f1ae045010191b38b1829bed6276cc1f5edc",
+      "step_limit": 800
+    },
+    {
+      "task": "stack_bowls",
+      "seed": 0,
+      "layout": 29,
+      "success": true,
+      "result_sha256": "1fe909a07fc27841bab0683b77bbd5d1268c5e36f094b78714291f77fd66e122",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 5,
+      "success": false,
+      "result_sha256": "d60327d5dbbbb10621782c4c9f3e3223e53912d2dd067a923da054610cf694cf",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 6,
+      "success": false,
+      "result_sha256": "f6b8e45196feee0d10b6bb31fd3571559922fd7ef53df541c18a141465276562",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 7,
+      "success": false,
+      "result_sha256": "f97062eaa3010658ea1a634baf80d6de7541d0c44c7672c8fe09ad198ab496f6",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 8,
+      "success": false,
+      "result_sha256": "e554d5a69e2a3cb151444a43bfc6f734532a844a8988e25009e9061555679fe1",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 9,
+      "success": false,
+      "result_sha256": "8c9af507c32f11f6b1e4b2dff18a1689f57444e7fdd996a940e837de55874c38",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 10,
+      "success": false,
+      "result_sha256": "27a8cb8cebc0a31c9148578d2ef0225a66d6a03ec52cf6fa72ccd69d100b6eda",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 11,
+      "success": false,
+      "result_sha256": "0f2a803e5f5300aacc0998e5094f4009b638d2adc6f03b49b27fa6341dbc56aa",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 12,
+      "success": false,
+      "result_sha256": "811544fb43f4926e9d381abae61eb07f51ea6fc8c8536cdb5f13e50d7a9e1a51",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 13,
+      "success": false,
+      "result_sha256": "b7cd2daff31cf1fec0b84b855f817a8ebe7b17872ce39d11ad4a8482d7b24db3",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 14,
+      "success": false,
+      "result_sha256": "49737e4e7afc3e0de03cee850b0b2a2ecfe82898b041bceb456d91255a3d847c",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 15,
+      "success": false,
+      "result_sha256": "636d7173c1d8e78334fffb7aa964f296a6357f0c2025af0c100d4817a6522f1c",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 16,
+      "success": false,
+      "result_sha256": "752d2a015a1af9ed164cac9a6c5f80fdd114c7408c21d49f5c27b9cf7e34a236",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 17,
+      "success": false,
+      "result_sha256": "e6b902671f91de24c5d8c068723d2b3bf20659f4206fe0ebd048f026b1674b2a",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "23e5fc31fc0be597a143aff559a5ee727a1fec139af4e0e584c3ac02d353838d",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 19,
+      "success": false,
+      "result_sha256": "4fad55d111ac311fa7de526b28e4eb8d55f594a5cbe21d0005c71da76ba2f324",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 20,
+      "success": false,
+      "result_sha256": "fa387c941bb28829ffceba6d5d95db9a36697eb6c38b180587219e02d69fcb9c",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 21,
+      "success": false,
+      "result_sha256": "29678144c6d79421cf663b3ddedbfe5b56a8c042ad3378a787c792700280867f",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 22,
+      "success": false,
+      "result_sha256": "53b8274924b4862c304d4a3d244c1dd26d2eb0fb9469ebcc17ab2c89986065c0",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 23,
+      "success": false,
+      "result_sha256": "95f518cc5e9d9e0baab37bf4773cedd003faef3feab7859e9b8cca62a454832f",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 24,
+      "success": false,
+      "result_sha256": "296d7ebb80249e56bb2b20aceb42830aa890776985bfb671587d3d582a040a15",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 25,
+      "success": false,
+      "result_sha256": "498be7a2e8d53d432f4c202550e5a61878f7ffa640368922690f78b53ed051fd",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 26,
+      "success": false,
+      "result_sha256": "b6e4f0b72144229e409b68ab7063f3f72afedcba9a96945ecda19bbf3f47cb9e",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 27,
+      "success": false,
+      "result_sha256": "0e4bc468550174292d7ec366518893695338d316d6eecac3bde46c6ab1af19b8",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 28,
+      "success": false,
+      "result_sha256": "1f44491fc3d4f8f53fb1a2b0abe174b17372e524a4b4d92d4e0fb224c05a50df",
+      "step_limit": 800
+    },
+    {
+      "task": "store_laptop_and_headphones",
+      "seed": 0,
+      "layout": 29,
+      "success": false,
+      "result_sha256": "92a55cc40af2e6cc55ddb2657d94d092abc43ab48fdd7b50d70b00b2271a7a39",
+      "step_limit": 800
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 5,
+      "success": false,
+      "result_sha256": "d993c6e589eda56afd0dcfeb0a65000da84c0950c7af416bd55ac0916870207f",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 6,
+      "success": true,
+      "result_sha256": "48b01fc1655b5099eedffd77f53e7726ac59e55eacf54fc9728aeb82eead92ae",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 7,
+      "success": false,
+      "result_sha256": "5fa499298a9207766ea2c271aace93bde83355dfc87989e80cdb94dcbc689e4d",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 8,
+      "success": true,
+      "result_sha256": "93b60fc14510fb43c1ce22521dd067d125879ec664e477ff23a1aae5fa5e32e7",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 9,
+      "success": false,
+      "result_sha256": "69056f9a19b4b1e4485bb21dd4df4b845c20e12a0676ffec0b589159d9f3ebe5",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 10,
+      "success": true,
+      "result_sha256": "85864a34046ff5b63bc0733c4211af935030ea11903da6393c5a61eb37ba8f91",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 11,
+      "success": false,
+      "result_sha256": "cdf0a4c6e58cadfc82b2f57ead270e6f2b0b9daa88176664502b2635baf9a2f5",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 12,
+      "success": false,
+      "result_sha256": "3e4ee169cbf326697d58b7a5e1fc86382d78e61ab31b6707c9ba7dfc40f415d5",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 13,
+      "success": true,
+      "result_sha256": "71a1e741635d496491a0d5882789b7f38221e768596f885a7bcb7cc94da4fed2",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 14,
+      "success": true,
+      "result_sha256": "3f86456de25cbe167edf479c866138364df63af9d573b775c59d165ae40c8db8",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 15,
+      "success": true,
+      "result_sha256": "2806a80f5265dd03a7943f3ea0ee8fd6cdfdc5a9dcbffd7cef80e4abf3e027bd",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 16,
+      "success": false,
+      "result_sha256": "f8c8063ed82971356146c08a297e7a9c62108240441706a2577639b0ba26d14d",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 17,
+      "success": false,
+      "result_sha256": "3aca97c17cf2238dff01c6f183f4161b1d57c9edc373dd3a8c15efa2f8b5fdbc",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 18,
+      "success": false,
+      "result_sha256": "9913dfd0db128b927d15deae3165397edb57e0767e6ee3a0f77a4408a3c99e1d",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 19,
+      "success": false,
+      "result_sha256": "4d17265367aed9c18f6cdb285d83e3fe644b9acc70dd8e21732f4b5ffbeff969",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 20,
+      "success": false,
+      "result_sha256": "c9159349d3d46c3c64cd32a58a9b1912d114f527e108d96a3019ff121a2f35cb",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 21,
+      "success": false,
+      "result_sha256": "ba19046c6f56e1262dba7ec07d0bf2dd51a6b46c917af5dea615764ef2962765",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 22,
+      "success": true,
+      "result_sha256": "1bfb05e2dff29b2c745b0c57d9518024658bcc74b9022003d347cb9b289d7701",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 23,
+      "success": false,
+      "result_sha256": "012a1f0018c2de3e951967b791d779cae62aaddc99ea7244e19eb5680ca4ff55",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 24,
+      "success": true,
+      "result_sha256": "a049156aa9fc40b0b1a0ab8f71684a11415686ccca6d80dc4b4940854f900c4e",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 25,
+      "success": true,
+      "result_sha256": "7557b912a35a6c45eeca49231f59fa072dd30ef8ef0836976ee34b4701d45cda",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 26,
+      "success": true,
+      "result_sha256": "611d299a5703b1eac695e137c4b0bd76e95be6948d64ffdbd0c67d466a77266a",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 27,
+      "success": true,
+      "result_sha256": "b325e983c0d4e9de932e8f3aa3fe568a9e5a8dbecf39e67b426a2893cc0d3a38",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 28,
+      "success": true,
+      "result_sha256": "b55111a0f59432996361b7f96407d42011ac21bf1bee538179a7e7499f4bb52f",
+      "step_limit": 1000
+    },
+    {
+      "task": "sweep_blocks",
+      "seed": 0,
+      "layout": 29,
+      "success": true,
+      "result_sha256": "baa1470e51e9ebd966c149ba5a55ae3330a3d4870d121de88ed2c1824ced01a6",
+      "step_limit": 1000
+    }
+  ],
+  "subset": "generalization",
+  "variant": "random",
+  "seed": 0,
+  "layouts": [
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29
+  ],
+  "protocol": {
+    "maxTurns": 100,
+    "budgetSeconds": 5400,
+    "imagesMax": 90,
+    "imagesLow": 60,
+    "motion": "v2",
+    "ladder": false,
+    "stepLimits": "Unchanged native task limits."
+  },
+  "controller": {
+    "evaluatedCommit": "0a45d59b62564a52546d5e321dcde37b753a7020",
+    "launcherSha256": "2654aa8ac181175db91e47db9b20a69fefb761efdbf0c413fd0aaa6428de047b",
+    "scope": "Archived experimental wrapper; not published to the code repository main."
+  }
+}

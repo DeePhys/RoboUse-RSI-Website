@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026.12.03",
+  "updatedAt": "2026.12.04",
   "methods": [
     {
       "id": "robo_probe",
@@ -18,22 +18,9 @@
       "url": "https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/pyrua_lean"
     },
     {
-      "id": "hexa_shell_preview",
-      "name": "HexaShell",
-      "variantLabel": "preview",
-      "url": "https://github.com/HexaFuture/HexaShell/tree/v1.0"
-    },
-    {
       "id": "hexa_shell",
       "name": "HexaShell",
-      "variantLabel": "w/o skills",
       "url": "https://github.com/HexaFuture/HexaShell"
-    },
-    {
-      "id": "hexa_shell_skills",
-      "name": "HexaShell",
-      "variantLabel": "w/ skills",
-      "url": "https://github.com/HexaFuture/HexaShell/tree/0a2099b227019e15fe2f86cce88aeb0d0d31abe0/skills"
     },
     {
       "id": "harness_vla",
@@ -60,10 +47,7 @@
     {
       "id": "robodojo",
       "name": "RoboDojo",
-      "notApplicableMethods": {
-        "hexa_shell_skills": "Task-specific Skills are not allowed by the RoboDojo agent-track protocol, and the official HexaShell RoboDojo Skills are not published."
-      },
-      "overviewSubLabel": "Generalization · Random",
+      "overviewSubLabel": "Generalization \u00b7 Random",
       "runsPerTask": 25,
       "defaultFilters": {
         "subset": "generalization",
@@ -121,7 +105,7 @@
       ],
       "slices": {
         "generalization|random": {
-          "note": "Task-averaged success rates (%) across 12 RoboDojo Generalization (Random) tasks. HexaShell Preview retains the historical task-tool result (78/300, 26.0%); the standard official-runtime rerun without Skills is in progress and will be reported separately. HexaShell with Skills is N/A: the agent-track protocol excludes task-specific guidance, and the official RoboDojo Skills are not published.",
+          "note": "12 RoboDojo Generalization Random tasks, 25 layouts/task (seed 0, layouts 5\u201329). HexaShell: 182/300 (60.7%), gpt-6-astra/high, 100 turns, 5,400 s, 90/60 image window; native task step limits apply. All valid native policy failures remain counted.",
           "results": [
             {
               "methodId": "harness_vla",
@@ -136,12 +120,12 @@
               "successRate": 0.306
             },
             {
-              "methodId": "hexa_shell_preview",
-              "successRate": 0.26
-            },
-            {
               "methodId": "robo_probe",
               "successRate": 0.207
+            },
+            {
+              "methodId": "hexa_shell",
+              "successRate": 0.6066666666666667
             }
           ],
           "tasks": [
@@ -153,7 +137,7 @@
                 "pyrua_lean": 0.56,
                 "harness_vla": 0.88,
                 "spotter": 0.8,
-                "hexa_shell_preview": 0.88
+                "hexa_shell": 0.88
               }
             },
             {
@@ -164,7 +148,7 @@
                 "pyrua_lean": 0.56,
                 "harness_vla": 0.68,
                 "spotter": 0.0,
-                "hexa_shell_preview": 0.88
+                "hexa_shell": 1.0
               }
             },
             {
@@ -174,7 +158,7 @@
                 "robo_probe": 0.0,
                 "pyrua_lean": 0.12,
                 "harness_vla": 0.0,
-                "hexa_shell_preview": 0.0
+                "hexa_shell": 0.36
               }
             },
             {
@@ -185,7 +169,7 @@
                 "pyrua_lean": 0.6,
                 "harness_vla": 0.64,
                 "spotter": 0.64,
-                "hexa_shell_preview": 0.28
+                "hexa_shell": 0.6
               }
             },
             {
@@ -196,7 +180,7 @@
                 "pyrua_lean": 0.2,
                 "harness_vla": 0.0,
                 "spotter": 0.08,
-                "hexa_shell_preview": 0.04
+                "hexa_shell": 0.08
               }
             },
             {
@@ -207,7 +191,7 @@
                 "pyrua_lean": 0.08,
                 "harness_vla": 0.0625,
                 "spotter": 0.36,
-                "hexa_shell_preview": 0.08
+                "hexa_shell": 0.52
               }
             },
             {
@@ -218,7 +202,7 @@
                 "pyrua_lean": 0.04,
                 "harness_vla": 0.48,
                 "spotter": 0.52,
-                "hexa_shell_preview": 0.0
+                "hexa_shell": 0.48
               }
             },
             {
@@ -229,7 +213,7 @@
                 "pyrua_lean": 0.12,
                 "harness_vla": 0.32,
                 "spotter": 0.32,
-                "hexa_shell_preview": 0.0
+                "hexa_shell": 0.64
               }
             },
             {
@@ -240,7 +224,7 @@
                 "pyrua_lean": 0.56,
                 "harness_vla": 0.48,
                 "spotter": 0.04,
-                "hexa_shell_preview": 0.12
+                "hexa_shell": 0.8
               }
             },
             {
@@ -251,7 +235,7 @@
                 "pyrua_lean": 0.6,
                 "harness_vla": 0.071,
                 "spotter": 0.08,
-                "hexa_shell_preview": 0.04
+                "hexa_shell": 0.92
               }
             },
             {
@@ -262,7 +246,7 @@
                 "pyrua_lean": 0.0,
                 "harness_vla": 0.16,
                 "spotter": 0.19,
-                "hexa_shell_preview": 0.0
+                "hexa_shell": 0.0
               }
             },
             {
@@ -273,10 +257,11 @@
                 "pyrua_lean": 1.0,
                 "harness_vla": 0.92,
                 "spotter": 0.333,
-                "hexa_shell_preview": 0.8
+                "hexa_shell": 1.0
               }
             }
-          ]
+          ],
+          "evidenceUrl": "./data/hexashell-latest-robodojo-2026-12-04.json"
         }
       }
     },
@@ -313,12 +298,8 @@
       ],
       "slices": {
         "composite_seen": {
-          "note": "Task-averaged success rates (%) across 16 RoboCasa365 Composite-Seen kitchen tasks. HexaShell + Skills (408/480, 85.0%) is the upstream Casa-Pretrain50 paper result on held-out states 20–49, not a RoboUse-RSI rerun of current source. Other methods retain their previously published measurements.",
+          "note": "Task-averaged success rates (%) across 16 RoboCasa365 Composite-Seen kitchen tasks. The latest HexaShell evaluation is in progress: 25 held-out states/task (20\u201344), 400 episodes total, gpt-6-astra/high. Its result will be published after the complete native cohort is verified. Other methods retain their previously published measurements.",
           "results": [
-            {
-              "methodId": "hexa_shell_skills",
-              "successRate": 0.85
-            },
             {
               "methodId": "spotter",
               "successRate": 0.451
@@ -339,8 +320,7 @@
               "values": {
                 "pyrua_lean": 0.0,
                 "harness_vla": 0.2,
-                "spotter": 0.16,
-                "hexa_shell_skills": 0.933
+                "spotter": 0.16
               }
             },
             {
@@ -349,8 +329,7 @@
               "values": {
                 "pyrua_lean": 0.385,
                 "harness_vla": 0.0,
-                "spotter": 0.0,
-                "hexa_shell_skills": 0.833
+                "spotter": 0.0
               }
             },
             {
@@ -359,8 +338,7 @@
               "values": {
                 "pyrua_lean": 0.538,
                 "harness_vla": 0.36,
-                "spotter": 0.24,
-                "hexa_shell_skills": 0.933
+                "spotter": 0.24
               }
             },
             {
@@ -369,8 +347,7 @@
               "values": {
                 "pyrua_lean": 0.385,
                 "harness_vla": 0.8,
-                "spotter": 0.8,
-                "hexa_shell_skills": 0.9
+                "spotter": 0.8
               }
             },
             {
@@ -379,8 +356,7 @@
               "values": {
                 "pyrua_lean": 0.083,
                 "harness_vla": 0.28,
-                "spotter": 0.32,
-                "hexa_shell_skills": 0.433
+                "spotter": 0.32
               }
             },
             {
@@ -389,8 +365,7 @@
               "values": {
                 "pyrua_lean": 0.692,
                 "harness_vla": 0.64,
-                "spotter": 0.76,
-                "hexa_shell_skills": 1.0
+                "spotter": 0.76
               }
             },
             {
@@ -398,8 +373,7 @@
               "name": "PrepareCoffee",
               "values": {
                 "pyrua_lean": 0.0,
-                "harness_vla": 0.24,
-                "hexa_shell_skills": 0.8
+                "harness_vla": 0.24
               }
             },
             {
@@ -408,8 +382,7 @@
               "values": {
                 "pyrua_lean": 0.692,
                 "harness_vla": 0.56,
-                "spotter": 0.6,
-                "hexa_shell_skills": 0.867
+                "spotter": 0.6
               }
             },
             {
@@ -418,8 +391,7 @@
               "values": {
                 "pyrua_lean": 0.923,
                 "harness_vla": 0.2,
-                "spotter": 0.64,
-                "hexa_shell_skills": 1.0
+                "spotter": 0.64
               }
             },
             {
@@ -427,8 +399,7 @@
               "name": "SearingMeat",
               "values": {
                 "pyrua_lean": 0.083,
-                "harness_vla": 0.0,
-                "hexa_shell_skills": 0.933
+                "harness_vla": 0.0
               }
             },
             {
@@ -437,8 +408,7 @@
               "values": {
                 "pyrua_lean": 0.333,
                 "harness_vla": 0.36,
-                "spotter": 0.56,
-                "hexa_shell_skills": 0.833
+                "spotter": 0.56
               }
             },
             {
@@ -447,8 +417,7 @@
               "values": {
                 "pyrua_lean": 0.833,
                 "harness_vla": 0.52,
-                "spotter": 0.56,
-                "hexa_shell_skills": 0.933
+                "spotter": 0.56
               }
             },
             {
@@ -457,8 +426,7 @@
               "values": {
                 "pyrua_lean": 0.333,
                 "harness_vla": 0.36,
-                "spotter": 0.64,
-                "hexa_shell_skills": 0.567
+                "spotter": 0.64
               }
             },
             {
@@ -467,8 +435,7 @@
               "values": {
                 "pyrua_lean": 0.333,
                 "harness_vla": 0.04,
-                "spotter": 0.12,
-                "hexa_shell_skills": 0.933
+                "spotter": 0.12
               }
             },
             {
@@ -477,8 +444,7 @@
               "values": {
                 "pyrua_lean": 0.333,
                 "harness_vla": 0.08,
-                "spotter": 0.32,
-                "hexa_shell_skills": 0.833
+                "spotter": 0.32
               }
             },
             {
@@ -487,8 +453,7 @@
               "values": {
                 "pyrua_lean": 0.667,
                 "harness_vla": 0.44,
-                "spotter": 0.6,
-                "hexa_shell_skills": 0.867
+                "spotter": 0.6
               }
             }
           ]
@@ -498,7 +463,7 @@
     {
       "id": "libero_pro",
       "name": "LIBERO-PRO",
-      "overviewSubLabel": "LIBERO-10 · Swap",
+      "overviewSubLabel": "LIBERO-10 \u00b7 Swap",
       "runsPerTask": 25,
       "defaultFilters": {
         "suite": "libero_10",
@@ -560,7 +525,7 @@
       ],
       "slices": {
         "libero_10|swap": {
-          "note": "10 LIBERO-PRO (LIBERO-10 · Swap) tasks, 25 episodes/task. HexaShell + Skills: 248/250 (99.2%) on held-out states 20–44; the official comparison subset, states 20–29, scores 98/100 versus the upstream 94/100. HexaShell without Skills retains 171/250 (68.4%) and PyRUA-Lean 161/250 (64.4%), both on states 0–24, so their full means are not paired with the Skills run. The HexaShell and PyRUA-Lean runs use gpt-6-astra / high, 40 turns, and 7,200 s; HexaShell allows 520 control steps (+10 settling), PyRUA-Lean 10,000. Native verdicts determine success; 14 earlier PyRUA-Lean infrastructure attempts are excluded. Spotter scored 41/250 (16.4%) on states 0–24 using Pi0.5 with GPT-6.2-sol / xhigh and a 520-control-step budget.",
+          "note": "10 tasks, 25 held-out states/task (20\u201344). HexaShell: 169/250 (67.6%), gpt-6-astra/high, 40 turns, 7,200 s, 20/14 image window; 520 control steps (+10 settling). All valid native policy failures remain counted. PyRUA-Lean 161/250 (64.4%) and Spotter 41/250 (16.4%) retain states 0\u201324, so the full means use different state sets. PyRUA-Lean uses gpt-6-astra/high, 40 turns, 7,200 s and 10,000 control steps; its 14 earlier infrastructure attempts are excluded. Spotter uses Pi0.5 with GPT-6.2-sol/xhigh and 520 control steps. HexaShell was measured at 0a2099b; its LIBERO runtime and prompts match latest 761ad63 under the explicit model override (the changed defaults are unused).",
           "results": [
             {
               "methodId": "robo_probe",
@@ -571,16 +536,12 @@
               "successRate": 0.644
             },
             {
-              "methodId": "hexa_shell",
-              "successRate": 0.684
-            },
-            {
-              "methodId": "hexa_shell_skills",
-              "successRate": 0.992
-            },
-            {
               "methodId": "spotter",
               "successRate": 0.164
+            },
+            {
+              "methodId": "hexa_shell",
+              "successRate": 0.676
             }
           ],
           "tasks": [
@@ -590,8 +551,7 @@
               "values": {
                 "robo_probe": 0.28,
                 "pyrua_lean": 1.0,
-                "hexa_shell": 0.84,
-                "hexa_shell_skills": 1.0,
+                "hexa_shell": 0.8,
                 "spotter": 0.0
               }
             },
@@ -601,8 +561,7 @@
               "values": {
                 "robo_probe": 0.4,
                 "pyrua_lean": 0.96,
-                "hexa_shell": 0.96,
-                "hexa_shell_skills": 0.96,
+                "hexa_shell": 1.0,
                 "spotter": 0.28
               }
             },
@@ -613,7 +572,6 @@
                 "robo_probe": 0.32,
                 "pyrua_lean": 0.92,
                 "hexa_shell": 1.0,
-                "hexa_shell_skills": 1.0,
                 "spotter": 0.0
               }
             },
@@ -623,8 +581,7 @@
               "values": {
                 "robo_probe": 0.16,
                 "pyrua_lean": 0.92,
-                "hexa_shell": 0.52,
-                "hexa_shell_skills": 1.0,
+                "hexa_shell": 0.56,
                 "spotter": 0.0
               }
             },
@@ -634,8 +591,7 @@
               "values": {
                 "robo_probe": 0.04,
                 "pyrua_lean": 0.16,
-                "hexa_shell": 1.0,
-                "hexa_shell_skills": 1.0,
+                "hexa_shell": 0.96,
                 "spotter": 0.84
               }
             },
@@ -646,7 +602,6 @@
                 "robo_probe": 0.0,
                 "pyrua_lean": 0.52,
                 "hexa_shell": 0.96,
-                "hexa_shell_skills": 1.0,
                 "spotter": 0.2
               }
             },
@@ -656,8 +611,7 @@
               "values": {
                 "robo_probe": 0.08,
                 "pyrua_lean": 0.08,
-                "hexa_shell": 0.8,
-                "hexa_shell_skills": 1.0,
+                "hexa_shell": 0.76,
                 "spotter": 0.16
               }
             },
@@ -667,8 +621,7 @@
               "values": {
                 "robo_probe": 0.16,
                 "pyrua_lean": 1.0,
-                "hexa_shell": 0.24,
-                "hexa_shell_skills": 1.0,
+                "hexa_shell": 0.2,
                 "spotter": 0.16
               }
             },
@@ -679,7 +632,6 @@
                 "robo_probe": 0.16,
                 "pyrua_lean": 0.72,
                 "hexa_shell": 0.52,
-                "hexa_shell_skills": 1.0,
                 "spotter": 0.0
               }
             },
@@ -690,12 +642,11 @@
                 "robo_probe": 0.0,
                 "pyrua_lean": 0.16,
                 "hexa_shell": 0.0,
-                "hexa_shell_skills": 0.96,
                 "spotter": 0.0
               }
             }
           ],
-          "evidenceUrl": "./data/libero-10-swap-hexashell-skills-2026-12-03.json"
+          "evidenceUrl": "./data/hexashell-latest-libero_pro-2026-12-04.json"
         }
       }
     },

@@ -1,0 +1,2519 @@
+{
+  "schemaVersion": 1,
+  "methodId": "hexa_shell",
+  "method": "HexaShell",
+  "benchmarkId": "libero_pro",
+  "skillsEnabled": false,
+  "model": "gpt-6-astra",
+  "reasoningEffort": "high",
+  "completed": 250,
+  "successes": 169,
+  "successRate": 0.676,
+  "runsPerTask": 25,
+  "source": {
+    "repository": "https://github.com/HexaFuture/HexaShell",
+    "latestCommit": "761ad63a0a798a090ec1dd6ecd58ba64def9ffb9",
+    "measuredCommit": "0a2099b227019e15fe2f86cce88aeb0d0d31abe0",
+    "latestRuntimeEquivalentUnderExplicitModelOverride": true,
+    "equivalenceAudit": {
+      "filesChecked": 244,
+      "scope": "LIBERO native CLI/runtime, prompts, adapters, services, config and patches. The only relevant changes are default model strings, explicitly overridden in every scored record. Changed RoboCasa/RoboColiseum prompts, skills and RoboColiseum modules are not used by LIBERO.",
+      "explicitModelOverride": "gpt-6-astra"
+    }
+  },
+  "archiveSha256": "d65341948479fc3314b9d7887e1b9e0a039f5a659cd3f6446c7226e273f6392c",
+  "sourceVerifiedUnchanged": true,
+  "nativePolicyFailuresRetained": true,
+  "infrastructureAttemptsExcluded": 0,
+  "perTaskResults": [
+    {
+      "task": "libero_10_swap_t0",
+      "completed": 25,
+      "successes": 20
+    },
+    {
+      "task": "libero_10_swap_t1",
+      "completed": 25,
+      "successes": 25
+    },
+    {
+      "task": "libero_10_swap_t2",
+      "completed": 25,
+      "successes": 25
+    },
+    {
+      "task": "libero_10_swap_t3",
+      "completed": 25,
+      "successes": 14
+    },
+    {
+      "task": "libero_10_swap_t4",
+      "completed": 25,
+      "successes": 24
+    },
+    {
+      "task": "libero_10_swap_t5",
+      "completed": 25,
+      "successes": 24
+    },
+    {
+      "task": "libero_10_swap_t6",
+      "completed": 25,
+      "successes": 19
+    },
+    {
+      "task": "libero_10_swap_t7",
+      "completed": 25,
+      "successes": 5
+    },
+    {
+      "task": "libero_10_swap_t8",
+      "completed": 25,
+      "successes": 13
+    },
+    {
+      "task": "libero_10_swap_t9",
+      "completed": 25,
+      "successes": 0
+    }
+  ],
+  "nativeCases": [
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 20,
+      "success": true,
+      "sha256": "19120362cd26ca884dc75389e37e3b0e80eea3e136b1e8721473bf3d788c8913",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 21,
+      "success": false,
+      "sha256": "346f3578ef4898e8d684b06dec4922942a9a55c15e6da9d48c7ae459a073c6c7",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 22,
+      "success": true,
+      "sha256": "6c6176911bb5522d7d3618d54f7476339aec22eddc2d404f6a29868d405f33f4",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 23,
+      "success": true,
+      "sha256": "32ec036eb9fd1dffa5625924d196cbd793c02c58b5f1b88e1e045c03b75825f7",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 24,
+      "success": true,
+      "sha256": "731ef641eed4cd1a9a2ee38ec36f205ad7c494a073a35453bc9114f8a0188c3c",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 20,
+      "success": true,
+      "sha256": "c517aef198ac4e1566c8aced8ac05750073733f5b449219c1b9aec64cdc980d8",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 21,
+      "success": true,
+      "sha256": "ac85b7af5878f41fc2fcdff46649547ef6e49d187cc523a3f818408a9a7eb553",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 22,
+      "success": true,
+      "sha256": "0f1254e863258dfde0dde4a02ad1dbd4646fc919409388639b3ee38e76c59a35",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 23,
+      "success": true,
+      "sha256": "5ce14bacb3a7304104e4a53a704211289d261b1bf992a4284730aaf46216b2f1",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 24,
+      "success": true,
+      "sha256": "02faed13337ae955e308e4bde84bce2a9eecb8107e0a36c1ef33e1b872d1d21a",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 20,
+      "success": true,
+      "sha256": "2ad15c5d856fb5783ce7be2240db392acba4231b73e85f3a11721cb54e67dcb0",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 21,
+      "success": true,
+      "sha256": "d3ae16b20c354d9288a1088f82d32c238a41eeea852c860d0419a3f65e0e3523",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 22,
+      "success": true,
+      "sha256": "ea7ca628fbccc38d1f1be7ed1f3959ab8fd7905d077adbad747f8bcf48194716",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 23,
+      "success": true,
+      "sha256": "ef035f68bee4181b45bd0fbbfbd9faadebc230f5bd0ce54123752c1336a57fb6",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 24,
+      "success": true,
+      "sha256": "756f4cf875ad31b601902333ec3debf5174915ca084314aa7f2bcf28ddce95d6",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 20,
+      "success": true,
+      "sha256": "d94c74af74a7df5dd7f3da52fd95e58a6a9e0407999e48f8c657534c61a5aeed",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 21,
+      "success": true,
+      "sha256": "88deec8800336adbca3afaf03b0cfd40f92cd5cd8829766d6c62b7ea34b80743",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 22,
+      "success": false,
+      "sha256": "c56e418dabd0c9ded26e7acc815f5aadb451f21c65b678ff84f3b115ef4623b0",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 23,
+      "success": false,
+      "sha256": "3f55b3a45b6444a3d5ba11990ec4c87c8c0345447ac6a168b0ac7f25be945409",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 24,
+      "success": false,
+      "sha256": "37fb5dacdac50cd20312f278223d940b9a41714d282e90cf4419fadb0ca40b11",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 20,
+      "success": true,
+      "sha256": "a22e0f91c6c6c57726cf301de1cfb7990b5efa02ccb7a583b41974e6686be4b5",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 21,
+      "success": true,
+      "sha256": "52c3656aabac07005ad466cc79733f6622e8146d7753997913edc90b50a7be69",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 22,
+      "success": true,
+      "sha256": "8c41648f348a0497d8fc2ef3109ca8cb00e6fefe705abfbab061660b35e99485",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 23,
+      "success": true,
+      "sha256": "2ccac5bb974963c83675aecc7ffdc438c461eca8f73251e4f5b036fa0ef7528d",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 24,
+      "success": true,
+      "sha256": "e5bdfde73dd8420b0d7c3d8fa41ecd939673288e848d7c6ed6488bcde762ea99",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 20,
+      "success": true,
+      "sha256": "ad24f2462aa609cd80498865223d824b2bf0accc4e043c75fb545275a56498d8",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 21,
+      "success": true,
+      "sha256": "10ec6636bf2bc0d70c81c164b4f65f427183637066eac132246cde8e07df89c0",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 22,
+      "success": true,
+      "sha256": "ecce4d01c989c2547a25c1668eefb76a75d72f97ec570637b50f90a278b24fb5",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 23,
+      "success": true,
+      "sha256": "87f0d6691100974fe6b951bda7264294e4a1070d6dfe99d9732f25ffcb3fe553",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 24,
+      "success": true,
+      "sha256": "5548d72b042a3a0dab50b21ea29411a5b583450d7d157e5426946f401bde1e79",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 20,
+      "success": false,
+      "sha256": "a278c626871eb3b08e83a25d9e5e7748ea0e25665e4718b8986f80cca8a81f7b",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 21,
+      "success": true,
+      "sha256": "b24fee137c13b77e8e12caeeaf4951f69ca95634429e9c721ff8e49a3d3307c3",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 22,
+      "success": false,
+      "sha256": "4780e4a6aed27492b81f0ae774bd680ed43f26a35a2be05090233f5dabe28e82",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 23,
+      "success": false,
+      "sha256": "500212a4fc6099a8349d57da6ad3f30d4cb21feaadda446427192a82f3f135a4",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 24,
+      "success": true,
+      "sha256": "8a5d5b5c70ea227fe223921224f4f984d56eea5c2b68373dac76e3d6855b2906",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 20,
+      "success": false,
+      "sha256": "bbd7d06bab722ce56de4a6dcc293e55ce27de7d4258ba676709daaa32c4a07a6",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 21,
+      "success": false,
+      "sha256": "7b5d1ad6a895208ed0e9f289665e672fc79f88510959c496e583872466284af4",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 22,
+      "success": false,
+      "sha256": "13c146a6bb932d41ec252954d9937ae1ece7d5b3b2d212c39a11cb77ad775f81",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 23,
+      "success": false,
+      "sha256": "edd62a0502b4913bd1bd82a1d6a4f0645372139aa5d47d352bb6f5d98323258e",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 24,
+      "success": false,
+      "sha256": "bdd20009dd5152964286f5d3c8e9078aac60bfded80c05466ffc27783a08f834",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 20,
+      "success": false,
+      "sha256": "8048e060f9dd0709d0c9601462e8498f0d34d33edb1f1547df873297ea20368a",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 21,
+      "success": true,
+      "sha256": "abae2f86c09f42a1b650380463f5318f44c466b75df359ee5e37caf003159f79",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 22,
+      "success": false,
+      "sha256": "031ed16d784c0d91c869c7922618d86f0454028047ffbd9740e5d03e0bd3cac1",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 23,
+      "success": true,
+      "sha256": "564acd2da3cd5809d3be61fb1e86f7c13158aa2bd068688de908309bd8507f07",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 24,
+      "success": false,
+      "sha256": "5a20359f9b6cb2896a0b2a10b5e341cfced9a836b61f6dd440b353e7695cfaca",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 20,
+      "success": false,
+      "sha256": "ba0507adcab25488f8c4a04bed2e4af01e057e05169e1de1dcbac1390af4dda7",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 21,
+      "success": false,
+      "sha256": "ec7c89325bcfa8c61cd08cd717e281d2fb086e8cd77011b9ef4b4347781056cb",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 22,
+      "success": false,
+      "sha256": "4dd66e133582b8c0068fb4cf36834aeb6fea76dd1a01d04427cc8305179fc034",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 23,
+      "success": false,
+      "sha256": "9d17cd38916845cdd50585677abff710bc7f832aeda1ec09f9bb433c43002ac4",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 24,
+      "success": false,
+      "sha256": "9bcc9b87d7f4e69fa558ae2359570be49e3cab3f29e81f6bed4a4750d904ef68",
+      "step_limit": 520
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 25,
+      "success": true,
+      "sha256": "aa735dbc8d457257b5a8637e094c3d689992122637a065f1d570f3cb3607ca92",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 26,
+      "success": false,
+      "sha256": "48384fc1de6013184710564e5fd761fd7eadb685fc9714ed4034722eb16ac9b8",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 27,
+      "success": true,
+      "sha256": "53fe6d7206ae1dc07f8f7586164fb05bd87bdb5bd1b931e3a14fefd9b1862242",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 28,
+      "success": true,
+      "sha256": "7e5ebbd0b96ec9b5bc539d3940d42874cee48b4d7f4a5f133ff01e6fd3bb18fc",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 29,
+      "success": true,
+      "sha256": "8145872f6d02d28ec7623cbe40daf83f183ee110a102aadae49be1727f8df826",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 30,
+      "success": false,
+      "sha256": "afcf6e555fea8d1cc2b10191c59ea26d8328987487547c3c0f82cdb546c00b61",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 31,
+      "success": true,
+      "sha256": "f3b6304e60dcf3d15e7e2566a079e5e353e73f4b31c453aa0017de3e908c121b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 32,
+      "success": true,
+      "sha256": "a585628e64b4c69aa6328cb67adaefbbc948c6228d871fc46b810fe1850e5e3a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 33,
+      "success": false,
+      "sha256": "3dd4e374f6ec1a54adc1d9316805401f68081b7c8a0e05588b8f0e873ae32fdb",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 34,
+      "success": true,
+      "sha256": "c4312f04bfa1d0febfe37179f1f9c354443770365281e2d21437b9e3e1c87205",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 35,
+      "success": true,
+      "sha256": "9861cdc4914db313650f0db58d54f534f9b441e30dfe0be9b76d4b62aed89008",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 36,
+      "success": true,
+      "sha256": "29d720dd6e4130a583e30241259398dbcf5662cf44026fe3b4f9d6b5a63e1635",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 37,
+      "success": true,
+      "sha256": "241065706bf17b44890a29a1a33f187b7177e8f45f1c6b3ebadeae62047df403",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 38,
+      "success": true,
+      "sha256": "3cde5982b1046d565551284d3179db235379bb9639bf4115e51086f725c7e533",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 39,
+      "success": true,
+      "sha256": "7090df8d907f8c231fa3002109834b1dcee0712ca6db63a7d40d96422e413df7",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 40,
+      "success": true,
+      "sha256": "279c6584ede481addd45357e9ead8f90c7c981a6c76ae382497156177f16cc5e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 41,
+      "success": true,
+      "sha256": "ae9fda085840c94ed8dea312ddfba5bd920f44fc0a1348894251e04656ad0d8d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 42,
+      "success": false,
+      "sha256": "d0d04b231735b3e4025799ddd56199565486cbb4b2a1e7d3c1a8a4d9bde96669",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 43,
+      "success": true,
+      "sha256": "b40bd3dca8bdda336011077e6fc673e74fe7265975e2b318b188931e0899760a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t0",
+      "seed": 44,
+      "success": true,
+      "sha256": "0cab92df4f37ad0f520a73f798d3ffe6f68d1079c24bf3bc07bc072e9d1d80ce",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 25,
+      "success": true,
+      "sha256": "d638af362ee81d457d2f7e3ea05b2fd8e22b2d0a0abe81128967b9adb8ad65a2",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 26,
+      "success": true,
+      "sha256": "3f7bbc77b330fe6ab70e54d1c1772b3a78c7a4ab16ffa989b51845e6485500c1",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 27,
+      "success": true,
+      "sha256": "d1895b34360b65bea520e69def75f96fc17343d70d138d0681729c4912fd8c00",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 28,
+      "success": true,
+      "sha256": "c1670cfb87c20caa092d48d0ac1c87ecf48582ea7945a473a327f2b713503d8b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 29,
+      "success": true,
+      "sha256": "3cba5941a715f8fb9b9de02d073d356c157048d0cde3230d54f3ec352a62e75c",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 30,
+      "success": true,
+      "sha256": "d84b1e467a988e5bacc337e7db197bd52383fe161f17bff9e1fa6d2284cd10b2",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 31,
+      "success": true,
+      "sha256": "29a2b64dd99f2de4c4347c408cd2c8569ef23769c44a8141c03d89d60ad625d3",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 32,
+      "success": true,
+      "sha256": "bb1af3eb8c4eb6a3c849fa6ec9905d29a1712402bbdca15f8b06b73adea2682a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 33,
+      "success": true,
+      "sha256": "f972ce753787a524b4a9733ade4495cfd2a4105b8747f04299cd49b0f717077b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 34,
+      "success": true,
+      "sha256": "07ed893c14ebb85ef6b9e6ac94e883f8d8f08a32fc7c0fe0c3661b266e0e506b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 35,
+      "success": true,
+      "sha256": "d7eb8ec8d5d73123c50e77eff9fe95ce4304b290804adb705983770955f3a05e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 36,
+      "success": true,
+      "sha256": "eabdbbfc4d17e70d61adfd6fffbdfdbfff801d5e94e4a1d5cfdc5dc384b0fab8",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 37,
+      "success": true,
+      "sha256": "68ec5a841ce45f010951a1114ce0f0e1a9bfac9224d44c77619e28e34250e8c2",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 38,
+      "success": true,
+      "sha256": "efa91d87a49a35a25965f17c531a86a37e9bbc906e22422945b78b1ef991f3c2",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 39,
+      "success": true,
+      "sha256": "69e5aedc21bbbb2ed62127b3608690ecdc393d85ce1cb443781d34c0b4d57b61",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 40,
+      "success": true,
+      "sha256": "8d134ba369cd3d1fda3baa16fb772bfc6a907d26a4dee0c25f2a2eb1d565cba5",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 41,
+      "success": true,
+      "sha256": "081b017197634e215884bc49dcaffb49faa15c9a06d9af781f4313de78a8fa76",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 42,
+      "success": true,
+      "sha256": "ec6fc589a1bb4b5de2ed2740d86de17aa08c8c52b104592b5ebcdfd61b531257",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 43,
+      "success": true,
+      "sha256": "2ae51093d6e385499197740334092e8e23129ab308d9cc125fd0c7519f158825",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t1",
+      "seed": 44,
+      "success": true,
+      "sha256": "02d9ceaba52e8df38283ce0d972a9e3575fab6069ec4c54e3ba251c411bd3aed",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 25,
+      "success": true,
+      "sha256": "ae2c355d836fba5ac0359bba96ff24dc546899560c42bc158d05ffab727053b5",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 26,
+      "success": true,
+      "sha256": "f772273b741d4a774353e038ea102167f6276fffb453b17a770244c89a4e9cd1",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 27,
+      "success": true,
+      "sha256": "bafcd0798399ae17437f92f12604dde36481f77caa63f45de956a6db0dac4acd",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 28,
+      "success": true,
+      "sha256": "a48bfeca46f99f114446227edc47ca014e963fbce4a9fd0b51a951807d35f389",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 29,
+      "success": true,
+      "sha256": "e34d58f80a7b108aa029ac535d4b9ab4a4475291a2d8772b7ca03ece3e63c1ba",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 30,
+      "success": true,
+      "sha256": "4a048d9e85cd4b267a2e7648a5a542d8bfabc3d0fc340d332f3420fb5b50e9af",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 31,
+      "success": true,
+      "sha256": "36f4bdc154e93e1be69e1b223b347011e3ced5476564bdfa81e55e017c959be8",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 32,
+      "success": true,
+      "sha256": "2c0a57838282a41b92faad42261989c635463043b93c2fae75c5e184d5eb78e5",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 33,
+      "success": true,
+      "sha256": "d62d8365b9990c07342bbb5e8e24e2313ebc53b7091f0a69af039a0f7ef7b49b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 34,
+      "success": true,
+      "sha256": "b505ce818648cfe1fef6b62c4320f8aaebda47046f5aaac0aac94b4ae7efe69e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 35,
+      "success": true,
+      "sha256": "c5f6d2dcb49c60673893ff8bc6479e5d950d6d46305df03d01af76738f5aa42f",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 36,
+      "success": true,
+      "sha256": "24812afa50289773b12c564c5704a30af8646af0efe8ccdc8dcd0f8fda45a098",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 37,
+      "success": true,
+      "sha256": "73eea2f02106e36fcdd0b65abe30fdc34343c917830b92558af7a2f481150c2e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 38,
+      "success": true,
+      "sha256": "a84496ebba33064de3d53087c0ca3383e22839238747d7ef424b6b46db7c7310",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 39,
+      "success": true,
+      "sha256": "744cd4b08579ecfb42a94280ee38eaaf9f7474af3d20adba9e2b7053afaa22b1",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 40,
+      "success": true,
+      "sha256": "03b427daf57cb48fa87d9a97285ab8ebcb80f67a1f892a43a9e197ef209e1d23",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 41,
+      "success": true,
+      "sha256": "67e7d78a350a57257a2a6086001527c50d040d68e4004edc605b958e11fb1fd1",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 42,
+      "success": true,
+      "sha256": "05fbd780ade880b19558aa5a6a349a3febc740903b78df43fd71c0308fd7b539",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 43,
+      "success": true,
+      "sha256": "44f779fe09b98ac8d8479750ba3b7af7a7a586089714b0325c7d6589545d0380",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t2",
+      "seed": 44,
+      "success": true,
+      "sha256": "7748d47bc377ceeae3228c35b38ccd363b8fef2eed53698ac097aff74018cba6",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 25,
+      "success": false,
+      "sha256": "f848e5f2107c980e4ef193297ca7cfa6fa362c354359744e952b9c67d692f995",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 26,
+      "success": false,
+      "sha256": "844aab52c7bda9ae78a3a0c83ae05672cd9dec6d1e106ebd6e5b4005a0babc5b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 27,
+      "success": true,
+      "sha256": "7876ed4c42a9a8610ac03e977d3a729d8f79dee845276303aa1474a7e50d56eb",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 28,
+      "success": true,
+      "sha256": "6101429a9df9bed30f781ea57b532aa0e70f6a6af511cbecf23b51e310620e60",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 29,
+      "success": true,
+      "sha256": "ba22ffd0d63b81035b93857b0dd8665d271cf6c919dbcf3caaa980e120096f3a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 30,
+      "success": true,
+      "sha256": "f8de037f6f1a23b6406ce973fa5d4f0649b12280af92a4cf3fa09a16ace825b5",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 31,
+      "success": true,
+      "sha256": "da564c2c18cbe4ae3482d8a652088cf04ee58d1fbdd6f68cfb7a63d3d8e94b74",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 32,
+      "success": true,
+      "sha256": "c129562b5bea62d23ca276faaf23421ff2e75ac50118151fee57738a8ff00279",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 33,
+      "success": false,
+      "sha256": "cb0519a7e2813f98d5b34b09b56d3047925d13b415db0bd13869456005acddbb",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 34,
+      "success": true,
+      "sha256": "d778f3e12328e2084c502cdf42c116fd0aea302a2d9963de7275033d0ba3e9d0",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 35,
+      "success": true,
+      "sha256": "37303dcda1a0f551bed904a086c7deb815dd6671b36c320f335d46e99826c9f4",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 36,
+      "success": false,
+      "sha256": "a1e985b8f5990f385d8ee5d7e2502f26bf4e2a74ffe4c497fbd7adac1b0d0dae",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 37,
+      "success": true,
+      "sha256": "c00019161c2f7ee78185aa94ee20bc686da9fe8fa6f5fe0830660a17d6e2a883",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 38,
+      "success": true,
+      "sha256": "58ee7cd2e833c94df35ecf809cb16f4c66ea7102f5bb7c214311c15b950536c6",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 39,
+      "success": false,
+      "sha256": "3a805a0a45fb27c1a356324995f005fe62c77ec65659c64cdfa5c3675cd8724e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 40,
+      "success": false,
+      "sha256": "f0500ceb8e7c3d8151339f713f953093ef8d97cfe5be3d6b32676ccf1d5f2a82",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 41,
+      "success": false,
+      "sha256": "b525570bd0a05402eb1fa030bb07a272d8eef63379198f4bc0765ab39026f24b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 42,
+      "success": true,
+      "sha256": "bf7974734f07faa8dfd31d49e32fbda82f446d32b30ba69df6e18e867e97636a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 43,
+      "success": false,
+      "sha256": "2ec38feaa7b812e114f8b7ef3febc89b8fc5ea02ecac39a0e3a2973592cce0cf",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t3",
+      "seed": 44,
+      "success": true,
+      "sha256": "a16050da4082e55e63ee25c5aca4e22c18331eb857f0a7cb691c6a932aa0f955",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 25,
+      "success": true,
+      "sha256": "746c30992675dd3167596721e2ae66018fb922a1c042f515dfdd30cd18a5d656",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 26,
+      "success": true,
+      "sha256": "ed238051ae1b30379ccf642073e26bbbc4727817caccd7a75821f092d6b6a87b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 27,
+      "success": true,
+      "sha256": "4780c35abebd3db97236b549f3ace02453f30c607e0050948739f55cffc78a97",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 28,
+      "success": true,
+      "sha256": "e192d53a2fc20fb3d64d44de9bb401d744966b637bdc6cf08ddb24a3e2b7c031",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 29,
+      "success": true,
+      "sha256": "8a493e26d29d71dc9bca9a1315d46cf2e612d558579a2cd2beb6c3768e3ada66",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 30,
+      "success": true,
+      "sha256": "2f5b74eb9befa068d7e7b1fc7a869b624d82f0db8e4615324f0b91860f4de74e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 31,
+      "success": true,
+      "sha256": "a028f46f880fa0b30c68d68f3cd6da3d2dbde32b17451d8cd66dd9a7c1d33b1d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 32,
+      "success": true,
+      "sha256": "94c921a30f6d7c8c859f12e6d8aa2be7b3b770d2ac00830b3a47e1f73aa0e537",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 33,
+      "success": true,
+      "sha256": "0d19985ec9f927503cae3ab763fe814dfbf1b37eef388f173a468939daafc96a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 34,
+      "success": true,
+      "sha256": "05892f6c94feeaff2d2fffe1ae5cd3e986f97055e56e837133787da4f76be988",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 35,
+      "success": true,
+      "sha256": "84307f4d86bd3e9f6a4c31d8b9d13ec096798bbe6f335cf9cb63c1f443332f23",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 36,
+      "success": false,
+      "sha256": "7c17dd0baccb2e69b1bbd58affe0270a5866f7cd8c926bdd52a3040436a52d4f",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 37,
+      "success": true,
+      "sha256": "1c271423700b0264dede1e483e81f8e832320ee61dcb066412743da656b31952",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 38,
+      "success": true,
+      "sha256": "2c002e995e5a1610c52f6d8f4b6230a65ac13b0a9c94150c207253cc6c204081",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 39,
+      "success": true,
+      "sha256": "1491d6f718d7020626815e0291d8cf7788d19e070a9b97c13daf9f6bb9b9a65d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 40,
+      "success": true,
+      "sha256": "d4e57e7d566cc63acc0236baa737ed0d01b6aaf040a9e66f2c7379727f5db100",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 41,
+      "success": true,
+      "sha256": "16cb0278bf2e5f7a328b1c4eee5579c4c52a5a1bce29108173fa02085c5d40a4",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 42,
+      "success": true,
+      "sha256": "3b130bc362a35f0cc42fca8aff422b354589888b70ec2609e7dba625a2172c0d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 43,
+      "success": true,
+      "sha256": "45e015c83e4fa58cad3c4853a0e12a7d4c688af0b48e5a17664b895d542e5f94",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t4",
+      "seed": 44,
+      "success": true,
+      "sha256": "f771b7760ae92bb3de54a2d8e38cfdf78eff5377a8d88365953360eb21577cb6",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 25,
+      "success": true,
+      "sha256": "9890020d469b4186d53d4c7e6da91400fe071884d6972fab1f6575b0db6c2352",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 26,
+      "success": true,
+      "sha256": "105163047f5595f4bf6a4f592a37a33bd91f246d7cf19fad439483973db76335",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 27,
+      "success": true,
+      "sha256": "e3709cbce7d727243bb801258fe179cdb7e81f72c93600c58d3c23452c844c0d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 28,
+      "success": true,
+      "sha256": "631c049a575d7a52a92a2f8742c67b6722398b464e00c35e324f50e93120c16e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 29,
+      "success": true,
+      "sha256": "67de3016f819416e0683c5702f260ba0b87054bb41ebb5d6734a6f90a241e84f",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 30,
+      "success": true,
+      "sha256": "0436592e175b585375ce4d681e5fa4ec44b7d2c86d15127fcaafa9cdeee17e8a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 31,
+      "success": true,
+      "sha256": "8245413aeaa750c305498cfb8d1b3d48be05193f347a9020a1fc771f5402495d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 32,
+      "success": true,
+      "sha256": "1300a8a64d7d66cf9f519e14c80c830203e563cbcb2dce54db845aef61c119d2",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 33,
+      "success": false,
+      "sha256": "5b92eb0cade5122340a89e3db8026212dd56c8951d7553992a754c0c84640cf1",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 34,
+      "success": true,
+      "sha256": "4eb13e63614ae5c2a4079f494a716ff91414d25b2dda3672704e23376712e707",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 35,
+      "success": true,
+      "sha256": "6293571b6bd1bc918774d54af9a37085f4fce2cd8346e0cf63176d991de382fb",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 36,
+      "success": true,
+      "sha256": "45f8b8f0a8bacf275b37ee74361d9ab5a25836f6b3e995209e5cf52e43173632",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 37,
+      "success": true,
+      "sha256": "45d97a4760b9c4867c144c1b5d06e648d74ed092cf2e8b5828dabf52e606e308",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 38,
+      "success": true,
+      "sha256": "4e57bbff87653cd1a7aae2793e19e5414fe1fd7e4f0f8acfd1c582ce70ce9a33",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 39,
+      "success": true,
+      "sha256": "c0bd548dc7322db3c2ca1ce7ef97d4727f0fa939f07d04aecd2dc5bf814d2d8d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 40,
+      "success": true,
+      "sha256": "0cf3cca8e653af3f1f62eda346eb40fe8c159c45fb52772d7ed4d047ca6689f2",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 41,
+      "success": true,
+      "sha256": "d6a591197ee921b5212bb0cbbfc1001b8f1c39d3f86af2bb6e85c66fcd1fde8a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 42,
+      "success": true,
+      "sha256": "7b776330def6b9af50203303bde245f9db5961ada2c54c2e2d32124442275c37",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 43,
+      "success": true,
+      "sha256": "03f2936ef1a5d9f17e0ed39abd1c0a15fecbbc3cd1b0c8928df4f828b8de9898",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t5",
+      "seed": 44,
+      "success": true,
+      "sha256": "fcd2ed67ad24f46535dace7b00eb0dbf4a481c8e5436e88e8e54d5320e87c74c",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 25,
+      "success": false,
+      "sha256": "a5689b75c502920d4ab81953d5fd3c667ca423712df483a8b83813d1fc0ae3e6",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 26,
+      "success": true,
+      "sha256": "54a9b0712733fad9cfc088bb932cfe63bb7e0dc3d2362522329857d92eab56c8",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 27,
+      "success": true,
+      "sha256": "c8b99678d93acf7e631036046299f64d1c2a2a18307db7e9d7a29b4407d1a1aa",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 28,
+      "success": true,
+      "sha256": "ccbefe211bc5290be1891e80326e075ccf26332a17c0c0f854c1159d301f350d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 29,
+      "success": true,
+      "sha256": "b30128f3c1da7da22f24b7660b85e5a250f8819c555e9c6539b083bd747e9d81",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 30,
+      "success": true,
+      "sha256": "4e5de700ead5bcf923ccf96a18e8081bd7b810c473b8a06730bdc2ff53e0f137",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 31,
+      "success": true,
+      "sha256": "20f6720f989dd374f21b80ab6af8c3088d113931e916c4833bb62ff7a8660d23",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 32,
+      "success": true,
+      "sha256": "dbfa4c2f92207e3aae06cdf2952f2d5b1122c4ccd34d76ce1d1e680bed0dec1d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 33,
+      "success": true,
+      "sha256": "e5f352dd336e20e4842bb11417018330ea5824b524c74b5f3e6a4504f990d5de",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 34,
+      "success": true,
+      "sha256": "4b00baa0eead357e52f75d9057901c3153bd714344205355932b088b265cf109",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 35,
+      "success": true,
+      "sha256": "e054da195b8573d29cc24f38688c8efa6a10b461fc6d33813bbfb395af00094f",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 36,
+      "success": true,
+      "sha256": "f9866da31c27de6e93e34afc0dfe3772c6e0e24dd76cf918043dc8a75773cb25",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 37,
+      "success": true,
+      "sha256": "c0661bab6f05e6786a6f21dd24e4b6a12697204201c2caf721a38d1566e6e4c3",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 38,
+      "success": true,
+      "sha256": "d9ada7b471c608cfb37261a8dbdc32ef3fe418c9f9e8c9e887765a593a0773cf",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 39,
+      "success": true,
+      "sha256": "030e3674be7e2696fe54ba0a5134aab59a3b0d29d0b97b8f23637ca101ad8a82",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 40,
+      "success": true,
+      "sha256": "4be99f2b8e416769cc7647276f42dd62633122a778d87713ee3fc0f8ed5a9ec5",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 41,
+      "success": true,
+      "sha256": "88945e1085713d7293da1180a08b2addaf01175dfea80fb6335769eb66eee223",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 42,
+      "success": true,
+      "sha256": "296dbf32f0904c2f468ec1b0abaff437d21108d7bb7e186ccdb6f4a6a485e8ab",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 43,
+      "success": false,
+      "sha256": "30a8ca9c791aba30c34919cff20462269acade66c2e4f8d865fc981d42e99547",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t6",
+      "seed": 44,
+      "success": false,
+      "sha256": "9bb346b20c28b407d1b9a40a1474db71b76930de26091260ed1bebeb2f264e4c",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 25,
+      "success": false,
+      "sha256": "466160fd4875c56de341e1ad1690023b3231fec75787d83781d35a4c336e500a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 26,
+      "success": true,
+      "sha256": "cdac6192f34925a28354c3917e7e8fbfa100ebd71243085225a361d91305b264",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 27,
+      "success": false,
+      "sha256": "22455b66d60c9b09acc8c462934db5934ff2cb4cf663ee04a1731ff721ce8363",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 28,
+      "success": false,
+      "sha256": "46e7b9da3ee9de5d65b1b8da438e83520253ff88b44482dd46b4cd2aa6b4335e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 29,
+      "success": false,
+      "sha256": "0789fc5b5ff633f417478cf6756b6d9ebee7a56b30643769e267faca6a7cdc73",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 30,
+      "success": false,
+      "sha256": "6e23a684fdb67fc3b27486968fa58d361e10b680ecd58bf079db783a2f9df8e8",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 31,
+      "success": false,
+      "sha256": "c74ffa60b837b33d38ee8cabefe7f81a676ed4d97a4edc3049228f29f1271799",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 32,
+      "success": true,
+      "sha256": "472d2aed4724566fd869e2eae6fbc7da6bbdd6aa3954079f08c41ed3230bd467",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 33,
+      "success": false,
+      "sha256": "9b7fee4b65c94ac7bf06dd75c22bd2d7ba62a021ae759fb748839e74535cf3b3",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 34,
+      "success": false,
+      "sha256": "c70eb8b9adbbe62be1e230afa5e27ca19d251c220be1724431fe374b80d458ac",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 35,
+      "success": false,
+      "sha256": "ca85556da557f4fac3b34650efdc2493d4622836809953f89b75f6aad50d02c5",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 36,
+      "success": true,
+      "sha256": "30af9f2e499ef2f86753a43f9f3eba203948457a9f34584d935b206011e76286",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 37,
+      "success": true,
+      "sha256": "044dce31d8d5b5836c22456a5acb0bb9558c39d3dbe39d03817930f7f422de6a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 38,
+      "success": true,
+      "sha256": "8dfc97707f1f89ef154af85c000b0abb62d42e5a2ef67a64bb325a196cc26b94",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 39,
+      "success": false,
+      "sha256": "4da76d4fc578ec7a93cd6ff2ff8e65d7ac00936fc3dd2d546dea6f528f9b79e2",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 40,
+      "success": false,
+      "sha256": "9493794a22ab2816c140ee44e090b11063a2dbc20ff1890101c49859c95a447d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 41,
+      "success": false,
+      "sha256": "af6503db1069ac248ff24157b6fe5ef3addb5ce9624764716a9bb94198bd3a51",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 42,
+      "success": false,
+      "sha256": "9ef76c3324b1490c70a2b3767450da8c09ae7a6bfd63ebf020866d99a543e8b5",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 43,
+      "success": false,
+      "sha256": "1473929eaacb08b9f60868f28450864add5ff2f45e28205d86625a971765be33",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t7",
+      "seed": 44,
+      "success": false,
+      "sha256": "f4da0fa9735ea59bce383c56011d8512b500333af9940616ac95df51eadd30d8",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 25,
+      "success": true,
+      "sha256": "099c0b6badfafd466c814cec1d00488ef4fee7a7d243d9dddf1a8684385a6b58",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 26,
+      "success": false,
+      "sha256": "3d7de56f94c4f175c2036765a6192e56a389ea2b83679ad87edd604f12e32c34",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 27,
+      "success": false,
+      "sha256": "8e723e641be815cf9cd7563d08eb393ded58785511d82d6b3013e6e8b0720377",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 28,
+      "success": true,
+      "sha256": "578674030ec1aea879c75aaa9830c9f20bbb446fa8c8b11617b07de23500f36d",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 29,
+      "success": false,
+      "sha256": "a394be863dbf9ecd0355652774692419fec94f9b07b1399a378de66a6bf4cd6c",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 30,
+      "success": true,
+      "sha256": "d3a26ca661c7c2e00b5f85fbfc78706187eb9da85657b7c8177d278fe134eace",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 31,
+      "success": true,
+      "sha256": "338a2f595093f1cbb70068afa2fc3090df4c5e80b1e439a3488cc5d0276506e7",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 32,
+      "success": true,
+      "sha256": "209d562a80a5b0bdf3180e526063ba7e7791e2802689e2af4608e4bb546129dc",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 33,
+      "success": true,
+      "sha256": "a301f92a025602f33667ec4127345c8a05d28acdc3ddcc44f05bd0e9a89f1735",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 34,
+      "success": true,
+      "sha256": "3f94fdec7367d7cb5972d18b4cd0b485e88cf40b8c492f15d48d7e04660311f0",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 35,
+      "success": false,
+      "sha256": "29f6b0fe0d479cd99a40d25d084865ad9f48690591cc738cf653e96e3a9e7cb9",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 36,
+      "success": false,
+      "sha256": "092e4bec356ff48581f87768897d57bf826265d134188f3f8278bf5143b77475",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 37,
+      "success": true,
+      "sha256": "bc4c581591fe27c8866044736b71434b1259fae9023250c6e21800e71461f378",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 38,
+      "success": false,
+      "sha256": "c0a66ff20f8b67ca2ae888df0578573ddcdb2feab1fa0ef2a6881d9e73d13eb4",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 39,
+      "success": true,
+      "sha256": "dc8d076277e077c3c6af6a758f3d4720b125732febaced79e411d93184b94c6e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 40,
+      "success": true,
+      "sha256": "0ad30ad0a683c78fc4afb790ff1dd53b0dfa864ed736db0fccb9a1805416138a",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 41,
+      "success": false,
+      "sha256": "0a949fb3a22c2445f6f68f6bdd30743a1f807527e532d787ddf80fb937f7ea22",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 42,
+      "success": false,
+      "sha256": "8698c88cb1a307ef95e935157aa4c11c08b21873cddbb80b2fd87b6123bb3387",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 43,
+      "success": false,
+      "sha256": "c197b8d2af7a235cef5f0d580d5703f6f688ce2c9cf8d23bb5cfd994e5d8da5c",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t8",
+      "seed": 44,
+      "success": true,
+      "sha256": "7957961a122f248f464ca7d58ec3aa724502e54862051cff6377858aaa8119f7",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 25,
+      "success": false,
+      "sha256": "ef6049a9d4952c6a0df345c2f33cae42ed619dd1db3ac514870d2d62fb8b2419",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 26,
+      "success": false,
+      "sha256": "5db0c8743660ece3d0877acdf29554669c069da2dcd8d877beb9ad3c7d7e566f",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 27,
+      "success": false,
+      "sha256": "18a92b15a90fb32e247730649531ff08b346a4b9812d550c0d443cfa132656e4",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 28,
+      "success": false,
+      "sha256": "b17bba12fe68e1bd5065a896c58815d6901664923c41eed07c75fd30719ca018",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 29,
+      "success": false,
+      "sha256": "607b064c0e3287387e52fdd4f6f07aab9cc3f44b6c7e5bb6f8ae2fa304e18222",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 30,
+      "success": false,
+      "sha256": "f06d8b0f02189c383088244485dc1fffac5ca8d29bcad4886f11573a548a9221",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 31,
+      "success": false,
+      "sha256": "bc3984a39c74cba70556eddec6a0d7ec7a2c81bd97b2ec28b84a164e07ef1544",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 32,
+      "success": false,
+      "sha256": "2b14230c1aac30d8f65229ec883ecff04fe17e51a05edefc86bf1d73905084b9",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 33,
+      "success": false,
+      "sha256": "d89905b0d8f52304448c60ed3cd8142a6f0fc90727bf9d096528212f78571b44",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 34,
+      "success": false,
+      "sha256": "4e1fe361dfacb90430977b2e2e8c89995880237e2a4523b4eb186418a48ba432",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 35,
+      "success": false,
+      "sha256": "a362b21f6e7d61d2b71b6d7b120374641a292350be72fa26d23fed221820eb1c",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 36,
+      "success": false,
+      "sha256": "0b419586c46bcecc516e789b253a74b1135eb8652bc494b96d859c251976d505",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 37,
+      "success": false,
+      "sha256": "079c02a8b29592c91c3bb3bccc6a9b5e356ce3c4b0b7075810209e3d25a6b861",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 38,
+      "success": false,
+      "sha256": "73c1467734e4bae5a1fcda0d1183d74d0c44ea94af9b26c12b9426d6fc644190",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 39,
+      "success": false,
+      "sha256": "67b51efce2695a4942df1b80b647e889d53c7ec77934e0b98280a3189aa1ed9e",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 40,
+      "success": false,
+      "sha256": "c0d5f5148d0f951edc4174601ae5dbc285b7c016106ea7829700176164cdfb3f",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 41,
+      "success": false,
+      "sha256": "77e0e61227b22d915e1174d09f941b62855ba43f5f6f61493485e0b77262fb4b",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 42,
+      "success": false,
+      "sha256": "4b8593e0a361b2a23fc54f9ad0f82683f55a5d7e153dd3171d15bb9f615e8ecf",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 43,
+      "success": false,
+      "sha256": "b6ec72f9f76cb5aa2d2df69af480ae8fb23dfabc0ade4974d0a3779bbcdc8190",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    },
+    {
+      "bench": "libero",
+      "task": "libero_10_swap_t9",
+      "seed": 44,
+      "success": false,
+      "sha256": "77fbe787e49f5974daa028852a40e183fbf9a5db96da237ca34ff211c8b16b1c",
+      "step_limit": 520,
+      "layout_id": null,
+      "style_id": null
+    }
+  ],
+  "initialStates": [
+    20,
+    21,
+    22,
+    23,
+    24,
+    25,
+    26,
+    27,
+    28,
+    29,
+    30,
+    31,
+    32,
+    33,
+    34,
+    35,
+    36,
+    37,
+    38,
+    39,
+    40,
+    41,
+    42,
+    43,
+    44
+  ],
+  "protocol": {
+    "maxTurns": 40,
+    "budgetSeconds": 7200,
+    "imagesMax": 20,
+    "imagesLow": 14,
+    "maxTokens": 8192,
+    "motion": "v1",
+    "ladder": false,
+    "stepLimits": "520 control steps plus 10 settling"
+  }
+}

@@ -510,7 +510,7 @@
       return tr;
     }));
 
-    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. HexaShell Preview, standard without Skills, and standard + Skills are separate rows. N/A means the setting does not apply under that benchmark protocol. The Skills RoboCasa score is an upstream paper result. Select a benchmark above for protocols and per-task counts.';
+    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. HexaShell uses the latest official standard runtime with task Skills disabled. Select a benchmark above for protocols, source versions and per-task counts.';
     if (tasksBox) tasksBox.hidden = true;
   }
 
@@ -578,7 +578,7 @@
     });
   });
 
-  fetch(new URL('./benchmark-results.json?v=14', document.baseURI))
+  fetch(new URL('./benchmark-results.json?v=15', document.baseURI))
     .then(response => {
       if (!response.ok) throw new Error('Results unavailable');
       return response.json();
