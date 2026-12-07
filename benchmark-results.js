@@ -200,41 +200,29 @@
     return el('span', cls, String(rank));
   }
 
-  function makeMethodLabel(method) {
-    const label = el('span', 'method-label');
-    label.append(el('span', '', method.name));
-    if (method.variantLabel) {
-      label.append(' ', el('sub', 'method-variant', method.variantLabel));
-    }
-    return label;
-  }
-
   function makeMethodCell(method, isPending = false) {
     const th = document.createElement('th');
     th.scope = 'row';
     th.className = 'col-method';
     if (isPending) {
-      const pending = el('span', 'method-pending');
-      pending.append(makeMethodLabel(method));
-      th.append(pending);
+      th.append(el('span', 'method-pending', method.name));
       return th;
     }
     const link = document.createElement('a');
     link.href = method.url;
     link.target = '_blank';
     link.rel = 'noopener';
-    link.append(makeMethodLabel(method));
+    link.textContent = method.name;
     th.append(link);
     return th;
   }
 
-  function makeSrCell(sr, notApplicableReason = null) {
+  function makeSrCell(sr) {
     const td = document.createElement('td');
     td.className = 'col-sr';
     if (sr == null) {
-      td.setAttribute('aria-label', notApplicableReason ? `Not applicable: ${notApplicableReason}` : 'Not reported');
-      if (notApplicableReason) td.title = notApplicableReason;
-      td.append(el('span', 'cell-empty', notApplicableReason ? 'N/A' : '—'));
+      td.setAttribute('aria-label', 'Not reported');
+      td.append(el('span', 'cell-empty', '—'));
       return td;
     }
     const pct = pctNum(sr);
@@ -363,18 +351,13 @@
 
       const rankTd = el('td', 'col-rank');
       rankTd.append(makeRankBadge(rank));
-      tr.append(rankTd, makeMethodCell(method, !r), makeSrCell(r?.successRate ?? null, benchmark.notApplicableMethods?.[method.id]));
+      tr.append(rankTd, makeMethodCell(method, !r), makeSrCell(r?.successRate ?? null));
       return tr;
     }));
 
     const labelStr = meta.labels.join(' · ');
     noteEl.textContent = slice.note ||
       `${benchmark.name} ${labelStr} evaluation is queued under the unified RoboUse-RSI protocol.`;
-    if (slice.evidenceUrl) {
-      const sourceLink = el('a', '', 'Evaluation details and source versions (JSON)');
-      sourceLink.href = slice.evidenceUrl;
-      noteEl.append(' ', sourceLink);
-    }
     renderTaskBreakdown(slice);
   }
 
@@ -399,10 +382,7 @@
     const hrow = document.createElement('tr');
     hrow.append(el('th', 'task-col-name', 'Task'));
     for (const m of activeMethods) {
-      const th = el('th', 'task-col-val');
-      th.scope = 'col';
-      th.append(makeMethodLabel(m));
-      hrow.append(th);
+      hrow.append(el('th', 'task-col-val', m.name));
     }
     thead.append(hrow);
 
@@ -501,7 +481,7 @@
       for (const b of catalog.benchmarks) {
         const r = benchMaps.get(b.id)?.get(method.id);
         if (r) anyReported = true;
-        const td = makeSrCell(r?.successRate ?? null, b.notApplicableMethods?.[method.id]);
+        const td = makeSrCell(r?.successRate ?? null);
         td.classList.add('col-bench');
         cells.push(td);
       }
@@ -510,7 +490,7 @@
       return tr;
     }));
 
-    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. HexaShell uses the latest official standard runtime with task Skills disabled. Select a benchmark above for protocols, source versions and per-task counts.';
+    noteEl.textContent = 'Task-averaged success rates (%) on each benchmark\'s default subset. Select an active benchmark tab above to inspect per-task breakdowns.';
     if (tasksBox) tasksBox.hidden = true;
   }
 
@@ -578,7 +558,7 @@
     });
   });
 
-  fetch(new URL('./benchmark-results.json?v=16', document.baseURI))
+  fetch(new URL('./benchmark-results.json?v=11', document.baseURI))
     .then(response => {
       if (!response.ok) throw new Error('Results unavailable');
       return response.json();
