@@ -1,0 +1,188 @@
+{
+  "schemaVersion": 1,
+  "benchmarkId": "robocasa",
+  "subset": "composite_seen",
+  "reportCreatedAt": "2026-12-07T09:40:56.468047+00:00",
+  "methodId": "pyrua_lean",
+  "complete": true,
+  "completed": 400,
+  "expected": 400,
+  "successes": 170,
+  "failures": 230,
+  "successRate": 0.425,
+  "taskMeanSuccessRate": 0.425,
+  "model": "gpt-6-astra",
+  "reasoningEffort": "high",
+  "suite": "target",
+  "seeds": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    23,
+    24,
+    25
+  ],
+  "maxTurns": 100,
+  "budgetSeconds": 7200,
+  "source": {
+    "pyruaLean": "https://github.com/DAGroup-PKU/PyRUA-Lean/tree/a8ed9fab9084c971d684136faf6d21e1afabd5b0",
+    "rpent": "https://github.com/RLinf/RPent/tree/886b3b274d3dd30bbc15615ea512d65ae90bc8b3",
+    "integration": "Historical OpenRSI/RoboUse-RSI official API adapter"
+  },
+  "successCriterion": "Native RoboCasa _check_success via RPent toolkit.solved. All valid policy failures are retained.",
+  "nativeFinishCounts": {
+    "stuck": 226,
+    "success": 169,
+    "unknown": 1,
+    "failure": 4
+  },
+  "verification": "All400 result/upstream verdicts,399 prior artifact hashes and every archived200 response hash/model checked; unique task/seed and25/task verified.",
+  "sourceReportSha256": "aa44d41116f64c2a530a5978bdff6f2ebd08c9edf91142357320707edfe4e071",
+  "supplementaryCase": {
+    "task": "PackIdenticalLunches",
+    "seed": 17,
+    "scored": true,
+    "success": false,
+    "originalSceneAndSeedRetained": true,
+    "bootstrapResetRPCWaitSeconds": 900,
+    "previousBootstrapWaitSeconds": 120,
+    "policyStepTurnAndWallBudgetsChanged": false,
+    "rawQASha256": "5be95818c190fe1635351bd18ceab2f8379f4f1b44863ec0dd8bfef1169a7a4d"
+  },
+  "tasks": [
+    {
+      "taskId": "T057",
+      "name": "DeliverStraw",
+      "completed": 25,
+      "successes": 3,
+      "successRate": 0.12
+    },
+    {
+      "taskId": "T058",
+      "name": "GetToastedBread",
+      "completed": 25,
+      "successes": 7,
+      "successRate": 0.28
+    },
+    {
+      "taskId": "T059",
+      "name": "KettleBoiling",
+      "completed": 25,
+      "successes": 11,
+      "successRate": 0.44
+    },
+    {
+      "taskId": "T060",
+      "name": "LoadDishwasher",
+      "completed": 25,
+      "successes": 7,
+      "successRate": 0.28
+    },
+    {
+      "taskId": "T061",
+      "name": "PackIdenticalLunches",
+      "completed": 25,
+      "successes": 4,
+      "successRate": 0.16
+    },
+    {
+      "taskId": "T062",
+      "name": "PreSoakPan",
+      "completed": 25,
+      "successes": 18,
+      "successRate": 0.72
+    },
+    {
+      "taskId": "T063",
+      "name": "PrepareCoffee",
+      "completed": 25,
+      "successes": 3,
+      "successRate": 0.12
+    },
+    {
+      "taskId": "T064",
+      "name": "RinseSinkBasin",
+      "completed": 25,
+      "successes": 16,
+      "successRate": 0.64
+    },
+    {
+      "taskId": "T065",
+      "name": "ScrubCuttingBoard",
+      "completed": 25,
+      "successes": 23,
+      "successRate": 0.92
+    },
+    {
+      "taskId": "T066",
+      "name": "SearingMeat",
+      "completed": 25,
+      "successes": 3,
+      "successRate": 0.12
+    },
+    {
+      "taskId": "T067",
+      "name": "SetUpCuttingStation",
+      "completed": 25,
+      "successes": 8,
+      "successRate": 0.32
+    },
+    {
+      "taskId": "T068",
+      "name": "StackBowlsCabinet",
+      "completed": 25,
+      "successes": 21,
+      "successRate": 0.84
+    },
+    {
+      "taskId": "T069",
+      "name": "SteamInMicrowave",
+      "completed": 25,
+      "successes": 12,
+      "successRate": 0.48
+    },
+    {
+      "taskId": "T070",
+      "name": "StirVegetables",
+      "completed": 25,
+      "successes": 12,
+      "successRate": 0.48
+    },
+    {
+      "taskId": "T071",
+      "name": "StoreLeftoversInBowl",
+      "completed": 25,
+      "successes": 5,
+      "successRate": 0.2
+    },
+    {
+      "taskId": "T072",
+      "name": "WashLettuce",
+      "completed": 25,
+      "successes": 17,
+      "successRate": 0.68
+    }
+  ],
+  "relatedEvidence": {
+    "hexa_shell": "./data/hexashell-latest-robocasa-2026-12-04.json"
+  }
+}

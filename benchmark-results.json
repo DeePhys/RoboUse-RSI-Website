@@ -298,7 +298,7 @@
       ],
       "slices": {
         "composite_seen": {
-          "note": "16 tasks, 25 held-out states/task (20\u201344). HexaShell: 167/400 (41.8%), gpt-6-astra/high, 100 turns, 7,200 s, 20/14 image window; native task horizons. All valid native policy failures remain counted. ",
+          "note": "16 tasks. HexaShell: 167/400 (41.8%), 25 held-out states/task (20\u201344), gpt-6-astra/high, 100 turns, 7,200 s and a 20/14 image window; native task horizons. PyRUA-Lean: 170/400 (42.5%), 25 scenes/task in the native Target50 target suite, seeds 1\u201325, gpt-6-astra/high, 100 turns and 7,200 s. Scores use native success predicates; all valid task failures remain counted.",
           "results": [
             {
               "methodId": "spotter",
@@ -306,7 +306,7 @@
             },
             {
               "methodId": "pyrua_lean",
-              "successRate": 0.413
+              "successRate": 0.425
             },
             {
               "methodId": "harness_vla",
@@ -322,7 +322,7 @@
               "id": "T057",
               "name": "DeliverStraw",
               "values": {
-                "pyrua_lean": 0.0,
+                "pyrua_lean": 0.12,
                 "harness_vla": 0.2,
                 "spotter": 0.16,
                 "hexa_shell": 0.56
@@ -332,7 +332,7 @@
               "id": "T058",
               "name": "GetToastedBread",
               "values": {
-                "pyrua_lean": 0.385,
+                "pyrua_lean": 0.28,
                 "harness_vla": 0.0,
                 "spotter": 0.0,
                 "hexa_shell": 0.64
@@ -342,7 +342,7 @@
               "id": "T059",
               "name": "KettleBoiling",
               "values": {
-                "pyrua_lean": 0.538,
+                "pyrua_lean": 0.44,
                 "harness_vla": 0.36,
                 "spotter": 0.24,
                 "hexa_shell": 0.88
@@ -352,7 +352,7 @@
               "id": "T060",
               "name": "LoadDishwasher",
               "values": {
-                "pyrua_lean": 0.385,
+                "pyrua_lean": 0.28,
                 "harness_vla": 0.8,
                 "spotter": 0.8,
                 "hexa_shell": 0.12
@@ -362,7 +362,7 @@
               "id": "T061",
               "name": "PackIdenticalLunches",
               "values": {
-                "pyrua_lean": 0.083,
+                "pyrua_lean": 0.16,
                 "harness_vla": 0.28,
                 "spotter": 0.32,
                 "hexa_shell": 0.08
@@ -372,7 +372,7 @@
               "id": "T062",
               "name": "PreSoakPan",
               "values": {
-                "pyrua_lean": 0.692,
+                "pyrua_lean": 0.72,
                 "harness_vla": 0.64,
                 "spotter": 0.76,
                 "hexa_shell": 0.12
@@ -382,7 +382,7 @@
               "id": "T063",
               "name": "PrepareCoffee",
               "values": {
-                "pyrua_lean": 0.0,
+                "pyrua_lean": 0.12,
                 "harness_vla": 0.24,
                 "hexa_shell": 0.6
               }
@@ -391,7 +391,7 @@
               "id": "T064",
               "name": "RinseSinkBasin",
               "values": {
-                "pyrua_lean": 0.692,
+                "pyrua_lean": 0.64,
                 "harness_vla": 0.56,
                 "spotter": 0.6,
                 "hexa_shell": 0.24
@@ -401,7 +401,7 @@
               "id": "T065",
               "name": "ScrubCuttingBoard",
               "values": {
-                "pyrua_lean": 0.923,
+                "pyrua_lean": 0.92,
                 "harness_vla": 0.2,
                 "spotter": 0.64,
                 "hexa_shell": 0.08
@@ -411,7 +411,7 @@
               "id": "T066",
               "name": "SearingMeat",
               "values": {
-                "pyrua_lean": 0.083,
+                "pyrua_lean": 0.12,
                 "harness_vla": 0.0,
                 "hexa_shell": 0.76
               }
@@ -420,7 +420,7 @@
               "id": "T067",
               "name": "SetUpCuttingStation",
               "values": {
-                "pyrua_lean": 0.333,
+                "pyrua_lean": 0.32,
                 "harness_vla": 0.36,
                 "spotter": 0.56,
                 "hexa_shell": 0.64
@@ -430,7 +430,7 @@
               "id": "T068",
               "name": "StackBowlsCabinet",
               "values": {
-                "pyrua_lean": 0.833,
+                "pyrua_lean": 0.84,
                 "harness_vla": 0.52,
                 "spotter": 0.56,
                 "hexa_shell": 0.56
@@ -440,7 +440,7 @@
               "id": "T069",
               "name": "SteamInMicrowave",
               "values": {
-                "pyrua_lean": 0.333,
+                "pyrua_lean": 0.48,
                 "harness_vla": 0.36,
                 "spotter": 0.64,
                 "hexa_shell": 0.24
@@ -450,7 +450,7 @@
               "id": "T070",
               "name": "StirVegetables",
               "values": {
-                "pyrua_lean": 0.333,
+                "pyrua_lean": 0.48,
                 "harness_vla": 0.04,
                 "spotter": 0.12,
                 "hexa_shell": 0.56
@@ -460,7 +460,7 @@
               "id": "T071",
               "name": "StoreLeftoversInBowl",
               "values": {
-                "pyrua_lean": 0.333,
+                "pyrua_lean": 0.2,
                 "harness_vla": 0.08,
                 "spotter": 0.32,
                 "hexa_shell": 0.56
@@ -470,14 +470,14 @@
               "id": "T072",
               "name": "WashLettuce",
               "values": {
-                "pyrua_lean": 0.667,
+                "pyrua_lean": 0.68,
                 "harness_vla": 0.44,
                 "spotter": 0.6,
                 "hexa_shell": 0.04
               }
             }
           ],
-          "evidenceUrl": "./data/hexashell-latest-robocasa-2026-12-04.json"
+          "evidenceUrl": "./data/pyrua-lean-robocasa-composite-seen-2026-12-07.json"
         }
       }
     },
