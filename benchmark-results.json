@@ -1,6 +1,6 @@
 {
   "schemaVersion": 5,
-  "updatedAt": "2026.12.07",
+  "updatedAt": "2026.12.11",
   "methods": [
     {
       "id": "robo_probe",
@@ -689,7 +689,7 @@
       "id": "robotwin",
       "name": "RoboTwin 2.0",
       "overviewSubLabel": "Hard",
-      "runsPerTask": 25,
+      "runsPerTask": 15,
       "defaultFilters": {
         "subset": "hard"
       },
@@ -711,7 +711,120 @@
           ]
         }
       ],
-      "slices": {}
+      "slices": {
+        "hard": {
+          "note": "12 selected tasks in the Hard (demo_randomized) setting, 15 matched frozen scenes/task. Both methods use gpt-6-astra/high via the GPT API and are scored at native default step limits. RoboProbe: 50/180 (27.8%); RoboICL: 102/180 (56.7%), with 1 shot, 12 history anchors and action chunks of 10. Six earlier RoboProbe trials used double-budget prompts; five exceeded the default limit and were retrospectively truncated for scoring. All valid policy failures remain counted.",
+          "results": [
+            {
+              "methodId": "robo_probe",
+              "successRate": 0.2777777777777778
+            },
+            {
+              "methodId": "robo_icl",
+              "successRate": 0.5666666666666667
+            }
+          ],
+          "tasks": [
+            {
+              "id": "T002",
+              "name": "beat_block_hammer",
+              "values": {
+                "robo_probe": 0.3333333333333333,
+                "robo_icl": 0.4666666666666667
+              }
+            },
+            {
+              "id": "T004",
+              "name": "blocks_ranking_size",
+              "values": {
+                "robo_probe": 0.3333333333333333,
+                "robo_icl": 0.6666666666666666
+              }
+            },
+            {
+              "id": "T009",
+              "name": "handover_block",
+              "values": {
+                "robo_probe": 0.06666666666666667,
+                "robo_icl": 0.06666666666666667
+              }
+            },
+            {
+              "id": "T011",
+              "name": "hanging_mug",
+              "values": {
+                "robo_probe": 0.2,
+                "robo_icl": 0.3333333333333333
+              }
+            },
+            {
+              "id": "T012",
+              "name": "lift_pot",
+              "values": {
+                "robo_probe": 0.26666666666666666,
+                "robo_icl": 0.4666666666666667
+              }
+            },
+            {
+              "id": "T014",
+              "name": "move_pillbottle_pad",
+              "values": {
+                "robo_probe": 0.13333333333333333,
+                "robo_icl": 0.8
+              }
+            },
+            {
+              "id": "T017",
+              "name": "open_laptop",
+              "values": {
+                "robo_probe": 0.2,
+                "robo_icl": 0.4
+              }
+            },
+            {
+              "id": "T028",
+              "name": "place_container_plate",
+              "values": {
+                "robo_probe": 0.6666666666666666,
+                "robo_icl": 0.6
+              }
+            },
+            {
+              "id": "T036",
+              "name": "place_phone_stand",
+              "values": {
+                "robo_probe": 0.3333333333333333,
+                "robo_icl": 0.8
+              }
+            },
+            {
+              "id": "T045",
+              "name": "stack_blocks_three",
+              "values": {
+                "robo_probe": 0.4,
+                "robo_icl": 0.7333333333333333
+              }
+            },
+            {
+              "id": "T049",
+              "name": "stamp_seal",
+              "values": {
+                "robo_probe": 0.06666666666666667,
+                "robo_icl": 0.6666666666666666
+              }
+            },
+            {
+              "id": "T050",
+              "name": "turn_switch",
+              "values": {
+                "robo_probe": 0.3333333333333333,
+                "robo_icl": 0.8
+              }
+            }
+          ],
+          "evidenceUrl": "./data/robotwin-hard-roboprobe-roboicl-2026-12-11.json"
+        }
+      }
     },
     {
       "id": "libero",

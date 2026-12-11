@@ -1,0 +1,501 @@
+{
+  "schemaVersion": 1,
+  "benchmarkId": "robotwin",
+  "subset": "hard",
+  "taskConfig": "demo_randomized",
+  "reportCreatedAt": "2026-12-11T09:42:33.875975+00:00",
+  "complete": true,
+  "taskCount": 12,
+  "runsPerTask": 15,
+  "formalEpisodes": 360,
+  "matchedFrozenScenePairs": 180,
+  "model": "gpt-6-astra",
+  "reasoningEffort": "high",
+  "provider": "GPT API",
+  "scoringStepBudgetMultiplier": 1,
+  "subsetDefinition": "The user-preselected 12 tasks under the Hard (demo_randomized) setting; not the full RoboTwin task catalog.",
+  "successCriterion": "Native task success within each task default step limit; over-limit success is excluded, and valid native policy failures remain counted.",
+  "excludedTrials": "Pilots, diagnostics, and superseded attempts are not counted as separate formal episodes. Recovery continuations retain their original trial identity.",
+  "results": [
+    {
+      "methodId": "robo_probe",
+      "complete": true,
+      "completed": 180,
+      "expected": 180,
+      "successes": 50,
+      "failures": 130,
+      "successRate": 0.2777777777777778,
+      "taskMeanSuccessRate": 0.2777777777777778,
+      "historicalProtocol": {
+        "originalDefaultBudgetPromptTrials": 174,
+        "inheritedDoubleBudgetPromptTrials": 6,
+        "retrospectivelyTruncatedTrials": 5,
+        "note": "Default-step rescoring of actual recorded rollouts, not a rerun with default-budget prompts."
+      }
+    },
+    {
+      "methodId": "robo_icl",
+      "complete": true,
+      "completed": 180,
+      "expected": 180,
+      "successes": 102,
+      "failures": 78,
+      "successRate": 0.5666666666666667,
+      "taskMeanSuccessRate": 0.5666666666666667,
+      "methodDefaults": {
+        "shots": 1,
+        "historyAnchors": 12,
+        "actionChunkLength": 10
+      }
+    }
+  ],
+  "tasks": [
+    {
+      "taskId": "T002",
+      "name": "beat_block_hammer",
+      "nativeStepLimit": 400,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100007,
+        100010,
+        100011,
+        100012,
+        100013,
+        100015,
+        100020,
+        100021
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 5,
+          "failures": 10,
+          "successRate": 0.3333333333333333
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 7,
+          "failures": 8,
+          "successRate": 0.4666666666666667
+        }
+      }
+    },
+    {
+      "taskId": "T004",
+      "name": "blocks_ranking_size",
+      "nativeStepLimit": 1200,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100007,
+        100009,
+        100010,
+        100011,
+        100012,
+        100013,
+        100014,
+        100016
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 5,
+          "failures": 10,
+          "successRate": 0.3333333333333333
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 10,
+          "failures": 5,
+          "successRate": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "taskId": "T009",
+      "name": "handover_block",
+      "nativeStepLimit": 800,
+      "seeds": [
+        100001,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100008,
+        100009,
+        100010,
+        100013,
+        100014,
+        100015,
+        100018,
+        100019,
+        100020
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 1,
+          "failures": 14,
+          "successRate": 0.06666666666666667
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 1,
+          "failures": 14,
+          "successRate": 0.06666666666666667
+        }
+      }
+    },
+    {
+      "taskId": "T011",
+      "name": "hanging_mug",
+      "nativeStepLimit": 900,
+      "seeds": [
+        100000,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100008,
+        100009,
+        100010,
+        100016,
+        100018,
+        100024,
+        100025,
+        100026,
+        100028
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 3,
+          "failures": 12,
+          "successRate": 0.2
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 5,
+          "failures": 10,
+          "successRate": 0.3333333333333333
+        }
+      }
+    },
+    {
+      "taskId": "T012",
+      "name": "lift_pot",
+      "nativeStepLimit": 400,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100009,
+        100017,
+        100021,
+        100022,
+        100023,
+        100027,
+        100029,
+        100030,
+        100031,
+        100038,
+        100041,
+        100047
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 4,
+          "failures": 11,
+          "successRate": 0.26666666666666666
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 7,
+          "failures": 8,
+          "successRate": 0.4666666666666667
+        }
+      }
+    },
+    {
+      "taskId": "T014",
+      "name": "move_pillbottle_pad",
+      "nativeStepLimit": 400,
+      "seeds": [
+        100001,
+        100002,
+        100003,
+        100004,
+        100006,
+        100007,
+        100010,
+        100011,
+        100013,
+        100015,
+        100017,
+        100019,
+        100021,
+        100022,
+        100025
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 2,
+          "failures": 13,
+          "successRate": 0.13333333333333333
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 12,
+          "failures": 3,
+          "successRate": 0.8
+        }
+      }
+    },
+    {
+      "taskId": "T017",
+      "name": "open_laptop",
+      "nativeStepLimit": 700,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100004,
+        100006,
+        100007,
+        100008,
+        100009,
+        100011,
+        100012,
+        100013,
+        100014,
+        100016,
+        100017,
+        100018
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 3,
+          "failures": 12,
+          "successRate": 0.2
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 6,
+          "failures": 9,
+          "successRate": 0.4
+        }
+      }
+    },
+    {
+      "taskId": "T028",
+      "name": "place_container_plate",
+      "nativeStepLimit": 400,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100005,
+        100006,
+        100007,
+        100008,
+        100009,
+        100011,
+        100013,
+        100015,
+        100018,
+        100020,
+        100022
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 10,
+          "failures": 5,
+          "successRate": 0.6666666666666666
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 9,
+          "failures": 6,
+          "successRate": 0.6
+        }
+      }
+    },
+    {
+      "taskId": "T036",
+      "name": "place_phone_stand",
+      "nativeStepLimit": 400,
+      "seeds": [
+        100000,
+        100009,
+        100010,
+        100012,
+        100013,
+        100014,
+        100015,
+        100017,
+        100020,
+        100021,
+        100022,
+        100023,
+        100024,
+        100025,
+        100026
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 5,
+          "failures": 10,
+          "successRate": 0.3333333333333333
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 12,
+          "failures": 3,
+          "successRate": 0.8
+        }
+      }
+    },
+    {
+      "taskId": "T045",
+      "name": "stack_blocks_three",
+      "nativeStepLimit": 1200,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100004,
+        100005,
+        100006,
+        100007,
+        100008,
+        100009,
+        100010,
+        100011,
+        100012,
+        100013,
+        100014
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 6,
+          "failures": 9,
+          "successRate": 0.4
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 11,
+          "failures": 4,
+          "successRate": 0.7333333333333333
+        }
+      }
+    },
+    {
+      "taskId": "T049",
+      "name": "stamp_seal",
+      "nativeStepLimit": 400,
+      "seeds": [
+        100003,
+        100004,
+        100005,
+        100006,
+        100007,
+        100010,
+        100011,
+        100012,
+        100013,
+        100015,
+        100017,
+        100021,
+        100022,
+        100028,
+        100029
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 1,
+          "failures": 14,
+          "successRate": 0.06666666666666667
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 10,
+          "failures": 5,
+          "successRate": 0.6666666666666666
+        }
+      }
+    },
+    {
+      "taskId": "T050",
+      "name": "turn_switch",
+      "nativeStepLimit": 400,
+      "seeds": [
+        100000,
+        100001,
+        100002,
+        100003,
+        100005,
+        100006,
+        100007,
+        100008,
+        100009,
+        100010,
+        100011,
+        100013,
+        100016,
+        100021,
+        100023
+      ],
+      "results": {
+        "robo_probe": {
+          "completed": 15,
+          "successes": 5,
+          "failures": 10,
+          "successRate": 0.3333333333333333
+        },
+        "robo_icl": {
+          "completed": 15,
+          "successes": 12,
+          "failures": 3,
+          "successRate": 0.8
+        }
+      }
+    }
+  ],
+  "source": {
+    "datasetUrl": "https://modelscope.cn/datasets/DeePhys/RoboUse-RSI",
+    "datasetCommit": "8899efc0a3e6839f5d6c5fff968e084e592476cb",
+    "episodeIndexes": {
+      "robo_probe": {
+        "path": "v1.0/RoboTwin2.0/RoboProbe/episodes.jsonl",
+        "sha256": "08636f91b01f4589c4098e2e1db0c97b14849d7c0840357d7999e483753cbfbd"
+      },
+      "robo_icl": {
+        "path": "v1.0/RoboTwin2.0/RoboICL/episodes.jsonl",
+        "sha256": "1db0a9ea343f35b4e34e8b5ad77a1763b67d066ad3169ce97c6a576ed753a087"
+      }
+    }
+  },
+  "verification": "All 360 published episode outcomes and matched task/seed pairs were checked against the formal campaign records. RoboProbe default-step scores were recomputed from original records; RoboICL canonical result hashes were verified."
+}
