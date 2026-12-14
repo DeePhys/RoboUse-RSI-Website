@@ -18,7 +18,6 @@
   let selected = tabs[0].dataset.benchmark;
   const filterState = new Map();
   let catalog = null;
-  let failed = false;
   let sortKey = 'successRate';
   let descending = true;
 
@@ -134,7 +133,6 @@
   }
 
   function updateTabAvailability() {
-    if (!catalog) return;
     const byId = new Map(catalog.benchmarks.map(b => [b.id, b]));
     const anyBenchHasData = catalog.benchmarks.some(benchmarkHasData);
 
@@ -515,7 +513,7 @@
   }
 
   function render() {
-    if (catalog) updateTabAvailability();
+    updateTabAvailability();
 
     const selectedTab = tabs.find(tab => tab.dataset.benchmark === selected && !tab.disabled) ||
       tabs.find(tab => !tab.disabled) ||
@@ -528,17 +526,6 @@
       const active = tab === selectedTab;
       tab.setAttribute('aria-selected', String(active));
       tab.tabIndex = active && !tab.disabled ? 0 : -1;
-    }
-
-    if (failed) {
-      titleEl.textContent = selectedTab.textContent;
-      if (scaleEl) scaleEl.textContent = 'Results unavailable';
-      return;
-    }
-    if (!catalog) return;
-
-    if (updatedEl && catalog.updatedAt) {
-      updatedEl.textContent = `Updated ${catalog.updatedAt}`;
     }
 
     if (selected === 'overview') {
@@ -578,20 +565,39 @@
     });
   });
 
-  fetch(new URL('./benchmark-results.json?v=18', document.baseURI))
-    .then(response => {
-      if (!response.ok) throw new Error('Results unavailable');
-      return response.json();
-    })
-    .then(data => {
-      if (!data || !Array.isArray(data.methods) || !Array.isArray(data.benchmarks)) {
+  function display(data, saved) {
+    if (updatedEl) {
+      updatedEl.textContent = saved ? `Saved copy · ${data.updatedAt}` :
+        data.updatedAt ? `Updated ${data.updatedAt}` : '';
+    }
+    if (catalog !== data) {
+      catalog = data;
+      filterState.clear();
+      render();
+    }
+  }
+
+  // Render synchronously, including on file: pages where fetch can't read local JSON.
+  // Generated from benchmark-results.json by scripts/sync-benchmark-snapshot.mjs.
+  const snapshot = {"schemaVersion":5,"updatedAt":"2026.12.11","methods":[{"id":"robo_probe","name":"RoboProbe","url":"https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/robo_probe"},{"id":"robo_icl","name":"RoboICL","url":"https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/robo_icl"},{"id":"pyrua_lean","name":"PyRUA-Lean","url":"https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/pyrua_lean"},{"id":"hexa_shell","name":"HexaShell","url":"https://github.com/HexaFuture/HexaShell"},{"id":"harness_vla","name":"HarnessVLA","url":"https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/harness_vla"},{"id":"emerge_policy","name":"EMERGE-Policy","url":"https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/emerge_policy"},{"id":"spotter","name":"Spotter","url":"https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/spotter"},{"id":"embodied_evo","name":"EmbodiedEVO","url":"https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/embodied_evo"}],"benchmarks":[{"id":"robodojo","name":"RoboDojo","overviewSubLabel":"Generalization · Random","runsPerTask":25,"defaultFilters":{"subset":"generalization","variant":"random"},"filters":[{"id":"subset","label":"Subset","options":[{"id":"generalization","label":"Generalization","tasks":12},{"id":"precision","label":"Precision","tasks":8},{"id":"long_horizon","label":"Long-Horizon","tasks":8},{"id":"memory","label":"Memory","tasks":6},{"id":"open","label":"Open","tasks":8}]},{"id":"variant","label":"Variant","when":{"subset":"generalization"},"options":[{"id":"random","label":"Random"},{"id":"std","label":"Standard"}]}],"slices":{"generalization|random":{"note":"12 RoboDojo Generalization Random tasks, 25 layouts/task (seed 0, layouts 5–29). HexaShell: 182/300 (60.7%), gpt-6-astra/high, 100 turns, 5,400 s, 90/60 image window; native task step limits apply. All valid native policy failures remain counted.","results":[{"methodId":"harness_vla","successRate":0.391},{"methodId":"pyrua_lean","successRate":0.37},{"methodId":"spotter","successRate":0.306},{"methodId":"robo_probe","successRate":0.207},{"methodId":"hexa_shell","successRate":0.6066666666666667}],"tasks":[{"id":"T051","name":"stack_bowls_random","values":{"robo_probe":0.6,"pyrua_lean":0.56,"harness_vla":0.88,"spotter":0.8,"hexa_shell":0.88}},{"id":"T052","name":"push_T_random","values":{"robo_probe":0.28,"pyrua_lean":0.56,"harness_vla":0.68,"spotter":0.0,"hexa_shell":1.0}},{"id":"T053","name":"pack_objects_into_box_random","values":{"robo_probe":0.0,"pyrua_lean":0.12,"harness_vla":0.0,"hexa_shell":0.36}},{"id":"T054","name":"fold_clothes_random","values":{"robo_probe":0.4,"pyrua_lean":0.6,"harness_vla":0.64,"spotter":0.64,"hexa_shell":0.6}},{"id":"T055","name":"hang_mugs_random","values":{"robo_probe":0.0,"pyrua_lean":0.2,"harness_vla":0.0,"spotter":0.08,"hexa_shell":0.08}},{"id":"T056","name":"sweep_blocks_random","values":{"robo_probe":0.04,"pyrua_lean":0.08,"harness_vla":0.0625,"spotter":0.36,"hexa_shell":0.52}},{"id":"T057","name":"pour_liquid_into_cup_random","values":{"robo_probe":0.0,"pyrua_lean":0.04,"harness_vla":0.48,"spotter":0.52,"hexa_shell":0.48}},{"id":"T058","name":"make_toast_random","values":{"robo_probe":0.0,"pyrua_lean":0.12,"harness_vla":0.32,"spotter":0.32,"hexa_shell":0.64}},{"id":"T059","name":"arrange_largest_number_random","values":{"robo_probe":0.6,"pyrua_lean":0.56,"harness_vla":0.48,"spotter":0.04,"hexa_shell":0.8}},{"id":"T060","name":"sort_nesting_dolls_by_size_random","values":{"robo_probe":0.08,"pyrua_lean":0.6,"harness_vla":0.071,"spotter":0.08,"hexa_shell":0.92}},{"id":"T061","name":"store_laptop_and_headphones_random","values":{"robo_probe":0.0,"pyrua_lean":0.0,"harness_vla":0.16,"spotter":0.19,"hexa_shell":0.0}},{"id":"T062","name":"stack_blocks_random","values":{"robo_probe":0.48,"pyrua_lean":1.0,"harness_vla":0.92,"spotter":0.333,"hexa_shell":1.0}}],"evidenceUrl":"./data/hexashell-latest-robodojo-2026-12-04.json"}}},{"id":"robocasa","name":"RoboCasa365","overviewSubLabel":"Composite-Seen","runsPerTask":25,"defaultFilters":{"subset":"composite_seen"},"filters":[{"id":"subset","label":"Subset","options":[{"id":"composite_seen","label":"Composite-Seen","tasks":16},{"id":"atomic_seen","label":"Atomic-Seen","tasks":18},{"id":"composite_unseen","label":"Composite-Unseen","tasks":16}]}],"slices":{"composite_seen":{"note":"16 tasks. HexaShell: 167/400 (41.8%), 25 held-out states/task (20–44), gpt-6-astra/high, 100 turns, 7,200 s and a 20/14 image window; native task horizons. PyRUA-Lean: 170/400 (42.5%), 25 scenes/task in the native Target50 target suite, seeds 1–25, gpt-6-astra/high, 100 turns and 7,200 s. Scores use native success predicates; all valid task failures remain counted.","results":[{"methodId":"spotter","successRate":0.451},{"methodId":"pyrua_lean","successRate":0.425},{"methodId":"harness_vla","successRate":0.318},{"methodId":"hexa_shell","successRate":0.4175}],"tasks":[{"id":"T057","name":"DeliverStraw","values":{"pyrua_lean":0.12,"harness_vla":0.2,"spotter":0.16,"hexa_shell":0.56}},{"id":"T058","name":"GetToastedBread","values":{"pyrua_lean":0.28,"harness_vla":0.0,"spotter":0.0,"hexa_shell":0.64}},{"id":"T059","name":"KettleBoiling","values":{"pyrua_lean":0.44,"harness_vla":0.36,"spotter":0.24,"hexa_shell":0.88}},{"id":"T060","name":"LoadDishwasher","values":{"pyrua_lean":0.28,"harness_vla":0.8,"spotter":0.8,"hexa_shell":0.12}},{"id":"T061","name":"PackIdenticalLunches","values":{"pyrua_lean":0.16,"harness_vla":0.28,"spotter":0.32,"hexa_shell":0.08}},{"id":"T062","name":"PreSoakPan","values":{"pyrua_lean":0.72,"harness_vla":0.64,"spotter":0.76,"hexa_shell":0.12}},{"id":"T063","name":"PrepareCoffee","values":{"pyrua_lean":0.12,"harness_vla":0.24,"hexa_shell":0.6}},{"id":"T064","name":"RinseSinkBasin","values":{"pyrua_lean":0.64,"harness_vla":0.56,"spotter":0.6,"hexa_shell":0.24}},{"id":"T065","name":"ScrubCuttingBoard","values":{"pyrua_lean":0.92,"harness_vla":0.2,"spotter":0.64,"hexa_shell":0.08}},{"id":"T066","name":"SearingMeat","values":{"pyrua_lean":0.12,"harness_vla":0.0,"hexa_shell":0.76}},{"id":"T067","name":"SetUpCuttingStation","values":{"pyrua_lean":0.32,"harness_vla":0.36,"spotter":0.56,"hexa_shell":0.64}},{"id":"T068","name":"StackBowlsCabinet","values":{"pyrua_lean":0.84,"harness_vla":0.52,"spotter":0.56,"hexa_shell":0.56}},{"id":"T069","name":"SteamInMicrowave","values":{"pyrua_lean":0.48,"harness_vla":0.36,"spotter":0.64,"hexa_shell":0.24}},{"id":"T070","name":"StirVegetables","values":{"pyrua_lean":0.48,"harness_vla":0.04,"spotter":0.12,"hexa_shell":0.56}},{"id":"T071","name":"StoreLeftoversInBowl","values":{"pyrua_lean":0.2,"harness_vla":0.08,"spotter":0.32,"hexa_shell":0.56}},{"id":"T072","name":"WashLettuce","values":{"pyrua_lean":0.68,"harness_vla":0.44,"spotter":0.6,"hexa_shell":0.04}}],"evidenceUrl":"./data/pyrua-lean-robocasa-composite-seen-2026-12-07.json"}}},{"id":"libero_pro","name":"LIBERO-PRO","overviewSubLabel":"LIBERO-10 · Swap","runsPerTask":25,"defaultFilters":{"suite":"libero_10","perturbation":"swap"},"filters":[{"id":"suite","label":"Suite","options":[{"id":"libero_10","label":"LIBERO-10","tasks":10},{"id":"libero_spatial","label":"LIBERO-Spatial","tasks":10},{"id":"libero_object","label":"LIBERO-Object","tasks":10},{"id":"libero_goal","label":"LIBERO-Goal","tasks":10}]},{"id":"perturbation","label":"Perturbation","options":[{"id":"swap","label":"Swap"},{"id":"object","label":"Object"},{"id":"semantic","label":"Semantic"},{"id":"task","label":"Task"},{"id":"environment","label":"Environment"}]}],"slices":{"libero_10|swap":{"note":"10 tasks, 25 held-out states/task (20–44). HexaShell: 169/250 (67.6%), gpt-6-astra/high, 40 turns, 7,200 s, 20/14 image window; 520 control steps (+10 settling). All valid native policy failures remain counted. PyRUA-Lean 161/250 (64.4%) and Spotter 41/250 (16.4%) retain states 0–24, so the full means use different state sets. PyRUA-Lean uses gpt-6-astra/high, 40 turns, 7,200 s and 10,000 control steps; its 14 earlier infrastructure attempts are excluded. Spotter uses Pi0.5 with GPT-6.2-sol/xhigh and 520 control steps. HexaShell was measured at 0a2099b; its LIBERO runtime and prompts match latest 761ad63 under the explicit model override (the changed defaults are unused).","results":[{"methodId":"robo_probe","successRate":0.16},{"methodId":"pyrua_lean","successRate":0.644},{"methodId":"spotter","successRate":0.164},{"methodId":"hexa_shell","successRate":0.676},{"methodId":"harness_vla","successRate":0.8}],"tasks":[{"id":"T063","name":"Put alphabet soup and tomato sauce in basket","values":{"robo_probe":0.28,"pyrua_lean":1.0,"hexa_shell":0.8,"spotter":0.0,"harness_vla":0.96}},{"id":"T064","name":"Put cream cheese box and butter in basket","values":{"robo_probe":0.4,"pyrua_lean":0.96,"hexa_shell":1.0,"spotter":0.28,"harness_vla":0.88}},{"id":"T065","name":"Turn on stove and put moka pot on it","values":{"robo_probe":0.32,"pyrua_lean":0.92,"hexa_shell":1.0,"spotter":0.0,"harness_vla":0.92}},{"id":"T066","name":"Put black bowl in bottom drawer and close it","values":{"robo_probe":0.16,"pyrua_lean":0.92,"hexa_shell":0.56,"spotter":0.0,"harness_vla":0.92}},{"id":"T067","name":"Put white mug on left plate and yellow-white mug on right plate","values":{"robo_probe":0.04,"pyrua_lean":0.16,"hexa_shell":0.96,"spotter":0.84,"harness_vla":0.96}},{"id":"T068","name":"Place book in back compartment of caddy","values":{"robo_probe":0.0,"pyrua_lean":0.52,"hexa_shell":0.96,"spotter":0.2,"harness_vla":0.88}},{"id":"T069","name":"Put white mug on plate and chocolate pudding to the right","values":{"robo_probe":0.08,"pyrua_lean":0.08,"hexa_shell":0.76,"spotter":0.16,"harness_vla":0.84}},{"id":"T070","name":"Put alphabet soup and cream cheese box in basket","values":{"robo_probe":0.16,"pyrua_lean":1.0,"hexa_shell":0.2,"spotter":0.16,"harness_vla":0.92}},{"id":"T071","name":"Put both moka pots on stove","values":{"robo_probe":0.16,"pyrua_lean":0.72,"hexa_shell":0.52,"spotter":0.0,"harness_vla":0.6}},{"id":"T072","name":"Put yellow-white mug in microwave and close it","values":{"robo_probe":0.0,"pyrua_lean":0.16,"hexa_shell":0.0,"spotter":0.0,"harness_vla":0.12}}],"evidenceUrl":"./data/hexashell-latest-libero_pro-2026-12-04.json"}}},{"id":"robotwin","name":"RoboTwin 2.0","overviewSubLabel":"Hard","runsPerTask":15,"defaultFilters":{"subset":"hard"},"filters":[{"id":"subset","label":"Subset","options":[{"id":"hard","label":"Hard","tasks":12},{"id":"easy","label":"Easy","tasks":12}]}],"slices":{"hard":{"note":"12 selected tasks in the Hard (demo_randomized) setting, 15 matched frozen scenes/task. Both methods use gpt-6-astra/high via the GPT API and are scored at native default step limits. RoboProbe: 50/180 (27.8%); RoboICL: 102/180 (56.7%), with 1 shot, 12 history anchors and action chunks of 10. Six earlier RoboProbe trials used double-budget prompts; five exceeded the default limit and were retrospectively truncated for scoring. All valid policy failures remain counted.","results":[{"methodId":"robo_probe","successRate":0.2777777777777778},{"methodId":"robo_icl","successRate":0.5666666666666667}],"tasks":[{"id":"T002","name":"beat_block_hammer","values":{"robo_probe":0.3333333333333333,"robo_icl":0.4666666666666667}},{"id":"T004","name":"blocks_ranking_size","values":{"robo_probe":0.3333333333333333,"robo_icl":0.6666666666666666}},{"id":"T009","name":"handover_block","values":{"robo_probe":0.06666666666666667,"robo_icl":0.06666666666666667}},{"id":"T011","name":"hanging_mug","values":{"robo_probe":0.2,"robo_icl":0.3333333333333333}},{"id":"T012","name":"lift_pot","values":{"robo_probe":0.26666666666666666,"robo_icl":0.4666666666666667}},{"id":"T014","name":"move_pillbottle_pad","values":{"robo_probe":0.13333333333333333,"robo_icl":0.8}},{"id":"T017","name":"open_laptop","values":{"robo_probe":0.2,"robo_icl":0.4}},{"id":"T028","name":"place_container_plate","values":{"robo_probe":0.6666666666666666,"robo_icl":0.6}},{"id":"T036","name":"place_phone_stand","values":{"robo_probe":0.3333333333333333,"robo_icl":0.8}},{"id":"T045","name":"stack_blocks_three","values":{"robo_probe":0.4,"robo_icl":0.7333333333333333}},{"id":"T049","name":"stamp_seal","values":{"robo_probe":0.06666666666666667,"robo_icl":0.6666666666666666}},{"id":"T050","name":"turn_switch","values":{"robo_probe":0.3333333333333333,"robo_icl":0.8}}],"evidenceUrl":"./data/robotwin-hard-roboprobe-roboicl-2026-12-11.json"}}},{"id":"libero","name":"LIBERO","overviewSubLabel":"LIBERO-10","runsPerTask":25,"defaultFilters":{"suite":"libero_10"},"filters":[{"id":"suite","label":"Suite","options":[{"id":"libero_spatial","label":"LIBERO-Spatial","tasks":10},{"id":"libero_object","label":"LIBERO-Object","tasks":10},{"id":"libero_goal","label":"LIBERO-Goal","tasks":10},{"id":"libero_10","label":"LIBERO-10","tasks":10}]}],"slices":{}}]};
+  display(snapshot, true);
+  if (location.protocol === 'file:') return;
+
+  async function refresh() {
+    try {
+      const response = await fetch('./benchmark-results.json', { cache: 'no-cache' });
+      if (!response.ok) throw new Error(`HTTP ${response.status}`);
+      const data = await response.json();
+      if (!Array.isArray(data?.methods) || !data.methods.length ||
+          !Array.isArray(data.benchmarks) || !data.benchmarks.some(benchmarkHasData)) {
         throw new Error('Invalid benchmark catalog');
       }
-      catalog = data;
-      render();
-    })
-    .catch(() => {
-      failed = true;
-      render();
-    });
+      // Keep keyboard focus, sorting and open details intact for unchanged results.
+      display(JSON.stringify(data) === JSON.stringify(snapshot) ? snapshot : data, false);
+    } catch (error) {
+      display(snapshot, true);
+      console.warn('Using saved benchmark results.', error);
+    }
+  }
+  refresh();
 })();

@@ -3,257 +3,525 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="RoboUse-RSI is an open-source, composable infrastructure for embodied recursive self-improvement by DeePhys. Decouple workflows from functional components to reuse mechanisms and compare performance and cost under identical tasks and budgets.">
-  <meta name="theme-color" content="#fcfdff">
-  <title>RoboUse-RSI · Composable Infrastructure for Embodied Recursive Self-Improvement</title>
-  <link rel="stylesheet" href="./styles.css?v=32">
-  <script src="./site.js?v=19" defer></script>
-  <script src="./benchmark-results.js?v=27" defer></script>
+  <meta name="description" content="RoboUse-RSI is an open-source framework by DeePhys for embodied recursive self-improvement. Replay robot tasks, explore the architecture and compare methods across simulation benchmarks.">
+  <meta name="theme-color" content="#ffffff">
+  <title>RoboUse-RSI · Embodied Recursive Self-Improvement</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/brand/robouse-rsi-symbol-color.svg">
+  <link rel="preload" href="./assets/fonts/inter.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./styles.css?v=4">
+  <link rel="stylesheet" href="./results.css?v=3">
+  <script src="./sunbeam.js?v=4" defer></script>
+  <script src="./site.js?v=4" defer></script>
+  <script src="./benchmark-results.js?v=6" defer></script>
 </head>
 <body id="top">
-  <div class="reading-progress" aria-hidden="true"></div>
-  <a class="skip-link" href="#main-content">Skip to content</a>
-
-  <svg class="icon-definitions" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-    <symbol id="icon-play" viewBox="0 0 24 24">
-      <path d="M5 4.7a1.2 1.2 0 0 1 1.8-1L20 11a1.2 1.2 0 0 1 0 2L6.8 20.3a1.2 1.2 0 0 1-1.8-1Z"/>
-    </symbol>
-    <symbol id="icon-database" viewBox="0 0 24 24">
-      <ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v14c0 1.7 4 3 9 3s9-1.3 9-3V5M3 10c0 1.7 4 3 9 3s9-1.3 9-3M3 14.5c0 1.7 4 3 9 3s9-1.3 9-3"/>
-    </symbol>
-    <symbol id="icon-chart" viewBox="0 0 24 24">
-      <path d="M3 20v-4m6 4V9m6 11V6m6 14V2"/>
-    </symbol>
-    <symbol id="icon-trend" viewBox="0 0 24 24">
-      <path d="m2 19 7-7 4 4 9-10M15 6h7v7"/>
-    </symbol>
+  <a href="#main-content" class="skip">Skip to content</a>
+  <svg xmlns="http://www.w3.org/2000/svg" style="position:absolute" width="0" height="0" aria-hidden="true">
+    <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M4 12h16m-7-7 7 7-7 7"/></symbol>
+    <symbol id="i-external" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6.5 6H18v11.5"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 20V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" d="M6 4.7a1.4 1.4 0 0 1 2.1-1.2l12.3 7.3a1.4 1.4 0 0 1 0 2.4L8.1 20.5A1.4 1.4 0 0 1 6 19.3Z"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5.5v13m8-13v13"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24"><path d="M14 2.5H6a2 2 0 0 0-2 2v15a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8.5L14 2.5Zm0 0v6h6M8.5 13h7M8.5 17h5"/></symbol>
+    <symbol id="i-cube" viewBox="0 0 24 24"><path d="m12 2 9 5v10l-9 5-9-5V7Zm0 20V12L3 7m9 5 9-5M7.5 4.5l9 5"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="m15 5-7 7 7 7"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="m9 5 7 7-7 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></symbol>
+    <symbol id="i-zoom" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5M7.5 10.5h6M10.5 7.5v6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M4 12h16M12 4v16"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M4 12h16"/></symbol>
+    <symbol id="i-expand" viewBox="0 0 24 24"><path d="M3 9V3h6M15 3h6v6m0 6v6h-6m-6 0H3v-6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8.5" y="8.5" rx="2" width="12.5" height="13"/><path d="M15.5 5V4a1.5 1.5 0 0 0-1.5-1.5H4A1.5 1.5 0 0 0 2.5 4v10A1.5 1.5 0 0 0 4 15.5h1"/></symbol>
   </svg>
-
-  <div class="page-layout">
-    <details class="project-toc" open>
-      <summary>Contents</summary>
-      <nav class="contents" aria-label="Contents">
-        <p class="contents-title">Contents</p>
-        <ul>
-          <li><a href="#overview" aria-current="location">Overview</a></li>
-          <li><a href="#news">News</a></li>
-          <li><a href="#architecture">Architecture</a></li>
-          <li><a href="#demo">Demo</a></li>
-          <li><a href="#interface">Visualization</a></li>
-          <li><a href="#results">Results</a></li>
-          <li><a href="#capabilities">Support</a></li>
-          <li><a href="#quick-start">Quick Start</a></li>
-          <li><a href="#contributors">Contributors</a></li>
-          <li><a href="#community">Community</a></li>
-          <li><a href="#citation">Citation</a></li>
-        </ul>
+  <header class="mast">
+    <div class="wrap bar">
+      <a class="brand" href="#top"><img src="assets/brand/robouse-rsi-lockup-color.svg" width="1078" height="210" alt="RoboUse-RSI"></a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#overview" aria-current="location">Overview</a>
+        <a href="#interface">Demos</a>
+        <a href="#framework">Framework</a>
+        <a href="#results">Results</a>
+        <details class="more">
+          <summary>Resources <svg class="icon" aria-hidden="true"><use href="#i-down"/></svg></summary>
+          <div class="menu">
+            <a href="#quick-start">Quick start</a>
+            <a href="#capabilities">Integrations</a>
+            <a href="#news">Updates</a>
+            <a href="#contributors">Contributors</a>
+            <a href="#community">Community</a>
+            <a href="#citation">Citation</a>
+            <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/RoboUse-RSI_Technical_Report.pdf" target="_blank" rel="noopener">Technical report<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a><a class="text-link" href="https://huggingface.co/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">Hugging Face<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a><a class="text-link" href="https://modelscope.cn/models/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">ModelScope<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          </div>
+        </details>
       </nav>
-    </details>
-    <main id="main-content" tabindex="-1">
-    <div class="project-opening">
-      <header class="project-heading">
-        <div class="hero-field" id="hero-background" aria-hidden="true">
-          <div class="hero-visual-marquee"><div class="vis-track"><div class="vis-set"><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robocasa-1.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboCasa365</span></div></div><div class="vis-card vis-sim"><img src="./ui/recordings/fold_clothes/frames/015-head.jpg" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robotwin-1.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboTwin 2.0</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-libero-1.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>LIBERO</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robocasa-2.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboCasa365</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-sim/align-push.webp" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div></div><div class="vis-set"><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robocasa-1.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboCasa365</span></div></div><div class="vis-card vis-sim"><img src="./ui/recordings/fold_clothes/frames/015-head.jpg" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robotwin-1.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboTwin 2.0</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-libero-1.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>LIBERO</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robocasa-2.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboCasa365</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-sim/align-push.webp" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div></div></div><div class="vis-track"><div class="vis-set"><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-hexashell.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-pyrua.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-spotter.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-roboprobe.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/robouse-rsi-framework.webp" alt="" loading="eager"></div></div><div class="vis-set"><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-hexashell.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-pyrua.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-spotter.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/hero-gallery/method-roboprobe.jpg" alt="" loading="eager"></div><div class="vis-card vis-paper"><img src="./assets/robouse-rsi-framework.webp" alt="" loading="eager"></div></div></div><div class="vis-track"><div class="vis-set"><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robotwin-2.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboTwin 2.0</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-libero-2.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>LIBERO-PRO</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-sim/scissors-head.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robocasa-3.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboCasa365</span></div></div><div class="vis-card vis-sim"><img src="./ui/recordings/fold_clothes/frames/045-head.jpg" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-sim/align-finish.webp" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div></div><div class="vis-set"><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robotwin-2.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboTwin 2.0</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-libero-2.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>LIBERO-PRO</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-sim/scissors-head.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-gallery/sim-robocasa-3.webp?v=2" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboCasa365</span></div></div><div class="vis-card vis-sim"><img src="./ui/recordings/fold_clothes/frames/045-head.jpg" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div><div class="vis-card vis-sim"><img src="./assets/hero-sim/align-finish.webp" alt="" loading="eager"><div class="vis-center-overlay"><span>RoboDojo</span></div></div></div></div></div>
-          <div class="hero-visual-scrim"></div>
-        </div>
-        <button class="hero-motion-toggle" type="button" aria-controls="hero-background" hidden>Pause Background</button>
-        <div class="wordmark-stage">
-          <h1 class="project-wordmark">RoboUse-<span>RSI</span></h1>
-        </div>
-        <p class="project-subtitle">Composable Infrastructure for Embodied <em>Recursive Self-Improvement</em></p>
-        <p class="project-team" aria-label="Team">
-          <a href="https://github.com/DeePhys" target="_blank" rel="noopener">DeePhys</a>
-        </p>
-        <div class="project-actions hero-badges">
-          <a class="hero-badge badge-code" href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">
-            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.09-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.18 1.18a11.1 11.1 0 0 1 5.79 0c2.21-1.49 3.18-1.18 3.18-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.09 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14 0 1.54-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
-            <span>Code</span>
-          </a>
-          <a class="hero-badge badge-report" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/RoboUse-RSI_Technical_Report.pdf" target="_blank" rel="noopener">
-            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="M14 2v6h6M8 13h8M8 17h6"/></svg>
-            <span>Technical Report</span>
-          </a>
-          <a class="hero-badge badge-hf" href="https://huggingface.co/DeePhys/RoboUse-RSI" target="_blank" rel="noopener" title="Models &amp; Data on Hugging Face">
-            <span class="badge-emoji" aria-hidden="true">🤗</span>
-            <span>Hugging Face</span>
-          </a>
-          <a class="hero-badge badge-ms" href="https://modelscope.cn/models/DeePhys/RoboUse-RSI" target="_blank" rel="noopener" title="Models &amp; Data on ModelScope">
-            <svg class="badge-icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M4 5.5A1.5 1.5 0 0 1 5.5 4h3A1.5 1.5 0 0 1 10 5.5v13A1.5 1.5 0 0 1 8.5 20h-3A1.5 1.5 0 0 1 4 18.5v-13Zm10 0A1.5 1.5 0 0 1 15.5 4h3A1.5 1.5 0 0 1 20 5.5v13a1.5 1.5 0 0 1-1.5 1.5h-3a1.5 1.5 0 0 1-1.5-1.5v-13ZM10 8.5l2 2.4 2-2.4v3.4l-2 2.4-2-2.4V8.5Z"/></svg>
-            <span>ModelScope</span>
-          </a>
-        </div>
-      </header>
-
-      <section class="project-overview" id="overview" aria-labelledby="overview-heading">
-        <div class="overview-copy">
-          <h2 id="overview-heading">What Is this Project</h2>
-          <p><strong>RoboUse-RSI</strong> is an open, composable framework for <strong>recursive self-improvement</strong> in embodied AI. It decouples workflows from component implementations, allowing researchers to reuse existing pipelines, replace individual components, and systematically compare performance and cost under the same tasks and resource budgets.</p>
-          <figure class="framework-figure figure-embed overview-framework" id="framework">
-            <img src="./assets/robouse-rsi-framework.webp?v=1" width="2400" height="1151" alt="RoboUse-RSI Framework: Configuration, Harness, Context, Execution, Evaluation, Learning, and Shared Interfaces" loading="eager">
-          </figure>
-          <ul class="project-principles">
-            <li>
-              <span class="principle-icon" aria-hidden="true"><svg class="project-icon"><use href="#icon-database"/></svg></span>
-              <div class="principle-body">
-                <strong>Composable Architecture</strong>
-                <span class="principle-sub">Modular Components &amp; Reusable Workflows</span>
-              </div>
-            </li>
-            <li>
-              <span class="principle-icon" aria-hidden="true"><svg class="project-icon"><use href="#icon-play"/></svg></span>
-              <div class="principle-body">
-                <strong>Extensible Framework</strong>
-                <span class="principle-sub">Unified Interfaces &amp; Implementations</span>
-              </div>
-            </li>
-            <li>
-              <span class="principle-icon" aria-hidden="true"><svg class="project-icon"><use href="#icon-trend"/></svg></span>
-              <div class="principle-body">
-                <strong>Standardized Evaluation</strong>
-                <span class="principle-sub">Controlled Experiments &amp; Cost Analysis</span>
-              </div>
-            </li>
-          </ul>
-        </div>
-      </section>
-
-      <ul class="project-stats" aria-label="Project at a glance">
-        <li><a href="#methods">
-          <span><strong>8</strong><span>Embodied RSI Methods</span></span>
-        </a></li>
-        <li><a href="#benchmarks">
-          <span><strong>5</strong><span>Simulation Benchmarks</span></span>
-        </a></li>
-        <li><a href="#framework">
-          <span><strong>5</strong><span>Core Components</span></span>
-        </a></li>
-        <li><a href="#quick-start">
-          <span><strong class="stats-text">Code &amp; Docs</strong><span>Setup · Methods · Experiments</span></span>
-        </a></li>
-      </ul>
+      <a class="pill github" href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-github"/></svg>GitHub<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+      <button type="button" id="nav-toggle" aria-label="Menu" aria-controls="navigation" aria-expanded="false"><svg class="icon" aria-hidden="true"><use href="#i-menu"/></svg><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
     </div>
+  </header>
+  <main id="main-content">
+    <section id="overview" class="wrap hero">
+      <div class="intro">
+        <h1>Robots that learn<br>from experience.</h1>
+        <p>RoboUse-RSI is an open-source framework for embodied recursive self-improvement by <a href="https://github.com/DeePhys" target="_blank" rel="noopener">DeePhys</a>.</p>
+        <div class="actions">
+          <a class="pill primary" href="#quick-start">Get started<svg class="icon" aria-hidden="true"><use href="#i-right"/></svg></a>
+          <a class="pill secondary" href="#demo" id="watch"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Watch demo</a>
+        </div>
+        <div class="resources">
+          <a class="resource" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/RoboUse-RSI_Technical_Report.pdf" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-file"/></svg>Technical report</a>
+          <a class="resource" href="https://huggingface.co/DeePhys/RoboUse-RSI" target="_blank" rel="noopener"><span aria-hidden="true">🤗</span>Hugging Face</a>
+          <a class="resource" href="https://modelscope.cn/models/DeePhys/RoboUse-RSI" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="#i-cube"/></svg>ModelScope</a>
+        </div>
+      </div>
+      <div class="canopy with-story">
+        <button class="sun-garden" type="button" aria-label="Shine more sunlight on the leaf sheep to grow its leaves">
+          <svg class="sun-scene" aria-hidden="true" viewBox="0 0 600 480" fill="none" stroke-linecap="round" stroke-linejoin="round">
+            <defs>
+              <linearGradient id="blade0" x1=".35" x2=".62" y2="1"><stop stop-color="#e0f889"/><stop offset=".5" stop-color="#a5da59"/><stop offset="1" stop-color="#62ba72"/></linearGradient>
+              <linearGradient id="blade1" x1=".35" x2=".62" y2="1"><stop stop-color="#fbffa8"/><stop offset=".5" stop-color="#b9ea60"/><stop offset="1" stop-color="#74c866"/></linearGradient>
+              <linearGradient id="blade2" x1=".35" x2=".62" y2="1"><stop stop-color="#ffffa6"/><stop offset=".5" stop-color="#b1e860"/><stop offset="1" stop-color="#6dc359"/></linearGradient>
+              <linearGradient id="blade3" x1=".35" x2=".62" y2="1"><stop stop-color="#fcffa6"/><stop offset=".5" stop-color="#b2e96a"/><stop offset="1" stop-color="#70c367"/></linearGradient>
+              <linearGradient id="blade4" x1=".35" x2=".62" y2="1"><stop stop-color="#e8fc93"/><stop offset=".5" stop-color="#a4de60"/><stop offset="1" stop-color="#60ba6e"/></linearGradient>
+              <linearGradient id="leaf-light" x1=".85" x2=".35" y2="1">
+                <stop stop-color="#fff"/><stop offset=".42" stop-color="#fffda6" stop-opacity=".86"/><stop offset=".95" stop-color="#e9fa7c" stop-opacity="0"/>
+              </linearGradient>
+              <linearGradient id="warm-face" x1=".6" y1=".15" x2=".35" y2="1"><stop stop-color="#fffdf3"/><stop offset="1" stop-color="#ffebd1"/></linearGradient>
+              <linearGradient id="peach" x1=".5" x2=".5" y2="1"><stop stop-color="#ffb075"/><stop offset="1" stop-color="#ffc08b"/></linearGradient>
+              <linearGradient id="shaft" gradientUnits="userSpaceOnUse" x1="452" y1="-60" x2="310" y2="280">
+                <stop stop-color="#ffffe7" stop-opacity="0"/><stop offset=".37" stop-color="#ffea75" stop-opacity=".97"/><stop offset=".63" stop-color="#ffe064" stop-opacity=".8"/><stop offset="1" stop-color="#fff9b3" stop-opacity="0"/>
+              </linearGradient>
+              <radialGradient id="glow"><stop stop-color="#fff3a0" stop-opacity=".85"/><stop offset="1" stop-color="#fff7c8" stop-opacity="0"/></radialGradient>
+              <radialGradient id="meadow"><stop stop-color="#d6fa8a" stop-opacity=".84"/><stop offset="1" stop-color="#e4fab7" stop-opacity="0"/></radialGradient>
+              <radialGradient id="ground"><stop stop-color="#a6ba68" stop-opacity=".44"/><stop offset="1" stop-color="#d1dcad" stop-opacity="0"/></radialGradient>
+              <linearGradient id="light-path" x1="1" x2="0" y1=".8" y2=".2">
+                <stop stop-color="#a3d356" stop-opacity=".32"/><stop offset=".66" stop-color="#ffd655"/><stop offset="1" stop-color="#f5b529"/>
+              </linearGradient>
+              <linearGradient id="growth-path" x1="0" x2="1" y1=".3" y2=".8">
+                <stop stop-color="#f5ca39" stop-opacity=".48"/><stop offset=".48" stop-color="#bfdc55"/><stop offset="1" stop-color="#81bf45"/>
+              </linearGradient>
+              <path id="shine" d="M0 -13C1.8 -3 2 -2 11 0C2 2 1.8 3 0 13C-1.8 3 -2 2 -11 0C-2 -2 -1.8 -3 0 -13"/>
+              <g id="drift">
+                <path d="M0 0Q-5 -30 38 -29Q35 5 0 0" fill="url(#blade4)" stroke="#87b84d" stroke-width="2.5"/>
+                <path d="M-5 5Q7 -8 23 -18" stroke="#85b746" stroke-width="2.8"/>
+              </g>
+            </defs>
+            <ellipse cx="271" cy="291" rx="308" ry="205" fill="url(#meadow)"/>
+            <ellipse class="ground" cx="312" cy="446" rx="122" ry="16" fill="url(#ground)"/>
+            <g class="sunlight">
+              <ellipse class="aura" cx="374" cy="144" rx="256" ry="154" fill="url(#glow)" transform="rotate(-29 374 144)"/>
+              <g class="beams" fill="url(#shaft)">
+                <path d="M484 -83H516L117 331H21Z" opacity="0.36"/>
+                <path d="M519 -83H531L145 331H127Z" opacity="0.46"/>
+                <path d="M535 -83H576L249 331H158Z" opacity="0.69"/>
+                <path d="M582 -83H601L308 331H262Z" opacity="0.49"/>
+                <path d="M610 -83H654L401 331H323Z" opacity="0.22"/>
+              </g>
+              <g class="photons"></g>
+            </g>
+            <g class="cycle" transform="rotate(-10 300 236)">
+              <path class="arc" d="M522.01 335.92 A259 194 0 0 0 77.99 136.08" stroke="url(#light-path)" stroke-width="4"/>
+              <path class="arc" d="M59.86 163.33 A259 194 0 0 0 501.28 358.09" stroke="url(#growth-path)" stroke-width="4"/>
+              <path transform="translate(77.99 136.08) rotate(128.7)" d="M-13 -11Q-16 -14 -11 -13L13 -2Q17 0 13 2L-11 13Q-16 14 -13 11L-8 0Z" fill="#f5b529"/>
+              <path transform="translate(501.28 358.09) rotate(-42.8)" d="M-13 -11Q-16 -14 -11 -13L13 -2Q17 0 13 2L-11 13Q-16 14 -13 11L-8 0Z" fill="#81bf45"/>
+              <g class="tracers"></g>
+            </g>
+            <g transform="translate(129 65) rotate(-83) scale(.68)"><use href="#drift" class="drift"/></g>
+            <g transform="translate(486 263) rotate(27) scale(.74)"><use href="#drift" class="drift"/></g>
+            <g transform="translate(436 425) rotate(63) scale(.6)"><use href="#drift" class="drift"/></g>
+            <g class="sheep">
+              <g transform="translate(119 91) scale(1.45) rotate(-6 130 150)">
+                 <g class="blade" data-base="106 131">
+  <defs><path id="surface-0" d="M104.596 129.096C81.9807 114.962 41.4615 118.731 20.7307 157.365C18.375 162.077 18.1865 164.15 21.2019 167.448C36.75 184.504 65.0192 186.294 84.8076 173.385C98.9423 164.433 105.538 147 104.596 129.096Z"/></defs>
+                   <use href="#surface-0" fill="url(#blade0)" stroke="#60893f" stroke-width="4.1"/>
+                   <path d="M97.0577 141.346C79.1539 145.115 59.3654 152.654 42.4039 162.077C61.25 156.423 80.0962 153.596 95.1731 151.712L97.0577 141.346Z" fill="#78a142"/>
+                   <path d="M27 160Q37 148 49 147" stroke="#fffff3" opacity=".77" stroke-width="4.1"/>
+                   <use class="chlorophyll" href="#surface-0" fill="url(#leaf-light)" stroke="none" opacity=".18"/>
+                   <circle cx="34" cy="163" r="2" fill="white" opacity=".84"/>
+                 </g>
+                 <g class="blade" data-base="186 115">
+  <defs><path id="surface-1" d="M210.135 107.423C217.673 83.8654 211.077 56.5385 196 38.6346C192.137 34.1115 189.781 32.4154 185.635 34.6769C166.788 44.2885 154.538 64.0769 153.596 83.8654C156.423 100.827 177.154 113.077 201.654 117.788L210.135 107.423Z"/></defs>
+                   <use href="#surface-1" fill="url(#blade1)" stroke="#60893f" stroke-width="4.1"/>
+                   <path d="M191.288 62.1924C191.288 77.2693 188.462 89.5193 182.808 103.654L189.404 105.539C192.231 93.2885 194.115 75.3847 191.288 62.1924Z" fill="#78a142"/>
+                   <path d="M186 43Q201 58 201 71" stroke="#fffff3" opacity=".77" stroke-width="4.1"/>
+                   <use class="chlorophyll" href="#surface-1" fill="url(#leaf-light)" stroke="none" opacity=".18"/>
+                   <circle cx="190" cy="57" r="2.1" fill="white" opacity=".84"/>
+                 </g>
+                 <g class="blade" data-base="163 110">
+  <defs><path id="surface-2" d="M172.442 110.25C181.865 98.9423 179.981 77.2692 171.5 56.5385C159.25 29.2116 125.327 9.42309 96.5864 8.66925C89.048 8.29232 85.8441 8.10386 83.1114 13.6635C74.7249 31.4731 76.1384 52.9577 82.923 68.7885C94.2307 95.1731 124.385 111.192 155.481 116.846L172.442 110.25Z"/></defs>
+                   <use href="#surface-2" fill="url(#blade2)" stroke="#60893f" stroke-width="4.1"/>
+                   <path d="M160.758 102.712C157.931 79.4366 142.1 56.9154 126.081 41.9327C141.723 60.7789 152.937 82.1693 156.8 104.596L160.758 102.712Z" fill="#78a142"/>
+                   <path d="M90 17C112 16 135 28 145 40" stroke="#fffff3" opacity=".77" stroke-width="4.1"/>
+                   <use class="chlorophyll" href="#surface-2" fill="url(#leaf-light)" stroke="none" opacity=".18"/>
+                   <circle cx="102" cy="29" r="3" fill="white" opacity=".84"/>
+                 </g>
+                 <g class="blade" data-base="135 108">
+  <defs><path id="surface-3" d="M138.519 109.308C133.808 86.6923 120.615 65.9615 101.298 54.6538C80.3789 42.2154 51.5443 43.9115 33.8289 50.225C29.9654 51.6384 28.7404 53.9942 28.9289 57.575C29.4001 88.4827 50.8847 113.831 81.9808 122.5C102.712 128.154 124.385 122.5 138.519 109.308Z"/></defs>
+                   <use href="#surface-3" fill="url(#blade3)" stroke="#60893f" stroke-width="4.1"/>
+                   <path d="M121.558 104.596C108.365 88.577 87.6347 76.327 69.7308 69.7308C87.6347 79.1539 104.596 92.3462 114.962 108.365L121.558 104.596Z" fill="#78a142"/>
+                   <path d="M39 58Q62 51 82 57" stroke="#fffff3" opacity=".77" stroke-width="4.1"/>
+                   <use class="chlorophyll" href="#surface-3" fill="url(#leaf-light)" stroke="none" opacity=".18"/>
+                   <circle cx="50" cy="65" r="2.3" fill="white" opacity=".84"/>
+                 </g>
+                 <g class="blade" data-base="123 120">
+  <defs><path id="surface-4" d="M123.442 118.731C107.423 98.9424 84.3365 88.577 62.7576 90.6501C39.7653 90.3674 20.0711 101.11 9.04611 112.229C6.69035 114.585 6.69035 117.6 8.66919 121.935C19.0346 143.796 43.3461 151.429 67.6576 148.319C90.4615 145.964 110.25 135.692 123.442 118.731Z"/></defs>
+                   <use href="#surface-4" fill="url(#blade4)" stroke="#60893f" stroke-width="4.1"/>
+                   <path d="M107.423 125.704C90.9327 119.013 68.9769 115.338 45.5135 118.731C68.6 119.108 89.9904 122.5 106.481 128.625L107.423 125.704Z" fill="#78a142"/>
+                   <path d="M20 115Q36 101 56 101" stroke="#fffff3" opacity=".77" stroke-width="4.1"/>
+                   <use class="chlorophyll" href="#surface-4" fill="url(#leaf-light)" stroke="none" opacity=".18"/>
+                   <circle cx="37" cy="129" r="2.7" fill="white" opacity=".84"/>
+                 </g>
+                 <path d="M68.2231 176.965C72.9347 160.663 80.4731 149.639 96.5866 144.267C106.405 117.139 139.308 106.499 165 106.905C185.616 107.231 198.741 112.006 216.354 121.463C226.06 132.206 232.939 146.623 233.315 162.171C233.787 178.096 225.494 188.179 209.852 194.492C191.665 201.842 160.758 202.879 137.483 198.356C122.312 194.869 116.281 195.34 95.0789 199.581C74.3481 204.198 62.3808 196.094 68.2231 176.965Z" fill="url(#warm-face)"/>
+                <path d="M96.5866 144.267C79.5309 148.79 71.427 164.715 67.8462 179.321C63.9828 196.283 75.3847 203.35 94.9847 199.581C110.062 196.471 119.862 195.435 131.169 196.754C108.177 188.933 91.3097 171.594 96.5866 144.267Z" fill="#ffd7a7"/>
+                <path d="M90.9998 147C80.9998 153.5 72.7414 162.171 68.223 176.965C62.3807 196.094 74.348 204.198 95.0787 199.581C116.281 195.34 122.311 194.869 137.483 198.356C160.758 202.879 189.312 202.346 207.5 195C223.141 188.683 232.924 176.237 232.5 160.5C232.076 144.764 226.354 133.963 216 123.5C205.646 113.037 195 111 195 111" stroke="#594030" stroke-width="5.4"/>
+                <g class="feelers" fill="#594030"><path d="M113.773 90.5168C124.266 93.0098 140.054 107.213 147.444 113.91C154.835 120.607 158.508 127.419 155.047 129.014C151.586 130.609 145.413 129.279 134.861 122.895C124.309 116.511 108.202 106.618 105.538 99.7404C103.386 94.4852 107.181 88.8861 113.773 90.5168Z" /><path d="M233 101C226.12 109.306 208.207 116.092 198.931 119.755C189.655 123.418 181.921 123.696 182.022 119.888C182.124 116.079 186.049 111.131 196.444 104.495C206.839 97.8582 219.154 88.3448 226.5 89.0002C232.165 89.3963 237.38 95.8113 233 101Z" /></g>
+                 <g class="expression">
+                   <g class="cheeks" fill="url(#peach)">
+                     <ellipse cx="126" cy="169" rx="10" ry="5.9"/>
+                     <ellipse cx="215" cy="169" rx="10" ry="5.9"/>
+                     <path d="m123 167 -1.5 4m5.5 -4 -1.5 4m87 -4 -1.5 4m5.5 -4 -1.5 4" stroke="#fff7df" stroke-width="1.7"/>
+                   </g>
+                   <g class="eyes" fill="#503728"><path d="M203.256 164.715C198.416 164.715 194.492 159.357 194.492 152.748C194.492 146.139 198.416 140.781 203.256 140.781C208.096 140.781 212.019 146.139 212.019 152.748C212.019 159.357 208.096 164.715 203.256 164.715Z" /><path d="M140.31 164.715C135.47 164.715 131.546 159.357 131.546 152.748C131.546 146.139 135.47 140.781 140.31 140.781C145.15 140.781 149.073 146.139 149.073 152.748C149.073 159.357 145.15 164.715 140.31 164.715Z" />
+                    <circle cx="200.7" cy="147.6" r="3.05" fill="white"/><circle cx="137.6" cy="147.6" r="3.05" fill="white"/>
+                  <circle cx="206.3" cy="157" r="1.45" fill="#ffdc9d"/><circle cx="143.8" cy="157" r="1.45" fill="#ffdc9d"/></g>
+                   <path class="happy-eyes" d="M130 155Q140 139 150 155M193 155Q203 139 213 155" stroke="#503728" stroke-width="5.2" opacity="0"/>
+                   <path class="smile" d="M164 164Q173 174 182 164" stroke="#503728" stroke-width="4.3"/>
+                   <g class="laugh" opacity="0">
+                     <path fill="#59372b" d="M159 161C159 157 166 159 173 159C180 159 187 157 187 161C186 183 160 183 159 161Z"/>
+                     <path fill="#ff917f" d="M164 169Q173 162 182 169C178 177 168 177 164 169Z"/>
+                   </g>
+                 </g>
+              </g>
+              <g class="joy-marks" opacity="0" stroke="#ffb329" stroke-width="5.5">
+                <path d="M481 215l14 -16M490 228l16 -5M466 205l4 -14"/>
+              </g>
+            </g>
+            <g class="sparks">
+              <use href="#shine" transform="translate(88 99) scale(1.0)" fill="#ffba24"/>
+              <use href="#shine" transform="translate(80 308) scale(0.7)" fill="#aacc36"/>
+              <use href="#shine" transform="translate(66 377) scale(0.6)" fill="#ffd044"/>
+              <use href="#shine" transform="translate(478 132) scale(1.0)" fill="#ffba24"/>
+              <use href="#shine" transform="translate(528 72) scale(0.7)" fill="#aacc36"/>
+              <use href="#shine" transform="translate(423 32) scale(1.1)" fill="#ffd044"/>
+              <use href="#shine" transform="translate(367 78) scale(0.6)" fill="#ffba24"/>
+              <use href="#shine" transform="translate(173 42) scale(0.5)" fill="#aacc36"/>
+              <use href="#shine" transform="translate(421 95) scale(0.5)" fill="#ffd044"/>
+              <use href="#shine" transform="translate(567 265) scale(0.8)" fill="#ffba24"/>
+              <use href="#shine" transform="translate(485 381) scale(1.0)" fill="#aacc36"/>
+              <use href="#shine" transform="translate(155 442) scale(0.6)" fill="#ffd044"/>
+              <use href="#shine" transform="translate(29 236) scale(0.5)" fill="#ffba24"/>
+              <use href="#shine" transform="translate(270 454) scale(0.4)" fill="#aacc36"/>
+            </g>
+            <g class="burst"></g>
+          </svg>
+        </button>
+        <button class="freeze" type="button" aria-label="Pause animation" title="Pause animation" hidden>
+          <svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg>
+        </button>
+        <button class="mascot-info" type="button" aria-haspopup="dialog" aria-controls="mascot-story">
+          Why a leaf sheep?
+          <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.25"/><path d="M8 12h8m-4-4v8"/></svg>
+        </button>
+      </div>
+    </section>
 
-    <div class="shell layout">
-      <div class="project-body">
-        <section class="article-section" id="news" aria-labelledby="news-title">
-          <div class="section-head">
-            <div>
-              <h2 id="news-title">News &amp; Updates</h2>
-              <p class="section-lead">Recent infrastructure milestones, newly integrated benchmarks, and experiment workspace releases.</p>
-            </div>
-            <a class="section-action" href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">All Updates on GitHub ↗</a>
+    <section class="gallery" id="interface" aria-labelledby="gallery-title">
+      <div class="wrap">
+        <div class="gallery-bar">
+          <h2 id="gallery-title">Task gallery</h2>
+          <a class="viewer-link" href="./ui/" target="_blank" rel="noopener">Trajectory viewer<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+          <div class="paging"><button type="button" class="round" id="back" aria-label="Previous tasks" title="Previous tasks"><svg class="icon" aria-hidden="true"><use href="#i-prev"/></svg></button><button type="button" class="round" id="forward" aria-label="Next tasks" title="Next tasks"><svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button></div>
+        </div>
+        <div class="track" aria-label="30 recorded robot tasks" role="region" tabindex="0">
+          <a href="./ui/?recording=fold-clothes-roboicl-s0-l0" class="task" data-video="ui/recordings/fold_clothes/three-cameras.mp4" data-views="Left wrist,Head,Right wrist" aria-label="Play Fold clothes" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="eager" src="ui/recordings/fold_clothes/frames/015-head.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Fold clothes</strong><small>RoboDojo · RoboICL</small>
+          </a>
+          <a href="./ui/?recording=prepare_coffee" class="task" data-video="ui/recordings/prepare_coffee/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Prepare coffee" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="eager" src="ui/recordings/prepare_coffee/frames/528-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Prepare coffee</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=pour_liquid_into_cup" class="task" data-video="ui/recordings/pour_liquid_into_cup/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Pour into a cup" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="eager" src="ui/recordings/pour_liquid_into_cup/frames/117-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Pour into a cup</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=kettle_boiling" class="task" data-video="ui/recordings/kettle_boiling/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Boil water" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="eager" src="ui/recordings/kettle_boiling/frames/314-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Boil water</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=stack_blocks" class="task" data-video="ui/recordings/stack_blocks/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Stack blocks" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/stack_blocks/frames/198-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Stack blocks</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=stir_vegetables" class="task" data-video="ui/recordings/stir_vegetables/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Stir vegetables" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/stir_vegetables/frames/380-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Stir vegetables</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=scissors_pickup" class="task" data-video="ui/recordings/scissors_pickup/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Pick up scissors" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/scissors_pickup/frames/022-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Pick up scissors</strong><small>RoboDojo · HexaShell</small>
+          </a>
+          <a href="./ui/?recording=make_toast" class="task" data-video="ui/recordings/make_toast/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Make toast" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/make_toast/frames/256-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Make toast</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=stack_bowls" class="task" data-video="ui/recordings/stack_bowls/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Stack bowls" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/stack_bowls/frames/128-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Stack bowls</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=load_dishwasher" class="task" data-video="ui/recordings/load_dishwasher/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Load dishwasher" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/load_dishwasher/frames/354-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Load dishwasher</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=align_blocks" class="task" data-video="ui/recordings/align_blocks/three-cameras.mp4" data-views="Left wrist,Head,Right wrist" aria-label="Play Align blocks" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/align_blocks/frames/097-cam_head.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Align blocks</strong><small>RoboDojo · RoboICL</small>
+          </a>
+          <a href="./ui/?recording=wash_lettuce" class="task" data-video="ui/recordings/wash_lettuce/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Wash lettuce" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/wash_lettuce/frames/362-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Wash lettuce</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=arrange_largest_number" class="task" data-video="ui/recordings/arrange_largest_number/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Arrange the largest number" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/arrange_largest_number/frames/364-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Arrange the largest number</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=deliver_straw" class="task" data-video="ui/recordings/deliver_straw/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Deliver a straw" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/deliver_straw/frames/736-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Deliver a straw</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=get_toasted_bread" class="task" data-video="ui/recordings/get_toasted_bread/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Get toasted bread" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/get_toasted_bread/frames/1500-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Get toasted bread</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=hang_mugs" class="task" data-video="ui/recordings/hang_mugs/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Hang mugs" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/hang_mugs/frames/348-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Hang mugs</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=pack_identical_lunches" class="task" data-video="ui/recordings/pack_identical_lunches/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Pack identical lunches" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/pack_identical_lunches/frames/1076-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Pack identical lunches</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=pack_objects_into_box" class="task" data-video="ui/recordings/pack_objects_into_box/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Pack a box" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/pack_objects_into_box/frames/250-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Pack a box</strong><small>RoboDojo · Spotter</small>
+          </a>
+          <a href="./ui/?recording=pre_soak_pan" class="task" data-video="ui/recordings/pre_soak_pan/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Soak a pan" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/pre_soak_pan/frames/445-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Soak a pan</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=push_t" class="task" data-video="ui/recordings/push_t/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Push the T block" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/push_t/frames/074-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Push the T block</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=rinse_sink_basin" class="task" data-video="ui/recordings/rinse_sink_basin/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Rinse sink basin" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/rinse_sink_basin/frames/236-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Rinse sink basin</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=scrub_cutting_board" class="task" data-video="ui/recordings/scrub_cutting_board/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Scrub cutting board" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/scrub_cutting_board/frames/208-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Scrub cutting board</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=searing_meat" class="task" data-video="ui/recordings/searing_meat/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Sear meat" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/searing_meat/frames/1807-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Sear meat</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=set_up_cutting_station" class="task" data-video="ui/recordings/set_up_cutting_station/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Set up cutting station" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/set_up_cutting_station/frames/413-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Set up cutting station</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=sort_nesting_dolls_by_size" class="task" data-video="ui/recordings/sort_nesting_dolls_by_size/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Sort nesting dolls" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/sort_nesting_dolls_by_size/frames/469-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Sort nesting dolls</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=stack_bowls_cabinet" class="task" data-video="ui/recordings/stack_bowls_cabinet/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Stack bowls in a cabinet" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/stack_bowls_cabinet/frames/352-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Stack bowls in a cabinet</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=steam_in_microwave" class="task" data-video="ui/recordings/steam_in_microwave/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Steam in the microwave" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/steam_in_microwave/frames/542-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Steam in the microwave</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=store_laptop_and_headphones" class="task" data-video="ui/recordings/store_laptop_and_headphones/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Store a laptop and headphones" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/store_laptop_and_headphones/frames/220-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Store a laptop and headphones</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=store_leftovers_in_bowl" class="task" data-video="ui/recordings/store_leftovers_in_bowl/three-cameras.mp4" data-views="Wrist,Agent view,Navigation" aria-label="Play Store leftovers" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/store_leftovers_in_bowl/frames/779-agentview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Store leftovers</strong><small>RoboCasa365 · HarnessVLA</small>
+          </a>
+          <a href="./ui/?recording=sweep_blocks" class="task" data-video="ui/recordings/sweep_blocks/three-cameras.mp4" data-views="Left wrist,Overview,Right wrist" aria-label="Play Sweep blocks" aria-haspopup="dialog">
+            <span class="thumbnail"><img loading="lazy" src="ui/recordings/sweep_blocks/frames/433-overview.jpg" alt=""><span class="play-tag"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg></span></span>
+            <strong>Sweep blocks</strong><small>RoboDojo · HarnessVLA</small>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block experiment" id="demo" aria-labelledby="demo-title">
+      <div>
+        <span class="eyebrow">RoboICL on RoboDojo</span>
+        <h2 id="demo-title">Learning from one example.</h2>
+        <p>Can a robot fold a shirt after watching it happen once?</p>
+        <p>The first attempt fails. On the second, RoboICL gets one expert trajectory in context and succeeds. The model, history rules, action pipeline and test layout stay the same.</p>
+        <a class="text-link" href="assets/robouse-rsi-icl-sequence-daec244c.mp4" target="_blank" rel="noopener">Open 1080p video<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+      <figure>
+        <video id="movie" playsinline muted controls preload="metadata" width="1920" height="1080" poster="assets/robouse-rsi-icl-sequence-poster-89cbff06.webp" src="assets/robouse-rsi-icl-sequence-daec244c.mp4" aria-label="Folding clothes before and after an expert demonstration"></video>
+        <figcaption class="chapters">
+          <button data-seek="0" aria-current="step"><span>0:00</span>Zero-shot</button>
+          <button data-seek="9.6"><span>0:09</span>Expert demo</button>
+          <button data-seek="18.74"><span>0:18</span>One-shot</button>
+        </figcaption>
+      </figure>
+    </section>
+
+    <section id="framework" class="panel block" aria-labelledby="framework-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="framework-title">Inside the framework</h2>
+            <p>Keep the workflow and swap individual components. Compare success rates and costs on the same tasks, with the same budget.</p>
           </div>
-          <ol class="news-list">
-            <li class="news-item">
-              <time class="news-date" datetime="2026-11">2026.11</time>
-              <span class="news-badge is-latest">Latest</span>
-              <div class="news-body">
-                <strong>Redesigned Trajectory Viewer &amp; Live Framework Path Highlighting</strong>
-                <p>Inspect multi-camera rollouts, step-by-step stage transitions across the five framework modules, raw LLM/policy payloads, and live token telemetry directly in the browser. <a href="#interface">Try Live Replay →</a></p>
-              </div>
-            </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-11">2026.11</time>
-              <span class="news-badge">Release</span>
-              <div class="news-body">
-                <strong>RoboUse-RSI Preview: 8 Embodied RSI Methods &amp; 5 Benchmarks</strong>
-                <p>Released composable reference implementations spanning direct control, code execution, policy supervision, and experience learning across RoboDojo, RoboCasa365, RoboTwin 2.0, LIBERO, and LIBERO-PRO. <a href="#capabilities">View Support Matrix →</a></p>
-              </div>
-            </li>
-            <li class="news-item">
-              <time class="news-date" datetime="2026-11">2026.11</time>
-              <span class="news-badge">Ecosystem</span>
-              <div class="news-body">
-                <strong>Unified Model Connectors &amp; Structured Trajectory Export</strong>
-                <p>Added integrations for π₀.₅ (OpenPI, RLinf, LeRobot, FlashVLA), OpenWAM, SAM3, and OpenAI-compatible VLMs, with dataset export to ShareGPT and LeRobot v3 formats.</p>
-              </div>
-            </li>
-          </ol>
-        </section>
-
-        <section class="article-section" id="architecture" aria-labelledby="architecture-title">
-          <div class="section-head">
-            <div>
-              <h2 id="architecture-title">System Architecture</h2>
-              <p class="section-lead">Under the unified Harness, researchers configure components and call logic declaratively. At runtime, <strong>Orchestration</strong> selects the next stage from task state and feedback, while the <strong>Runner</strong> prepares inputs, dispatches components, invokes shared services and adapters, and persists execution logs, LLM dialogues, and robot trajectories for analysis and post-training.</p>
-            </div>
-            <a class="section-action" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/README.md" hreflang="en">Code Architecture ↗</a>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/README.md" target="_blank" rel="noopener">Explore the code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+        <div class="diagram-bar" id="architecture">
+          <div class="switch" role="group" aria-label="Select diagram">
+            <button data-figure="system" aria-controls="system" aria-pressed="true">Framework</button>
+            <button data-figure="runtime" aria-controls="runtime" aria-pressed="false">System architecture</button>
           </div>
-
-          <figure class="framework-figure figure-embed">
-            <img src="./assets/robouse-rsi-architecture.webp?v=1" width="2400" height="1770" alt="RoboUse-RSI System Architecture: Method Configuration, Orchestration, Runner, Component, Services and Adapters, and Experiment Records" loading="lazy">
-          </figure>
-        </section>
-
-        <section class="article-section" id="demo" aria-labelledby="demo-title">
-          <div class="section-head">
-            <div>
-              <h2 id="demo-title">Demonstration</h2>
-              <p class="section-lead">On RoboDojo's <em>Fold Clothes</em> task, we use RoboUse-RSI to compare zero-shot and one-shot execution under the exact same model, history-selection rules, action pipeline, and test layout. The only difference is a single expert trajectory provided in context, isolating the in-context learning gain.</p>
-            </div>
-            <a class="section-action" href="#interface">Inspect Full Trajectory →</a>
-          </div>
-
-          <figure class="framework-figure media-showcase">
-            <div class="framework-head">
-              <h3>RoboICL · Fold Clothes (Zero-Shot vs. One-Shot)</h3>
-              <a href="./assets/robouse-rsi-icl-demo.mp4" target="_blank" rel="noopener">Open 1080p Video ↗</a>
-            </div>
-            <div class="media-video-wrap">
-              <video autoplay loop muted playsinline controls preload="metadata" poster="./assets/robouse-rsi-icl-demo-poster.webp" width="1920" height="1080" aria-label="Side-by-side comparison of RoboICL on Fold Clothes: zero-shot failure, expert demonstration, and one-shot success at 3x playback">
-                <source src="./assets/robouse-rsi-icl-demo.mp4" type="video/mp4">
-              </video>
-            </div>
-          </figure>
-
-          <ul class="detail-strip" aria-label="Three stages shown in the RoboICL demo">
+          <button id="enlarge" class="text-link" aria-haspopup="dialog" aria-label="Enlarge diagram"><svg class="icon" aria-hidden="true"><use href="#i-zoom"/></svg><span>Enlarge</span></button>
+        </div>
+        <figure id="system" class="diagram">
+          <img src="./assets/robouse-rsi-framework-v2.svg" data-original="./assets/robouse-rsi-framework.webp?v=1" width="2400" height="1328" alt="RoboUse-RSI Framework: Configuration, Harness, Context, Execution, Evaluation, Learning, and Shared Interfaces" loading="lazy">
+          <figcaption>The agent uses context to decide what to do. Execution carries out the action, Evaluation checks the outcome, and Learning turns feedback into knowledge the agent can reuse.</figcaption>
+        </figure>
+        <figure id="runtime" class="diagram" hidden>
+          <img src="./assets/robouse-rsi-architecture-v2.svg" data-original="./assets/robouse-rsi-architecture.webp?v=1" width="2400" height="1768" alt="RoboUse-RSI System Architecture: Method Configuration, Orchestration, Runner, Component, Services and Adapters, and Experiment Records" loading="lazy">
+          <figcaption>Orchestration selects the next stage from the task state and feedback. The Runner prepares inputs, calls components and shared services, and saves logs, model conversations and trajectories for analysis and training.</figcaption>
+        </figure>
+        <div class="at-glance" id="highlights">
+          <ul class="principles" aria-label="Framework features">
             <li>
-              <div class="detail-strip-head"><strong>01 · Zero-Shot Baseline</strong><code>0-shot</code></div>
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+                <path d="m4 26 16 8 16-8" stroke="#93999d"/><path d="m4 20 16 8 16-8"/>
+                <path d="M4 13 20 5l16 8-16 8z" fill="#d9edb8"/>
+              </svg>
+              <div><h3>Composable Architecture</h3><p>Modular components &amp; reusable workflows</p></div>
             </li>
             <li>
-              <div class="detail-strip-head"><strong>02 · Expert Demonstration</strong><code>Reference</code></div>
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+                <rect width="12" height="12" x="5" y="6" rx="3"/><rect width="12" height="12" x="5" y="23" rx="3"/>
+                <rect width="12" height="12" x="22" y="23" rx="3" fill="#d9edb8"/>
+                <path d="M23 11.5h11M28.5 6v11"/>
+              </svg>
+              <div><h3>Extensible Framework</h3><p>Unified interfaces &amp; implementations</p></div>
             </li>
             <li>
-              <div class="detail-strip-head"><strong>03 · One-Shot Adaptation</strong><code>1-shot</code></div>
+              <svg viewBox="0 0 40 40" aria-hidden="true">
+                <rect x="5" y="24" width="6.5" height="11" rx="1.7"/><rect x="17" y="18" width="6.5" height="17" rx="1.7"/>
+                <rect x="29" y="10" width="6.5" height="25" rx="1.7" fill="#d9edb8"/><path d="m5 16 9-9 4 4 7-7"/>
+              </svg>
+              <div><h3>Standardized Evaluation</h3><p>Controlled experiments &amp; cost analysis</p></div>
             </li>
           </ul>
-        </section>
+          <nav class="stats" aria-label="Project at a glance">
+            <a href="#methods"><strong>8</strong><span>Embodied RSI Methods</span></a>
+            <a href="#benchmarks"><strong>5</strong><span>Simulation Benchmarks</span></a>
+            <a href="#architecture"><strong>5</strong><span>Core Components</span></a>
+            <a href="#quick-start"><strong>Code &amp; Docs</strong><span>Setup · Methods · Experiments</span></a>
+          </nav>
+        </div>
+      </div>
+    </section>
 
-        <section class="article-section" id="interface" aria-labelledby="interface-title">
-          <div class="section-head">
-            <div>
-              <h2 id="interface-title">Visualization</h2>
-              <p class="section-lead">The built-in trajectory viewer integrates synchronized multi-camera rollout playback with component-level execution traces, demonstrations, model inputs, task outcomes, latency, and token usage, enabling fine-grained inspection and analysis of RSI workflows.</p>
-            </div>
-            <a class="section-action" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/ui/README.md" hreflang="en">Viewer Guide ↗</a>
-          </div>
+    <section id="capabilities" class="wrap block integrations" aria-labelledby="integrations-title">
+      <div>
+        <h2 id="integrations-title">Integrations</h2>
+        <p>Combine eight methods with five simulation benchmarks through a shared set of interfaces.</p>
+        <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/README.md" target="_blank" rel="noopener">Integration guide<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+      <div class="catalog">
+        <details class="catalog-row" id="methods" open>
+          <summary>Methods<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><dl class="catalog-details">
+                <div><dt>Reference</dt><dd><ul class="catalog-items">
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/robo_probe">RoboProbe</a></li>
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/robo_icl">RoboICL</a></li>
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/pyrua_lean">PyRUA-Lean</a></li>
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/hexa_shell">HexaShell</a></li>
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/harness_vla">HarnessVLA</a></li>
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/emerge_policy">EMERGE-Policy</a></li>
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/spotter">Spotter</a></li>
+                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/embodied_evo">EmbodiedEVO</a></li>
+                </ul></dd></div>
+              </dl>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/methods/README.md" target="_blank" rel="noopener">Source code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </details>
+        <details class="catalog-row" id="benchmarks" open>
+          <summary>Benchmarks<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><dl class="catalog-details">
+                <div><dt>Simulation</dt><dd><ul class="catalog-items">
+                  <li>RoboDojo</li><li>RoboCasa365</li><li>RoboTwin 2.0</li><li>LIBERO</li><li>LIBERO-PRO</li>
+                </ul></dd></div>
+              </dl>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/benchmarks/README.md" target="_blank" rel="noopener">Source code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </details>
+        <details class="catalog-row">
+          <summary>Models<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><dl class="catalog-details">
+                <div><dt>VLA</dt><dd>π₀.₅ <span class="catalog-note">(OpenPI · RLinf · LeRobot · FlashVLA)</span></dd></div>
+                <div><dt>World Action</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/models/openwam.py">OpenWAM</a></dd></div>
+                <div><dt>Model Access</dt><dd>Qwen · OpenAI-Compatible APIs · Codex</dd></div>
+                <div><dt>Segmentation</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/models/segmentation.py">SAM3</a></dd></div>
+              </dl>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/README.md" target="_blank" rel="noopener">Source code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </details>
+        <details class="catalog-row">
+          <summary>Execution &amp; Robotics<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><dl class="catalog-details">
+                <div><dt>Execution</dt><dd>Direct Actions · Python · Shell · Policy Delegation</dd></div>
+                <div><dt>Motion</dt><dd>Inverse Kinematics · Joint Targets · Cartesian Control</dd></div>
+                <div><dt>Perception</dt><dd>Multi-View Localization · Depth Geometry</dd></div>
+              </dl>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/execution/README.md" target="_blank" rel="noopener">Source code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </details>
+        <details class="catalog-row">
+          <summary>Memory &amp; Learning<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><dl class="catalog-details">
+                <div><dt>Context</dt><dd>History Selection · Experience Retrieval · Agent-Managed Context</dd></div>
+                <div><dt>Knowledge</dt><dd>Skills · Lessons · Frozen Snapshots</dd></div>
+                <div><dt>Learning</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/learning/README.md">Experience Distillation · Reusable Plans</a></dd></div>
+              </dl>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/context/README.md" target="_blank" rel="noopener">Source code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </details>
+        <details class="catalog-row">
+          <summary>Experiment Tools<svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+          <div><dl class="catalog-details">
+                <div><dt>Inspection</dt><dd><a href="./ui/">Camera Replay · Model I/O · Framework Activity</a></dd></div>
+                <div><dt>Evaluation</dt><dd>Native Task Scores · Token Usage · Paired Comparisons</dd></div>
+                <div><dt>Data Export</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/runtime/DATASETS.md">ShareGPT · LeRobot v3</a> · Video</dd></div>
+              </dl>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/evaluation/README.md" target="_blank" rel="noopener">Source code<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+        </details>
+        
+      </div>
+    </section>
 
-          <figure class="ui-embed">
-            <div class="ui-embed-bar">
-              <span class="ui-label">Trajectory Gallery · 30 Recorded Episodes</span>
-              <a href="./ui/?v=20" target="_blank" rel="noopener">Open Full Screen ↗</a>
-            </div>
-            <iframe src="./ui/?v=20" title="RoboUse-RSI experiment workspace" loading="lazy"></iframe>
-            <figcaption class="ui-embed-foot">
-              <span>Choose a trajectory in the left sidebar to inspect model decisions, camera frames and the benchmark verdict.</span>
-              <span>Switch views (Triple View / Main View) or open full screen for wide telemetry inspection.</span>
-            </figcaption>
-          </figure>
-        </section>
-
-        <section class="article-section" id="results" aria-labelledby="results-title">
-          <div class="section-head">
-            <div>
-              <h2 id="results-title">Evaluation Results</h2>
-              <p class="section-lead">Evaluation across five simulation benchmarks using native task success verdicts. See each benchmark’s notes for evaluation settings.</p>
-            </div>
-            <span class="meta-pill" id="benchmark-updated">Updated 2026.12.02</span>
-          </div>
-          <div id="benchmark-tabs" class="benchmark-tabs" role="tablist" aria-label="Select benchmark">
+    <section class="wrap block" id="results" aria-labelledby="results-title">
+      <div class="section-head">
+        <div>
+          <h2 id="results-title">Evaluation results</h2>
+          <p>Compare task success rates using each benchmark’s own scoring rules.</p>
+        </div>
+        <span class="meta-pill" id="benchmark-updated"></span>
+      </div>
+      <div id="benchmark-tabs" class="benchmark-tabs" role="tablist" aria-label="Select benchmark">
             <button type="button" role="tab" id="benchmark-tab-robodojo" aria-controls="benchmark-panel" aria-selected="true" tabindex="0" data-benchmark="robodojo">RoboDojo</button>
             <button type="button" role="tab" id="benchmark-tab-robocasa" aria-controls="benchmark-panel" aria-selected="false" tabindex="-1" data-benchmark="robocasa">RoboCasa365</button>
             <button type="button" role="tab" id="benchmark-tab-libero_pro" aria-controls="benchmark-panel" aria-selected="false" tabindex="-1" data-benchmark="libero_pro">LIBERO-PRO</button>
-            <button type="button" role="tab" id="benchmark-tab-robotwin" aria-controls="benchmark-panel" aria-selected="false" tabindex="-1" data-benchmark="robotwin" disabled title="Coming Soon">RoboTwin 2.0</button>
+            <button type="button" role="tab" id="benchmark-tab-robotwin" aria-controls="benchmark-panel" aria-selected="false" tabindex="-1" data-benchmark="robotwin">RoboTwin 2.0</button>
             <button type="button" role="tab" id="benchmark-tab-libero" aria-controls="benchmark-panel" aria-selected="false" tabindex="-1" data-benchmark="libero" disabled title="Coming Soon">LIBERO</button>
             <button type="button" role="tab" id="benchmark-tab-overview" aria-controls="benchmark-panel" aria-selected="false" tabindex="-1" data-benchmark="overview">All Benchmarks</button>
           </div>
@@ -286,234 +554,152 @@
               </div>
             </details>
           </div>
-        </section>
 
-        <section class="article-section support-section" id="capabilities" aria-labelledby="capabilities-title">
-          <div class="section-head">
-            <div>
-              <h2 id="capabilities-title">What We Support</h2>
-              <p class="section-lead">Unified interfaces across reference self-improvement methods, VLA/WAM backbones, simulation benchmarks, and inspection tooling.</p>
-            </div>
-            <a class="section-action" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/README.md">Support Details ↗</a>
-          </div>
-          <div class="methods-catalog">
-            <div class="catalog-row">
-              <h3><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/README.md">Models</a></h3>
-              <dl class="catalog-details">
-                <div><dt>VLA</dt><dd>π₀.₅ <span class="catalog-note">(OpenPI · RLinf · LeRobot · FlashVLA)</span></dd></div>
-                <div><dt>World Action</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/models/openwam.py">OpenWAM</a></dd></div>
-                <div><dt>Model Access</dt><dd>Qwen · OpenAI-Compatible APIs · Codex</dd></div>
-                <div><dt>Segmentation</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/models/segmentation.py">SAM3</a></dd></div>
-              </dl>
-            </div>
-            <div class="catalog-row" id="methods">
-              <h3><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/methods/README.md">Methods</a></h3>
-              <dl class="catalog-details">
-                <div><dt>Reference</dt><dd><ul class="catalog-items">
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/robo_probe">RoboProbe</a></li>
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/robo_icl">RoboICL</a></li>
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/pyrua_lean">PyRUA-Lean</a></li>
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/hexa_shell">HexaShell</a></li>
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/harness_vla">HarnessVLA</a></li>
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/emerge_policy">EMERGE-Policy</a></li>
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/spotter">Spotter</a></li>
-                  <li><a href="https://github.com/DeePhys/RoboUse-RSI/tree/main/robouse_rsi/methods/embodied_evo">EmbodiedEVO</a></li>
-                </ul></dd></div>
-              </dl>
-            </div>
-            <div class="catalog-row" id="benchmarks">
-              <h3><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/integrations/benchmarks/README.md">Benchmarks</a></h3>
-              <dl class="catalog-details">
-                <div><dt>Simulation</dt><dd><ul class="catalog-items">
-                  <li>RoboDojo</li><li>RoboCasa365</li><li>RoboTwin 2.0</li><li>LIBERO</li><li>LIBERO-PRO</li>
-                </ul></dd></div>
-              </dl>
-            </div>
-            <div class="catalog-row">
-              <h3><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/execution/README.md">Execution &amp; Robotics</a></h3>
-              <dl class="catalog-details">
-                <div><dt>Execution</dt><dd>Direct Actions · Python · Shell · Policy Delegation</dd></div>
-                <div><dt>Motion</dt><dd>Inverse Kinematics · Joint Targets · Cartesian Control</dd></div>
-                <div><dt>Perception</dt><dd>Multi-View Localization · Depth Geometry</dd></div>
-              </dl>
-            </div>
-            <div class="catalog-row">
-              <h3><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/context/README.md">Memory &amp; Learning</a></h3>
-              <dl class="catalog-details">
-                <div><dt>Context</dt><dd>History Selection · Experience Retrieval · Agent-Managed Context</dd></div>
-                <div><dt>Knowledge</dt><dd>Skills · Lessons · Frozen Snapshots</dd></div>
-                <div><dt>Learning</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/learning/README.md">Experience Distillation · Reusable Plans</a></dd></div>
-              </dl>
-            </div>
-            <div class="catalog-row">
-              <h3><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/evaluation/README.md">Experiment Tools</a></h3>
-              <dl class="catalog-details">
-                <div><dt>Inspection</dt><dd><a href="#interface">Camera Replay · Model I/O · Framework Activity</a></dd></div>
-                <div><dt>Evaluation</dt><dd>Native Task Scores · Token Usage · Paired Comparisons</dd></div>
-                <div><dt>Data Export</dt><dd><a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/runtime/DATASETS.md">ShareGPT · LeRobot v3</a> · Video</dd></div>
-              </dl>
-            </div>
-          </div>
-        </section>
+    </section>
 
-        <section class="article-section" id="quick-start" aria-labelledby="quick-start-title">
-          <div class="section-head">
-            <div>
-              <h2 id="quick-start-title">Quick Start</h2>
-              <p class="section-lead">Replay a recorded episode with Python 3, or run RoboICL on your own GPU and inspect the resulting trajectory. Start in the repository root.</p>
-            </div>
-            <a class="section-action" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/environment/README.md" hreflang="en">Environment Setup ↗</a>
-          </div>
-          <div class="quickstart-grid">
-            <ol class="quickstart-steps">
-              <li>
-                <span class="step-num" aria-hidden="true">1</span>
-                <div>
-                  <strong>Replay an Episode</strong>
-                  <p>Open the <a href="ui/">trajectory viewer</a> and choose HexaShell’s scissors task. Step through camera observations, generated code, and tool results.</p>
-                </div>
-              </li>
-              <li>
-                <span class="step-num" aria-hidden="true">2</span>
-                <div>
-                  <strong>Run RoboICL on RoboDojo</strong>
-                  <p>Run a zero-shot episode on <code>align_blocks</code> with a ten-step budget. Setup requires Linux, an RTX GPU with compatible drivers, uv, Git and an authenticated Codex CLI with vision model access.</p>
-                </div>
-              </li>
-              <li>
-                <span class="step-num" aria-hidden="true">3</span>
-                <div>
-                  <strong>Inspect Runs in the Workspace</strong>
-                  <p>Open the new run to inspect model calls, action receipts, and the recorded task result. <a href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/ui/README.md" hreflang="en">Viewer Guide →</a></p>
-                </div>
-              </li>
-            </ol>
-
-            <div class="code-card">
-              <div class="code-tabs" role="tablist" aria-label="Quick start commands">
-                <button type="button" role="tab" aria-selected="true" data-cmd-tab="install">Demo Replay</button>
-                <button type="button" role="tab" aria-selected="false" data-cmd-tab="run">Run RoboICL</button>
-                <button type="button" role="tab" aria-selected="false" data-cmd-tab="ui">Workspace UI</button>
-              </div>
-              <div class="code-block">
-                <div class="code-header">
-                  <span class="micro" id="setup-command-label">Terminal · Demo Replay</span>
-                  <button type="button" class="copy-button" data-copy="setup-command" hidden>Copy</button>
-                </div>
-                <pre tabindex="0"><code id="setup-command">python3 -m http.server 8092 --bind 127.0.0.1 --directory website/static
-# Open http://127.0.0.1:8092/ui/</code></pre>
-                <p class="sr-only" id="copy-status" role="status"></p>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="article-section" id="contributors" aria-labelledby="contributors-title">
-          <div class="section-head">
-            <div>
-              <h2 id="contributors-title">Contributors</h2>
-              <p class="section-lead">RoboUse-RSI is an open research infrastructure led by DeePhys and built with open-source contributors.</p>
-            </div>
-            <span class="meta-pill">Last Updated: 2026.11</span>
-          </div>
-
-          <div class="contrib-groups">
-            <!-- TODO: Replace with named Core Lead Authors, affiliations, and corresponding contacts when ready to publish. -->
-            <div class="contrib-block">
-              <h3>Project Leads &amp; Core Maintainers</h3>
-              <p class="contrib-prose">Led and maintained by the <a href="https://github.com/DeePhys" target="_blank" rel="noopener"><strong>DeePhys</strong></a> team. See the live <a href="https://github.com/DeePhys/RoboUse-RSI/graphs/contributors" target="_blank" rel="noopener">GitHub contributors list ↗</a> for ongoing commits and maintainers.</p>
-              <ul class="contrib-tags" aria-label="Core engineering tracks">
-                <li><strong>Core Architecture &amp; Runtime</strong> · <span>DeePhys Team</span></li>
-                <li><strong>Reference Methods</strong> · <span>8 Embodied RSI Methods</span></li>
-                <li><strong>Simulation Benchmarks</strong> · <span>5 Unified Benchmark Suites</span></li>
-                <li><strong>Experiment Workspace UI</strong> · <span>Replay &amp; Telemetry</span></li>
-              </ul>
-            </div>
-
-            <div class="contrib-block">
-              <h3>Module &amp; Integration Contributors</h3>
-              <p class="contrib-prose">We gratefully acknowledge contributors across reference methods (<strong>RoboProbe</strong>, <strong>RoboICL</strong>, <strong>PyRUA-Lean</strong>, <strong>HexaShell</strong>, <strong>HarnessVLA</strong>, <strong>EMERGE-Policy</strong>, <strong>Spotter</strong>, <strong>EmbodiedEVO</strong>), benchmark adapters (<strong>RoboDojo</strong>, <strong>RoboCasa365</strong>, <strong>RoboTwin 2.0</strong>, <strong>LIBERO</strong>, <strong>LIBERO-PRO</strong>), and upstream model integrations.</p>
-            </div>
-          </div>
-
-          <aside class="contribute-callout">
-            <div>
-              <h3>Contribute a Method or Benchmark</h3>
-              <p>Follow the functional composition contract, run <code>python dev/check_code.py</code> and <code>pytest</code>, and submit a pull request. Your method and attribution will be listed here.</p>
-            </div>
-            <div class="contribute-actions">
-              <a class="btn-outline" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/CONTRIBUTING.md" hreflang="en">Contributing Guide ↗</a>
-              <a class="btn-solid" href="https://github.com/DeePhys/RoboUse-RSI/issues" target="_blank" rel="noopener">Submit via GitHub ↗</a>
-            </div>
-          </aside>
-        </section>
-
-        <section class="article-section" id="community" aria-labelledby="community-title">
-          <div class="section-head">
-            <div>
-              <h2 id="community-title">Community</h2>
-              <p class="section-lead">Discuss self-improvement methods, benchmark protocols, and release updates on GitHub or join our WeChat research groups.</p>
-            </div>
-            <a class="section-action" href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">GitHub Repository ↗</a>
-          </div>
-          <div class="community-grid" role="group" aria-label="WeChat group QR codes" tabindex="0">
-            <article class="community-card">
-              <h3>WeChat Group 1</h3>
-              <a href="./assets/wechat-group-1.jpg"><img src="./assets/wechat-group-1.jpg" width="360" height="544" alt="WeChat QR code for RoboUse-RSI WeChat Group 1. Valid through December 1."></a>
-            </article>
-            <article class="community-card">
-              <h3>WeChat Group 2</h3>
-              <a href="./assets/wechat-group-2.jpg"><img src="./assets/wechat-group-2.jpg" width="360" height="544" alt="WeChat QR code for RoboUse-RSI WeChat Group 2. Valid through December 1."></a>
-            </article>
-            <article class="community-card">
-              <h3>WeChat Group 3</h3>
-              <a href="./assets/wechat-group-3.jpg"><img src="./assets/wechat-group-3.jpg" width="360" height="544" alt="WeChat QR code for RoboUse-RSI WeChat Group 3. Valid through December 1."></a>
-            </article>
-            <article class="community-card">
-              <h3>WeChat Group 4</h3>
-              <a href="./assets/wechat-group-4.jpg"><img src="./assets/wechat-group-4.jpg" width="360" height="544" alt="WeChat QR code for RoboUse-RSI WeChat Group 4. Valid through December 1."></a>
-            </article>
-          </div>
-        </section>
-
-        <section class="article-section citation-section" id="citation" aria-labelledby="citation-title">
-          <div class="section-head">
-            <div>
-              <h2 id="citation-title">Citation</h2>
-              <p class="section-lead">If RoboUse-RSI is helpful to your research, please consider citing our project.</p>
-            </div>
+    <section class="block panel" id="quick-start" aria-labelledby="start-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div><h2 id="start-title">Quick start</h2><p>Start in the repository root. You only need Python 3 to replay a recording.</p></div>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/environment/README.md" target="_blank" rel="noopener">Environment setup<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+        <div class="setup">
+          <div class="steps" role="group" aria-label="Select commands">
+            <div><button data-cmd-tab="install" aria-pressed="true"><span>1</span>Replay an episode</button>
+            <p>Open the <a class="inline" href="./ui/?recording=scissors_pickup" target="_blank" rel="noopener">scissors task</a> to inspect camera views, generated code and tool results.</p></div>
+            <div><button data-cmd-tab="run" aria-pressed="false"><span>2</span>Run RoboICL</button>
+            <p hidden>Try <code>align_blocks</code> in ten steps with no examples. You’ll need Linux, an RTX GPU with compatible drivers, uv, Git and an authenticated Codex CLI with vision access.</p></div>
+            <div><button data-cmd-tab="ui" aria-pressed="false"><span>3</span>Inspect the run</button>
+            <p hidden>Check model calls, actions and results in the local workspace. <a class="inline" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/robouse_rsi/ui/README.md" target="_blank" rel="noopener">Viewer guide<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p></div>
           </div>
           <div class="code-block">
-            <div class="code-header">
-              <span class="micro">BibTeX</span>
-              <button type="button" class="copy-button" data-copy="citation-bibtex" hidden>Copy BibTeX</button>
-            </div>
-            <pre tabindex="0"><code id="citation-bibtex">@misc{robouse_rsi_2026,
+        <div class="code-header"><span id="setup-command-label">Terminal · Demo Replay</span><button type="button" data-copy="setup-command"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+        <pre tabindex="0"><code id="setup-command">python3 -m http.server 8092 --bind 127.0.0.1 --directory website/static
+# Open http://127.0.0.1:8092/ui/</code></pre>
+        <p class="sr-only" role="status"></p>
+      </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap block updates" id="news" aria-labelledby="news-title">
+      <div><h2 id="news-title">Updates</h2><a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">Project on GitHub<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+      <div>
+        <article><time datetime="2026-11">Nov 2026</time><div><h3>Trajectory viewer</h3><p>Follow each decision across synchronized camera views, framework stages and token usage. <a class="inline" href="./ui/" target="_blank" rel="noopener">Try the viewer<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></p></div></article>
+        <article><time datetime="2026-11">Nov 2026</time><div><h3>RoboUse-RSI preview</h3><p>Eight reference methods now cover direct control, code execution, policy supervision and learning from experience.</p></div></article>
+        <article><time datetime="2026-11">Nov 2026</time><div><h3>Model connectors and data export</h3><p>Added π₀.₅, OpenWAM, SAM3 and OpenAI-compatible models, plus export to ShareGPT and LeRobot v3.</p></div></article>
+      </div>
+    </section>
+
+    <section class="wrap block contributors" id="contributors" aria-labelledby="contributors-title">
+      <div><h2 id="contributors-title">Contributors</h2><a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/graphs/contributors" target="_blank" rel="noopener">All contributors<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+      <div>
+        <h3>Contribute a method or benchmark</h3>
+        <p>DeePhys maintains RoboUse-RSI with open-source contributors. Follow the composition contract, run <code>python dev/check_code.py</code> and <code>pytest</code>, then open a pull request with your changes.</p>
+        <div class="actions"><a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/blob/main/CONTRIBUTING.md" target="_blank" rel="noopener">Contributing guide<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a><a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI/issues" target="_blank" rel="noopener">GitHub issues<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a></div>
+      </div>
+    </section>
+
+    <section class="block panel" id="community" aria-labelledby="community-title">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <h2 id="community-title">Community</h2>
+            <p>Discuss self-improvement methods, benchmark protocols and new releases on GitHub or in our WeChat research groups.</p>
+          </div>
+          <a class="text-link" href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">GitHub Repository<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+        </div>
+        <svg aria-hidden="true" width="0" height="0" style="position:absolute">
+          <symbol id="i-wechat" viewBox="0 0 28 24">
+            <path fill="currentColor" d="M9.8 1C4.5 1 .3 4.5.3 8.8c0 2.4 1.3 4.5 3.5 6l-.9 3.1 3.5-1.8q1.4.5 3.2.5a7 7 0 0 1-.1-1.1c0-4.4 4.3-8 9.6-8h.2C18.6 3.8 14.5 1 9.8 1Z"/>
+            <path fill="currentColor" d="M19.1 8.6c-4.7 0-8.5 3.1-8.5 6.9s3.8 6.9 8.5 6.9q1.4 0 2.9-.4l3 1.5-.8-2.7c2-1.2 3.4-3.1 3.4-5.3 0-3.8-3.8-6.9-8.5-6.9Z"/>
+            <g fill="white"><circle cx="6.7" cy="6.8" r="1.25"/><circle cx="13" cy="6.8" r="1.25"/><circle cx="16.3" cy="13.8" r="1.1"/><circle cx="21.9" cy="13.8" r="1.1"/></g>
+          </symbol>
+        </svg>
+        <div class="wechat-grid">
+          <a class="wechat-card" href="./assets/wechat-group-1.jpg" target="_blank" rel="noopener" aria-describedby="wechat-note">
+            <span><svg aria-hidden="true"><use href="#i-wechat"/></svg>WeChat Group 1<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
+            <img src="./assets/wechat-group-1.jpg" width="360" height="544" loading="lazy" alt="QR code">
+          </a>
+          <a class="wechat-card" href="./assets/wechat-group-2.jpg" target="_blank" rel="noopener" aria-describedby="wechat-note">
+            <span><svg aria-hidden="true"><use href="#i-wechat"/></svg>WeChat Group 2<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
+            <img src="./assets/wechat-group-2.jpg" width="360" height="544" loading="lazy" alt="QR code">
+          </a>
+          <a class="wechat-card" href="./assets/wechat-group-3.jpg" target="_blank" rel="noopener" aria-describedby="wechat-note">
+            <span><svg aria-hidden="true"><use href="#i-wechat"/></svg>WeChat Group 3<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
+            <img src="./assets/wechat-group-3.jpg" width="360" height="544" loading="lazy" alt="QR code">
+          </a>
+          <a class="wechat-card" href="./assets/wechat-group-4.jpg" target="_blank" rel="noopener" aria-describedby="wechat-note">
+            <span><svg aria-hidden="true"><use href="#i-wechat"/></svg>WeChat Group 4<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></span>
+            <img src="./assets/wechat-group-4.jpg" width="360" height="544" loading="lazy" alt="QR code">
+          </a>
+        </div>
+        <p class="wechat-note" id="wechat-note">These invitations expired on December 1. New QR codes will appear here.</p>
+      </div>
+    </section>
+
+    <section class="wrap block citation" id="citation" aria-labelledby="citation-title">
+      <div><h2 id="citation-title">Citation</h2><p>If you use RoboUse-RSI in your research, please cite the project.</p></div>
+      <div class="code-block">
+        <div class="code-header"><span id="citation-bibtex-label">BibTeX</span><button type="button" data-copy="citation-bibtex"><svg class="icon" aria-hidden="true"><use href="#i-copy"/></svg><span>Copy</span></button></div>
+        <pre tabindex="0"><code id="citation-bibtex">@misc{robouse_rsi_2026,
   author = {Zixuan Xiong and Ziteng Gao and Xiangcheng Zhan and Weisheng Dai and
             Feiyang Hong and Jiangbo Pei and Shuo Yang},
   title  = {{RoboUse-RSI}: Composable Infrastructure for Embodied Recursive Self-Improvement},
   year   = {2026},
   url    = {https://github.com/DeePhys/RoboUse-RSI}
 }</code></pre>
-            <p class="sr-only" id="citation-copy-status" role="status"></p>
-          </div>
-        </section>
-
+        <p class="sr-only" role="status"></p>
       </div>
-    </div>
-  <footer class="shell footer">
-    <div class="footer-brand">
-      <strong>RoboUse-RSI</strong>
-      <span>Composable Infrastructure for Embodied Recursive Self-Improvement · DeePhys</span>
-    </div>
-    <div class="footer-links">
-      <a href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">GitHub</a>
-      <a href="#contributors">Contributors</a>
-      <a href="#citation">Citation</a>
-      <a href="#top">Back to Top ↑</a>
+    </section>
+  </main>
+
+  <footer class="panel">
+    <div class="wrap">
+      <a class="brand" href="#top"><img src="assets/brand/robouse-rsi-lockup-mono.svg" width="1078" height="210" alt="RoboUse-RSI"></a>
+      <a class="" href="https://github.com/DeePhys" target="_blank" rel="noopener">DeePhys</a><a class="" href="https://github.com/DeePhys/RoboUse-RSI" target="_blank" rel="noopener">GitHub</a>
+      <a href="#top">Back to top <svg class="icon" aria-hidden="true"><use href="#i-up"/></svg></a>
     </div>
   </footer>
-    </main>
-  </div>
+
+  <dialog id="mascot-story" aria-labelledby="mascot-heading">
+    <button class="round close" type="button" aria-label="Close mascot story" autofocus><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    <div class="mascot-portrait" aria-hidden="true">
+      <img src="./assets/brand/robouse-rsi-symbol-color.svg" width="245" height="210" alt="">
+      <svg viewBox="0 0 200 98" fill="none" stroke-linecap="round">
+        <use href="#shine" transform="translate(36 39) scale(.77)" fill="#f6b42d"/>
+        <use href="#shine" transform="translate(46 25) scale(.38)" fill="#ffcf4b"/>
+        <use href="#drift" transform="translate(158 58) rotate(16) scale(.62)"/>
+        <use href="#shine" transform="translate(151 23) scale(.46)" fill="#a9c83e"/>
+      </svg>
+    </div>
+    <h2 id="mascot-heading">Why a leaf sheep?</h2>
+    <p>Our mascot is inspired by the leaf sheep, a tiny sea slug with a leafy green back. It keeps chloroplasts from the algae it eats. For a short time, photosynthesis continues inside the slug as those chloroplasts use sunlight to make sugars.</p>
+    <p>The leaf sheep borrows an ability from algae. Robots in <span>RoboUse-RSI</span> build skills from experience. They use feedback to refine a skill, try it again, and learn from the result. That loop is <strong>recursive self-improvement (RSI)</strong>.</p>
+  </dialog>
+
+  <dialog class="replay" aria-labelledby="episode">
+    <div class="dialog-bar"><div><h3 id="episode"></h3><p id="method"></p></div><button type="button" class="round close" id="stop" aria-label="Close replay" title="Close replay"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button></div>
+    <div class="camera"><video muted playsinline loop aria-label="Task replay"></video></div>
+    <div class="controls">
+      <button id="toggle-video" aria-label="Play"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg><svg class="icon" aria-hidden="true"><use href="#i-pause"/></svg></button>
+      <input type="range" id="timeline" aria-label="Seek through recording" value="0" min="0" max="1000">
+      <span id="clock"></span>
+    </div>
+    <div class="dialog-bar">
+      <div class="switch" id="cameras" role="group" aria-label="Camera"></div>
+      <a class="inspect" href="./ui/" target="_blank" rel="noopener">Inspect trajectory<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+    </div>
+  </dialog>
+  <dialog class="lightbox" aria-labelledby="lightbox-title">
+    <div class="dialog-bar">
+      <div class="diagram-title">
+        <h3 id="lightbox-title">Framework</h3>
+        <a id="original-diagram" class="text-link" target="_blank" rel="noopener" title="View original diagram in a new tab">Original<svg class="icon" aria-hidden="true"><use href="#i-external"/></svg></a>
+      </div>
+      <button type="button" class="round" id="out" aria-label="Zoom out" title="Zoom out"><svg class="icon" aria-hidden="true"><use href="#i-minus"/></svg></button><button type="button" class="round" id="fit" aria-label="Fit image" title="Fit image"><svg class="icon" aria-hidden="true"><use href="#i-expand"/></svg></button><button type="button" class="round" id="in" aria-label="Zoom in" title="Zoom in"><svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></button><button type="button" class="round close" id="exit-lightbox" aria-label="Close diagram" title="Close diagram"><svg class="icon" aria-hidden="true"><use href="#i-close"/></svg></button>
+    </div>
+    <div class="sheet" tabindex="0"><img alt=""></div>
+  </dialog>
 </body>
 </html>

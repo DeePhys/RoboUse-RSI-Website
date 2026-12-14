@@ -1,35 +1,3 @@
-document.querySelectorAll("[data-copy]").forEach((button) => {
-  const source = document.getElementById(button.dataset.copy);
-  if (!source) return;
-  const defaultLabel = button.textContent.trim();
-  const statusEl = button.closest(".code-block")?.querySelector('[role="status"]');
-  let copyReset;
-
-  button.hidden = false;
-  button.addEventListener("click", async () => {
-    clearTimeout(copyReset);
-
-    try {
-      await navigator.clipboard.writeText(source.textContent);
-      button.textContent = "Copied";
-      if (statusEl) statusEl.textContent = "Copied to the clipboard.";
-    } catch {
-      const selection = window.getSelection();
-      const range = document.createRange();
-      range.selectNodeContents(source);
-      selection.removeAllRanges();
-      selection.addRange(range);
-      button.textContent = "Text selected";
-      if (statusEl) statusEl.textContent = "Use the browser's copy command to copy the selected text.";
-    }
-
-    copyReset = setTimeout(() => {
-      button.textContent = defaultLabel;
-      if (statusEl) statusEl.textContent = "";
-    }, 2500);
-  });
-});
-
 const QUICKSTART_SNIPPETS = {
   install: {
     label: "Terminal · Demo Replay",
@@ -65,208 +33,319 @@ const QUICKSTART_SNIPPETS = {
   },
 };
 
-const cmdTabs = [...document.querySelectorAll("[data-cmd-tab]")];
-const setupCommand = document.getElementById("setup-command");
-const setupLabel = document.getElementById("setup-command-label");
-if (cmdTabs.length && setupCommand) {
-  cmdTabs.forEach((tab) => {
-    tab.addEventListener("click", () => {
-      const entry = QUICKSTART_SNIPPETS[tab.dataset.cmdTab];
-      if (!entry) return;
-      cmdTabs.forEach((t) => t.setAttribute("aria-selected", String(t === tab)));
-      setupCommand.textContent = entry.code;
-      if (setupLabel) setupLabel.textContent = entry.label;
-    });
-  });
+const $ = selector => document.querySelector(selector);
+const all = selector => [...document.querySelectorAll(selector)];
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const nav = $('#navigation');
+const menu = $('#nav-toggle');
+const more = $('.more');
+
+function showNav(open) {
+  nav.classList.toggle('open', open);
+  menu.setAttribute('aria-expanded', open);
+  if (!open) more.open = false;
 }
+menu.onclick = () => showNav(!nav.classList.contains('open'));
+document.addEventListener('click', e => {
+  if (!e.target.closest('.mast') || e.target.closest('a')) showNav(false);
+  else if (!e.target.closest('.more')) more.open = false;
+});
+document.addEventListener('focusin', e => {
+  if (!e.target.closest('.mast')) showNav(false);
+  else if (!e.target.closest('.more')) more.open = false;
+});
+document.addEventListener('keydown', e => {
+  if (e.key !== 'Escape') return;
+  if (more.open) {
+    more.open = false;
+    $('.more summary').focus();
+  } else if (nav.classList.contains('open')) {
+    showNav(false);
+    menu.focus();
+  }
+});
+matchMedia('(max-width:880px)').addEventListener('change', () => showNav(false));
+const sections = all('main > section');
+const mainLinks = all('#navigation > a');
+function highlightNav() {
+  const current = sections.filter(s => s.getBoundingClientRect().top <= 130).pop() || sections[0];
+  const hash = { demo:'interface', capabilities:'framework' }[current.id] || current.id;
+  mainLinks.forEach(a => {
+    if (a.hash === '#' + hash) a.setAttribute('aria-current','location');
+    else a.removeAttribute('aria-current');
+  });
+  more.classList.toggle('active', !mainLinks.some(a => a.hasAttribute('aria-current')));
+}
+window.addEventListener('scroll', highlightNav, {passive:true});
+window.addEventListener('resize', highlightNav);
+highlightNav();
 
-const contents = document.querySelector(".contents");
-const contentsLinks = [...contents.querySelectorAll("a")];
-const sections = contentsLinks.map((link) => document.querySelector(link.hash));
-const contentsDisclosure = contents.closest(".project-toc");
-const desktopContents = window.matchMedia("(min-width: 1120px)");
-const readingProgress = document.querySelector(".reading-progress");
+// Demo chapter boundaries follow the 27-second OpenFilm export.
+const movie = $('#movie');
+const chapters = all('[data-seek]');
+function playFrom(seconds) {
+  movie.currentTime = seconds;
+  movie.play().catch(() => {});
+}
+$('#watch').onclick = e => {
+  if (e.metaKey || e.ctrlKey || e.shiftKey) return;
+  playFrom(0);
+};
+chapters.forEach(button => button.onclick = () => playFrom(Number(button.dataset.seek)));
+movie.ontimeupdate = () => {
+  const current = chapters.filter(b => Number(b.dataset.seek) <= movie.currentTime).pop();
+  chapters.forEach(b => {
+    if (b === current) b.setAttribute('aria-current','step');
+    else b.removeAttribute('aria-current');
+  });
+};
+new IntersectionObserver(([entry]) => {
+  if (!entry.isIntersecting) movie.pause();
+}).observe(movie);
 
-if (contentsDisclosure) {
-  const summary = contentsDisclosure.querySelector("summary");
-  const setContentsLayout = () => {
-    contentsDisclosure.open = desktopContents.matches;
+// Recordings are side-by-side triples. Reuse the same video for all camera views.
+const track = $('.track');
+const tasks = all('.task');
+function updateArrows() {
+  $('#back').disabled = track.scrollLeft <= 2;
+  $('#forward').disabled = track.scrollLeft >= track.scrollWidth - track.clientWidth - 2;
+}
+function pageTasks(sign) {
+  const stride = tasks[1].offsetLeft - tasks[0].offsetLeft;
+  const count = Math.floor(parseFloat(getComputedStyle(track).getPropertyValue('--count')));
+  const current = sign < 0 ? Math.ceil(track.scrollLeft/stride - .02) : Math.round(track.scrollLeft/stride);
+  track.scrollTo({left:(current + count * sign) * stride,behavior:motion.matches?'auto':'smooth'});
+}
+$('#back').onclick = () => pageTasks(-1);
+$('#forward').onclick = () => pageTasks(1);
+track.addEventListener('scroll',updateArrows,{passive:true});
+new ResizeObserver(updateArrows).observe(track);
+updateArrows();
+
+const replay = $('.replay');
+const player = $('.camera video');
+const timeline = $('#timeline');
+const toggle = $('#toggle-video');
+const previews = matchMedia('(hover:hover) and (pointer:fine)');
+let hoverTimer;
+function clearPreview() {
+  clearTimeout(hoverTimer);
+  const video = $('.thumbnail video');
+  if (!video) return;
+  video.pause();
+  video.removeAttribute('src');
+  video.load();
+  video.remove();
+}
+function preview(task) {
+  clearPreview();
+  if (motion.matches || !previews.matches || replay.open) return;
+  hoverTimer = setTimeout(() => {
+    const video = document.createElement('video');
+    video.playsInline = video.loop = video.muted = true;
+    video.setAttribute('aria-hidden','true');
+    video.src = task.dataset.video;
+    task.querySelector('.thumbnail').appendChild(video);
+    video.play().then(() => video.classList.add('playing')).catch(() => {});
+  },260);
+}
+tasks.forEach(task => {
+  task.onmouseenter = () => preview(task);
+  task.onmouseleave = clearPreview;
+  task.onclick = e => {
+    if (e.ctrlKey || e.shiftKey || e.metaKey || e.altKey) return;
+    e.preventDefault();
+    clearPreview();
+    movie.pause();
+    $('#episode').textContent = task.querySelector('strong').textContent;
+    $('#method').textContent = task.querySelector('small').textContent;
+    $('.inspect').href = task.href;
+    const views = task.dataset.views.split(',').map((label,i) => {
+      const button = document.createElement('button');
+      button.textContent = label;
+      button.onclick = () => {
+        views.forEach(b=>b.setAttribute('aria-pressed',b === button));
+        player.style.setProperty('--view',i);
+        player.setAttribute('aria-label',label);
+      };
+      return button;
+    });
+    $('#cameras').replaceChildren(...views);
+    views[1].click();
+    timeline.value = '0';
+    $('#clock').textContent = '';
+    player.src = task.dataset.video;
+    replay.showModal();
+    player.play().catch(() => {});
   };
-
-  desktopContents.addEventListener("change", setContentsLayout);
-  setContentsLayout();
-
-  contents.addEventListener("click", (event) => {
-    if (!desktopContents.matches && event.target.closest("a")) contentsDisclosure.open = false;
-  });
-  contentsDisclosure.addEventListener("keydown", (event) => {
-    if (event.key === "Escape" && !desktopContents.matches && contentsDisclosure.open) {
-      contentsDisclosure.open = false;
-      summary.focus();
-    }
-  });
+});
+function timeText(sec) {
+  return Math.floor(sec / 60) + ':' + String(Math.floor(sec % 60)).padStart(2,'0');
 }
-
-function updateContents() {
-  const scrollRange = document.documentElement.scrollHeight - window.innerHeight;
-  const progress = scrollRange > 0 ? Math.min(1, Math.max(0, window.scrollY / scrollRange)) : 0;
-  readingProgress.style.transform = `scaleX(${progress})`;
-  const scrollPadding = parseFloat(getComputedStyle(document.documentElement).scrollPaddingTop);
-  const readingLine = desktopContents.matches ? 160 :
-    contentsDisclosure ? scrollPadding + 22 : contents.getBoundingClientRect().bottom + 22;
-  let current = 0;
-
-  // A short final section may never reach the reading line.
-  if (document.documentElement.scrollHeight - window.scrollY - window.innerHeight < 4) {
-    current = sections.length - 1;
-  } else {
-    for (const [index, section] of sections.entries()) {
-      if (section.getBoundingClientRect().top > readingLine) break;
-      current = index;
-    }
+function updateClock() {
+  if (!player.duration) return;
+  timeline.value = player.currentTime / player.duration * 1000;
+  $('#clock').textContent = timeText(player.currentTime) + ' / ' + timeText(player.duration);
+  timeline.setAttribute('aria-valuetext',$('#clock').textContent);
+}
+player.onloadedmetadata = () => {
+  $('.camera').style.setProperty('--ratio',player.videoWidth / 3 / player.videoHeight);
+  updateClock();
+};
+player.ontimeupdate = updateClock;
+timeline.oninput = () => {
+  if (player.duration) player.currentTime = timeline.value / 1000 * player.duration;
+};
+toggle.onclick = player.onclick = () => player.paused ? player.play().catch(()=>{}) : player.pause();
+player.onplay = () => toggle.setAttribute('aria-label','Pause');
+player.onpause = () => toggle.setAttribute('aria-label','Play');
+replay.onclose = () => {
+  player.pause();
+  player.removeAttribute('src');
+  player.load();
+};
+document.addEventListener('visibilitychange', () => {
+  if (document.hidden) {
+    clearPreview();
+    player.pause();
+    movie.pause();
   }
+});
+all('dialog').forEach(dialog => {
+  dialog.querySelector('.close').onclick = () => dialog.close();
+  dialog.addEventListener('click', e => {
+    if (e.target !== dialog) return;
+    const rect = dialog.getBoundingClientRect();
+    if (e.clientX < rect.left || e.clientX > rect.right || e.clientY < rect.top || e.clientY > rect.bottom) dialog.close();
+  });
+});
 
-  for (const [index, link] of contentsLinks.entries()) {
-    if (index === current) {
-      link.setAttribute("aria-current", "location");
-    } else {
-      link.removeAttribute("aria-current");
+// Keep the selected diagram and its deep link in sync.
+const figures = all('[data-figure]');
+function selectDiagram(button) {
+  figures.forEach(b => {
+    b.setAttribute('aria-pressed', b === button);
+    document.getElementById(b.dataset.figure).hidden = b !== button;
+  });
+}
+figures.forEach(button => button.onclick = () => {
+  selectDiagram(button);
+  history.replaceState(null,'',button === figures[1]?'#architecture':'#framework');
+});
+function readHash() {
+  if (location.hash === '#architecture') selectDiagram(figures[1]);
+  if (location.hash === '#framework') selectDiagram(figures[0]);
+  if (location.hash === '#benchmarks' || location.hash === '#methods') $(location.hash).open = true;
+}
+window.addEventListener('hashchange',readHash);
+readHash();
+
+const lightbox = $('.lightbox');
+const sheet = $('.sheet');
+const diagram = $('.sheet img');
+const originalDiagram = $('#original-diagram');
+let fitWidth, aspect, vector;
+function imagePoint(img, event) {
+  const bounds = img.getBoundingClientRect();
+  return { x: (event.clientX - bounds.left) / bounds.width, y: (event.clientY - bounds.top) / bounds.height };
+}
+function zoom(width, point) {
+  const oldWidth = diagram.offsetWidth || 1;
+  const oldHeight = diagram.offsetHeight || 1;
+  const x = point?.x ?? (Math.min(sheet.clientWidth, oldWidth) / 2 + sheet.scrollLeft) / oldWidth;
+  const y = point?.y ?? (Math.min(sheet.clientHeight, oldHeight) / 2 + sheet.scrollTop) / oldHeight;
+  const max = Math.max(vector ? 3840 : 2400,fitWidth * 2);
+  const next = Math.min(max, Math.max(width,fitWidth));
+  diagram.style.width = next + 'px';
+  diagram.style.height = next / aspect + 'px';
+  sheet.scrollLeft = x * next - sheet.clientWidth / 2;
+  sheet.scrollTop = y * next / aspect - sheet.clientHeight / 2;
+  $('#out').disabled = next <= fitWidth + 1;
+  $('#in').disabled = next >= max - 1;
+  sheet.classList.toggle('enlarged',next > fitWidth + 1);
+}
+function fit() {
+  fitWidth = Math.min(sheet.clientWidth,sheet.clientHeight * aspect);
+  zoom(fitWidth);
+}
+function enlarge(event) {
+  const image = $('.diagram:not([hidden]) img');
+  vector = new URL(image.src).pathname.endsWith('.svg');
+  const point = vector && event.currentTarget === image ? imagePoint(image, event) : null;
+  diagram.src = image.src;
+  diagram.alt = image.alt;
+  // The archived hero page still uses the original WebP diagrams.
+  if (originalDiagram) originalDiagram.href = image.dataset.original;
+  aspect = Number(image.getAttribute('width')) / Number(image.getAttribute('height'));
+  $('#lightbox-title').textContent = $('[data-figure][aria-pressed=true]').textContent;
+  lightbox.showModal();
+  fit();
+  // Start at a readable scale on phones, centered on the tapped part of the diagram.
+  if (fitWidth < 740) zoom(vector ? 1200 : Math.min(1080, fitWidth * 2.5), point);
+}
+$('#enlarge').onclick = enlarge;
+all('.diagram img').forEach(img => img.onclick = enlarge);
+$('#in').onclick = () => zoom(diagram.offsetWidth * 1.6);
+$('#out').onclick = () => zoom(diagram.offsetWidth / 1.6);
+$('#fit').onclick = fit;
+window.addEventListener('resize', () => { if (lightbox.open) fit() });
+diagram.onclick = event => {
+  if (sheet.classList.contains('enlarged')) return;
+  zoom(Math.max(fitWidth * 1.8, vector ? 1200 : 1100), vector ? imagePoint(diagram, event) : null);
+};
+diagram.draggable = false;
+let drag;
+diagram.onpointerdown = e => {
+  if (e.pointerType !== 'mouse' || !sheet.classList.contains('enlarged')) return;
+  sheet.classList.add('drag');
+  diagram.setPointerCapture(e.pointerId);
+  drag = {x:e.clientX + sheet.scrollLeft,y:e.clientY + sheet.scrollTop};
+};
+diagram.onpointermove = e => {
+  if (!drag) return;
+  sheet.scrollLeft = drag.x - e.clientX;
+  sheet.scrollTop = drag.y - e.clientY;
+};
+diagram.onlostpointercapture = () => {
+  sheet.classList.remove('drag');
+  drag = null;
+};
+
+const steps = all('[data-cmd-tab]');
+steps.forEach(step => step.onclick = () => {
+  const snippet = QUICKSTART_SNIPPETS[step.dataset.cmdTab];
+  steps.forEach(b => {
+    b.setAttribute('aria-pressed',b === step);
+    b.nextElementSibling.hidden = b !== step;
+  });
+  $('#setup-command').textContent = snippet.code;
+  $('#setup-command-label').textContent = snippet.label;
+  $('[data-copy="setup-command"] span').textContent = 'Copy';
+});
+
+// The LAN preview uses HTTP, where the asynchronous clipboard API may be absent.
+all('[data-copy]').forEach(button => {
+  const source = document.getElementById(button.dataset.copy);
+  const status = button.closest('.code-block').querySelector('[role=status]');
+  const label = button.querySelector('span');
+  let timer;
+  button.onclick = async () => {
+    clearTimeout(timer);
+    let copied = false;
+    try {
+      await navigator.clipboard.writeText(source.textContent);
+      copied = true;
+    } catch {
+      const selection = window.getSelection();
+      const range = document.createRange();
+      range.selectNodeContents(source);
+      selection.removeAllRanges();
+      selection.addRange(range);
+      try { copied = document.execCommand('copy'); } catch {}
+      if (copied) selection.removeAllRanges();
     }
-  }
-}
-
-let pendingContentsUpdate = false;
-
-function scheduleContentsUpdate() {
-  if (pendingContentsUpdate) return;
-  pendingContentsUpdate = true;
-  requestAnimationFrame(() => {
-    pendingContentsUpdate = false;
-    updateContents();
-  });
-}
-
-window.addEventListener("scroll", scheduleContentsUpdate, {
-  passive: true
+    label.textContent = copied ? 'Copied' : 'Selected';
+    status.textContent = copied ? 'Copied to clipboard.' : 'Use your browser’s copy command.';
+    timer = setTimeout(() => {label.textContent = 'Copy'; status.textContent = '';},2200);
+  };
 });
-window.addEventListener("resize", scheduleContentsUpdate);
-window.addEventListener("load", scheduleContentsUpdate);
-updateContents();
-
-// Motion is progressive enhancement: content remains visible without JavaScript.
-// The workflow sequence finishes in 4.4 seconds. The hero has its own pause control.
-const reducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)");
-let revealObserver;
-let cycleObserver;
-
-function setupMotion() {
-  revealObserver?.disconnect();
-  cycleObserver?.disconnect();
-  document.querySelectorAll(".reveal-pending, .cycle-motion, .intro-motion").forEach((element) => {
-    element.classList.remove("reveal-pending", "cycle-motion", "intro-motion");
-  });
-  document.body.classList.toggle("motion-enabled", !reducedMotion.matches);
-  if (reducedMotion.matches || !("IntersectionObserver" in window)) return;
-
-  document.querySelector(".project-heading").classList.add("intro-motion");
-  const revealTargets = document.querySelectorAll(
-    ".section-head, .article-section > h2, .news-list, .ui-embed, .framework-figure, .detail-strip, .quickstart-grid, .contrib-block, .contribute-callout, .code-block, .community-card, .catalog-row"
-  );
-  revealObserver = new IntersectionObserver((entries) => {
-    entries.forEach((entry) => {
-      if (!entry.isIntersecting) return;
-      entry.target.classList.remove("reveal-pending");
-      revealObserver.unobserve(entry.target);
-    });
-  }, {
-    rootMargin: "0px 0px -24px 0px",
-    threshold: 0
-  });
-
-  revealTargets.forEach((element) => {
-    element.classList.add("reveal-target");
-    if (element.getBoundingClientRect().top >= window.innerHeight - 24) {
-      element.classList.add("reveal-pending");
-      revealObserver.observe(element);
-    }
-  });
-
-  const cycleTarget = document.querySelector(".robot-cycle");
-  if (cycleTarget) {
-    cycleObserver = new IntersectionObserver((entries) => {
-      entries.forEach((entry) => {
-        entry.target.classList.toggle("cycle-motion", entry.isIntersecting);
-      });
-    }, {
-      threshold: 0.55
-    });
-    cycleObserver.observe(cycleTarget);
-  }
-}
-
-// Keyboard navigation must never land inside a visually hidden reveal.
-document.addEventListener("focusin", (event) => {
-  event.target.closest(".reveal-pending")?.classList.remove("reveal-pending");
-});
-window.addEventListener("hashchange", () => {
-  document.querySelectorAll(".reveal-pending").forEach((element) => {
-    if (element.getBoundingClientRect().top <= window.innerHeight + 120) {
-      element.classList.remove("reveal-pending");
-    }
-  });
-});
-reducedMotion.addEventListener("change", setupMotion);
-setupMotion();
-
-const hero = document.querySelector(".project-heading");
-const heroToggle = document.querySelector(".hero-motion-toggle");
-const finePointer = window.matchMedia("(hover: hover) and (pointer: fine)");
-let heroInView = false;
-let heroPaused = false;
-let heroPointerFrame;
-
-function resetHeroPointer() {
-  cancelAnimationFrame(heroPointerFrame);
-  hero.style.removeProperty("--hero-x");
-  hero.style.removeProperty("--hero-y");
-}
-
-function updateHeroMotion() {
-  const active = heroInView && !document.hidden && !heroPaused && !reducedMotion.matches;
-  hero.classList.toggle("hero-animating", active);
-  heroToggle.hidden = reducedMotion.matches;
-  heroToggle.textContent = heroPaused ? "Resume Background" : "Pause Background";
-  if (!active) resetHeroPointer();
-}
-
-heroToggle.addEventListener("click", () => {
-  heroPaused = !heroPaused;
-  updateHeroMotion();
-});
-hero.addEventListener("pointermove", (event) => {
-  if (!finePointer.matches || !hero.classList.contains("hero-animating")) return;
-  const bounds = hero.getBoundingClientRect();
-  const x = (event.clientX - bounds.left) / bounds.width - 0.5;
-  const y = (event.clientY - bounds.top) / bounds.height - 0.5;
-  cancelAnimationFrame(heroPointerFrame);
-  heroPointerFrame = requestAnimationFrame(() => {
-    hero.style.setProperty("--hero-x", `${x * 18}px`);
-    hero.style.setProperty("--hero-y", `${y * 12}px`);
-  });
-});
-hero.addEventListener("pointerleave", resetHeroPointer);
-document.addEventListener("visibilitychange", updateHeroMotion);
-reducedMotion.addEventListener("change", updateHeroMotion);
-finePointer.addEventListener("change", resetHeroPointer);
-if ("IntersectionObserver" in window) {
-  const heroObserver = new IntersectionObserver(([entry]) => {
-    heroInView = entry.isIntersecting;
-    updateHeroMotion();
-  }, {
-    threshold: 0
-  });
-  heroObserver.observe(hero);
-} else {
-  heroInView = true;
-}
-updateHeroMotion();

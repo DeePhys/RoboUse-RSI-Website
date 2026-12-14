@@ -1,0 +1,299 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 664" width="2400" height="1328" role="img" aria-labelledby="name subtitle">
+<defs>
+<style>
+  text { font-family:Arial,Helvetica,sans-serif; fill:#1d2433; font-size:13px }
+  .title { font-size:32px; font-weight:700; letter-spacing:-1px }
+  .subtitle { font-size:18px; fill:#546174 }
+  .eyebrow { font-size:11px; font-weight:700; letter-spacing:.95px; fill:#546174 }
+  .sheet,.module,.cell,.port,.badge,.num,.selected { stroke-width:1 }
+  .cell,.port,.badge,.num { fill:white; stroke:#d7dfe8 }
+  .divider { fill:none; stroke-width:1; stroke-dasharray:4 4 }
+  .section { font-size:21px; font-weight:700; letter-spacing:-.3px }
+  .subhead { font-size:14px; font-weight:700; fill:#38465b }
+  .body,.label,.step,.connector { font-size:12.5px }
+  .label,.step,.note,.connector,.hub,.hubNote,.number,.tag { text-anchor:middle }
+  .note { font-size:12px; fill:#546174 }
+  .step,.number,.tag { font-weight:700 }
+  .number,.tag,.hub { fill:#fff }
+  .number { font-size:13px }
+  .tag { font-size:12px }
+  .edge,.flow,.cycle,.divider { fill:none; stroke-linejoin:round; stroke-linecap:round }
+  .edge { stroke-width:1.45 }
+  .flow { stroke:#344257; stroke-width:1.85 }
+  .cycle { stroke-width:5 }
+  .heading { font-size:17px; font-weight:700; letter-spacing:-.2px }
+  .harness { font-size:24px; font-weight:700; letter-spacing:-.5px }
+  .detail { font-size:13px; fill:#546174 }
+  .role { font-size:19px; font-weight:700; letter-spacing:-.25px }
+  .purpose { font-size:13.6px; fill:#344257 }
+  .hub { font-size:21px; font-weight:700; letter-spacing:-.4px }
+  .hubNote { font-size:10.6px; fill:#e0e6ed }
+  .interface { font-weight:700; font-size:13.4px; letter-spacing:-.16px }
+  .tools { fill:#546174; font-size:11.9px }
+  .context .section,.context .role,.context .step { fill:#ba6a06 }
+  .context .sheet { fill:#fffaf0; stroke:#ebd3a8 }
+  .context .cell,.context .divider { stroke:#dfb166 }
+  .context .module,.context .selected { fill:#fff3d9; stroke:#dfb166 }
+  .context .accent { fill:#d89021 }
+  .context .edge,.context .cycle { stroke:#d89021 }
+  .execution .section,.execution .role,.execution .step { fill:#087d61 }
+  .execution .sheet { fill:#f4fbf8; stroke:#bddfd1 }
+  .execution .cell,.execution .divider { stroke:#83c7b3 }
+  .execution .module,.execution .selected { fill:#e1f6ed; stroke:#83c7b3 }
+  .execution .accent { fill:#189b78 }
+  .execution .edge,.execution .cycle { stroke:#189b78 }
+  .evaluation .section,.evaluation .role,.evaluation .step { fill:#cf4660 }
+  .evaluation .sheet { fill:#fff7f8; stroke:#f1cbd1 }
+  .evaluation .cell,.evaluation .divider { stroke:#ee9daf }
+  .evaluation .module,.evaluation .selected { fill:#ffeaee; stroke:#ee9daf }
+  .evaluation .accent { fill:#df5770 }
+  .evaluation .edge,.evaluation .cycle { stroke:#df5770 }
+  .learning .section,.learning .role,.learning .step { fill:#3863cb }
+  .learning .sheet { fill:#f6f9ff; stroke:#c6d7f4 }
+  .learning .cell,.learning .divider { stroke:#a3bdf2 }
+  .learning .module,.learning .selected { fill:#e8f0ff; stroke:#a3bdf2 }
+  .learning .accent { fill:#4c78df }
+  .learning .edge,.learning .cycle { stroke:#4c78df }
+</style>
+<marker id="context-end" markerWidth="5.6" markerHeight="6" refX="5.6" refY="3.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#d89021" d="M0 0L5.6 3L0 6Z"/></marker>
+<marker id="context-arc" markerWidth="10" markerHeight="12" refX="2" refY="6.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#d89021" d="M0 0L10 6L0 12Z"/></marker>
+<marker id="execution-end" markerWidth="5.6" markerHeight="6" refX="5.6" refY="3.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#189b78" d="M0 0L5.6 3L0 6Z"/></marker>
+<marker id="execution-arc" markerWidth="10" markerHeight="12" refX="2" refY="6.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#189b78" d="M0 0L10 6L0 12Z"/></marker>
+<marker id="evaluation-end" markerWidth="5.6" markerHeight="6" refX="5.6" refY="3.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#df5770" d="M0 0L5.6 3L0 6Z"/></marker>
+<marker id="evaluation-arc" markerWidth="10" markerHeight="12" refX="2" refY="6.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#df5770" d="M0 0L10 6L0 12Z"/></marker>
+<marker id="learning-end" markerWidth="5.6" markerHeight="6" refX="5.6" refY="3.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#4c78df" d="M0 0L5.6 3L0 6Z"/></marker>
+<marker id="learning-arc" markerWidth="10" markerHeight="12" refX="2" refY="6.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#4c78df" d="M0 0L10 6L0 12Z"/></marker>
+<marker id="flow-end" markerWidth="8" markerHeight="8" refX="8" refY="4.0" markerUnits="userSpaceOnUse" orient="auto"><path fill="#344257" d="M0 0L8 4L0 8Z"/></marker>
+</defs>
+<rect width="1200" height="664" fill="white"/>
+<text x="20" y="43" class="title" id="name">RoboUse-RSI</text>
+<text x="252" y="43" class="subtitle" id="subtitle">Infrastructure for Embodied Agents and Self-Improvement</text>
+
+<!-- Context -->
+<g transform="translate(20 68)" class="context" id="context">
+<rect x="0" y="0" width="284" height="280" rx="14" class="sheet"/>
+<rect x="16" y="16" width="4" height="18" rx="2" class="accent"/>
+<text x="29" y="32" class="section">Context</text>
+<text x="16" y="59" class="subhead">History Selection</text>
+<path d="M16 157H268" class="divider"/>
+<text x="16" y="184" class="subhead">Memory Retrieval</text>
+<text x="16" y="88" class="body">Full History</text>
+<text x="16" y="132" class="body">Model Input</text>
+<rect x="96.5" y="71" width="19" height="26" rx="5" class="selected"/>
+<text x="106" y="88" class="step">1</text>
+<rect x="118.5" y="71" width="19" height="26" rx="5" class="num"/>
+<text x="128" y="88" class="label">2</text>
+<rect x="140.5" y="71" width="19" height="26" rx="5" class="num"/>
+<text x="150" y="88" class="label">3</text>
+<rect x="162.5" y="71" width="19" height="26" rx="5" class="selected"/>
+<text x="172" y="88" class="step">4</text>
+<rect x="184.5" y="71" width="19" height="26" rx="5" class="num"/>
+<text x="194" y="88" class="label">5</text>
+<rect x="206.5" y="71" width="19" height="26" rx="5" class="num"/>
+<text x="216" y="88" class="label">6</text>
+<rect x="228.5" y="71" width="19" height="26" rx="5" class="num"/>
+<text x="238" y="88" class="label">7</text>
+<rect x="250.5" y="71" width="19" height="26" rx="5" class="selected"/>
+<text x="260" y="88" class="step">8</text>
+<path d="M106 100v11m-3.5 -4l3.5 4 3.5 -4" class="edge"/>
+<rect x="96.5" y="115" width="19" height="26" rx="5" class="selected"/>
+<text x="106" y="132" class="step">1</text>
+<path d="M172 100v11m-3.5 -4l3.5 4 3.5 -4" class="edge"/>
+<rect x="162.5" y="115" width="19" height="26" rx="5" class="selected"/>
+<text x="172" y="132" class="step">4</text>
+<path d="M260 100v11m-3.5 -4l3.5 4 3.5 -4" class="edge"/>
+<rect x="250.5" y="115" width="19" height="26" rx="5" class="selected"/>
+<text x="260" y="132" class="step">8</text>
+<text x="139" y="132" class="note">...</text>
+<text x="216" y="132" class="note">...</text>
+<rect x="16" y="196" width="134" height="26" rx="8" class="cell"/>
+<text x="83.0" y="213.2" class="label">Global Memory</text>
+<rect x="16" y="240" width="134" height="26" rx="8" class="cell"/>
+<text x="83.0" y="257.2" class="label">Task-Specific Memory</text>
+<rect x="178" y="218" width="90" height="26" rx="8" class="cell"/>
+<text x="223.0" y="235.2" class="label">Model Input</text>
+<path d="M153 209H163V253H153" class="edge"/>
+<path d="M163 231H175" class="edge" marker-end="url(#context-end)"/>
+</g>
+
+<!-- Learning -->
+<g transform="translate(20 364)" class="learning" id="learning">
+<rect x="0" y="0" width="284" height="280" rx="14" class="sheet"/>
+<rect x="16" y="16" width="4" height="18" rx="2" class="accent"/>
+<text x="29" y="32" class="section">Learning</text>
+<text x="16" y="59" class="subhead">Skill Reuse</text>
+<path d="M16 157H268" class="divider"/>
+<text x="16" y="184" class="subhead">Experience Distillation</text>
+<rect x="16" y="71" width="112" height="26" rx="8" class="cell"/>
+<text x="72.0" y="88.2" class="label">Task Feedback</text>
+<rect x="16" y="115" width="112" height="26" rx="8" class="cell"/>
+<text x="72.0" y="132.2" class="label">Load at Test Time</text>
+<rect x="148" y="71" width="120" height="26" rx="8" class="cell"/>
+<text x="208.0" y="88.2" class="label">Update Skill</text>
+<rect x="148" y="115" width="120" height="26" rx="8" class="cell"/>
+<text x="208.0" y="132.2" class="label">Freeze Skill Library</text>
+<path d="M131 84H145" class="edge" marker-end="url(#learning-end)"/>
+<path d="M208 100v12" class="edge" marker-end="url(#learning-end)"/>
+<path d="M145 128H131" class="edge" marker-end="url(#learning-end)"/>
+<rect x="16" y="196" width="112" height="26" rx="8" class="cell"/>
+<text x="72.0" y="213.2" class="label">Execution Log</text>
+<rect x="16" y="240" width="112" height="26" rx="8" class="cell"/>
+<text x="72.0" y="257.2" class="label">Save Skills</text>
+<rect x="148" y="196" width="120" height="26" rx="8" class="cell"/>
+<text x="208.0" y="213.2" class="label">Draft Skill</text>
+<rect x="148" y="240" width="120" height="26" rx="8" class="cell"/>
+<text x="208.0" y="257.2" class="label">Validate</text>
+<path d="M131 209H145" class="edge" marker-end="url(#learning-end)"/>
+<path d="M208 225v12" class="edge" marker-end="url(#learning-end)"/>
+<path d="M145 253H131" class="edge" marker-end="url(#learning-end)"/>
+</g>
+
+<!-- Execution -->
+<g transform="translate(896 68)" class="execution" id="execution">
+<rect x="0" y="0" width="284" height="280" rx="14" class="sheet"/>
+<rect x="16" y="16" width="4" height="18" rx="2" class="accent"/>
+<text x="29" y="32" class="section">Execution</text>
+<text x="16" y="59" class="subhead">Python Session</text>
+<path d="M16 157H268" class="divider"/>
+<text x="16" y="184" class="subhead">Action Check</text>
+<rect x="16" y="71" width="96" height="26" rx="8" class="cell"/>
+<text x="64.0" y="88.2" class="label">Write Code</text>
+<rect x="132" y="71" width="136" height="26" rx="8" class="cell"/>
+<text x="200.0" y="88.2" class="label">Execute Code Cell</text>
+<path d="M115 84H129" class="edge" marker-end="url(#execution-end)"/>
+<path d="M200 100V116H64V100" class="edge" marker-end="url(#execution-end)"/>
+<text x="142" y="138" class="note">Output · Errors · Requested Images</text>
+<rect x="16" y="196" width="110" height="26" rx="8" class="cell"/>
+<text x="71.0" y="213.2" class="label">Propose Action</text>
+<rect x="146" y="196" width="122" height="26" rx="8" class="cell"/>
+<text x="207.0" y="213.2" class="label">Check Constraints</text>
+<rect x="202" y="240" width="66" height="26" rx="8" class="cell"/>
+<text x="235.0" y="257.2" class="label">Execute</text>
+<path d="M129 209H143" class="edge" marker-end="url(#execution-end)"/>
+<path d="M174 225V237H71V225" class="edge" marker-end="url(#execution-end)"/>
+<path d="M235 225V237" class="edge" marker-end="url(#execution-end)"/>
+<text x="255" y="235" class="note">Valid</text>
+<text x="122" y="257" class="note">Invalid · Regenerate</text>
+</g>
+
+<!-- Evaluation -->
+<g transform="translate(896 364)" class="evaluation" id="evaluation">
+<rect x="0" y="0" width="284" height="280" rx="14" class="sheet"/>
+<rect x="16" y="16" width="4" height="18" rx="2" class="accent"/>
+<text x="29" y="32" class="section">Evaluation</text>
+<text x="16" y="59" class="subhead">Failure Detection and Recovery</text>
+<path d="M16 157H268" class="divider"/>
+<text x="16" y="184" class="subhead">Subgoal Verification</text>
+<rect x="16" y="71" width="82" height="26" rx="8" class="cell"/>
+<text x="57.0" y="88.2" class="label">Screen</text>
+<rect x="142" y="71" width="126" height="26" rx="8" class="cell"/>
+<text x="205.0" y="88.2" class="label">Confirm Failure</text>
+<rect x="16" y="115" width="82" height="26" rx="8" class="cell"/>
+<text x="57.0" y="132.2" class="label">Verify Repair</text>
+<rect x="142" y="115" width="126" height="26" rx="8" class="cell"/>
+<text x="205.0" y="132.2" class="label">Repair</text>
+<path d="M101 84H139" class="edge" marker-end="url(#evaluation-end)"/>
+<text x="120" y="78" class="note">risk</text>
+<path d="M205 100V112" class="edge" marker-end="url(#evaluation-end)"/>
+<path d="M139 128H101" class="edge" marker-end="url(#evaluation-end)"/>
+<rect x="16" y="218" width="99" height="26" rx="8" class="cell"/>
+<text x="65.5" y="235.2" class="label">Verify Subgoal</text>
+<rect x="181" y="196" width="87" height="26" rx="8" class="cell"/>
+<text x="224.5" y="213.2" class="label">Next Subgoal</text>
+<rect x="181" y="240" width="87" height="26" rx="8" class="cell"/>
+<text x="224.5" y="257.2" class="label">Recover</text>
+<path d="M118 231H134" class="edge"/>
+<path d="M134 231V209H178" class="edge" marker-end="url(#evaluation-end)"/>
+<path d="M134 231V253H178" class="edge" marker-end="url(#evaluation-end)"/>
+<text x="156" y="203" class="note">pass</text>
+<text x="156" y="247" class="note">fail</text>
+</g>
+
+<!-- Shared framework -->
+<text x="320" y="78" class="eyebrow">SHARED FRAMEWORK</text>
+<rect x="320" y="90" width="560" height="62" rx="14" class="port"/>
+<text x="338" y="115" class="heading">Configuration</text>
+<text x="338" y="136" class="detail">Select Components · Assign Roles · Configure Prompts</text>
+<path d="M600 155V175" class="flow" marker-end="url(#flow-end)"/>
+<g id="harness">
+<rect x="320" y="178" width="560" height="372" rx="16" fill="#f6f8fb" stroke="#a8b4c5" stroke-width="1.2"/>
+<text x="338" y="211" class="harness">Harness</text>
+<text x="338" y="234" class="detail">Planning · Module Calls · Supervision · Handoffs · Recovery</text>
+<rect x="682" y="191" width="180" height="26" rx="13" fill="#263247"/>
+<text x="772" y="208" class="tag">Recursive Self-Improvement</text>
+<g transform="translate(338 254)" class="context">
+<rect x="0" y="0" width="182" height="103" rx="12" class="module"/>
+<text x="14" y="31" class="role">Context</text>
+<circle cx="158" cy="24" r="11" class="accent"/>
+<text x="158" y="28.5" class="number">1</text>
+<text x="14" y="58" class="purpose">Memory · Skills</text>
+<text x="14" y="79" class="purpose">Demonstrations</text>
+</g>
+<g transform="translate(680 254)" class="execution">
+<rect x="0" y="0" width="182" height="103" rx="12" class="module"/>
+<text x="14" y="31" class="role">Execution</text>
+<circle cx="158" cy="24" r="11" class="accent"/>
+<text x="158" y="28.5" class="number">2</text>
+<text x="14" y="58" class="purpose">Actions · Code Cells</text>
+<text x="14" y="79" class="purpose">Learned Policies</text>
+</g>
+<g transform="translate(680 430)" class="evaluation">
+<rect x="0" y="0" width="182" height="103" rx="12" class="module"/>
+<text x="14" y="31" class="role">Evaluation</text>
+<circle cx="158" cy="24" r="11" class="accent"/>
+<text x="158" y="28.5" class="number">3</text>
+<text x="14" y="58" class="purpose">Detection · Verification</text>
+<text x="14" y="79" class="purpose">Failure Analysis</text>
+</g>
+<g transform="translate(338 430)" class="learning">
+<rect x="0" y="0" width="182" height="103" rx="12" class="module"/>
+<text x="14" y="31" class="role">Learning</text>
+<circle cx="158" cy="24" r="11" class="accent"/>
+<text x="158" y="28.5" class="number">4</text>
+<text x="14" y="58" class="purpose">Skill Extraction</text>
+<text x="14" y="79" class="purpose">Policy Adaptation</text>
+</g>
+<path d="M524 299H676" class="flow" marker-end="url(#flow-end)"/>
+<rect x="561.0" y="288" width="78" height="22" rx="11" class="badge"/>
+<text x="600" y="303.3" class="connector">Guidance</text>
+<path d="M771 361V426" class="flow" marker-end="url(#flow-end)"/>
+<rect x="721.0" y="382.5" width="100" height="22" rx="11" class="badge"/>
+<text x="771" y="397.8" class="connector">Observations</text>
+<path d="M676 488H524" class="flow" marker-end="url(#flow-end)"/>
+<rect x="561.0" y="477" width="78" height="22" rx="11" class="badge"/>
+<text x="600" y="492.3" class="connector">Feedback</text>
+<path d="M429 426V361" class="flow" marker-end="url(#flow-end)"/>
+<rect x="385.0" y="382.5" width="88" height="22" rx="11" fill="#263247"/>
+<text x="429" y="397.8" class="tag">Knowledge</text>
+<g transform="translate(600 393.5)" id="agent">
+<circle cx="0" cy="0" r="74" class="port"/>
+<circle cx="0" cy="0" r="50" fill="#263247"/>
+<g class="context">
+<path d="M-59.89 -16.05A62 62 0 0 1 -15.00 -60.16" class="cycle" marker-end="url(#context-arc)"/>
+</g>
+<g class="execution">
+<path d="M16.05 -59.89A62 62 0 0 1 60.16 -15.00" class="cycle" marker-end="url(#execution-arc)"/>
+</g>
+<g class="evaluation">
+<path d="M59.89 16.05A62 62 0 0 1 15.00 60.16" class="cycle" marker-end="url(#evaluation-arc)"/>
+</g>
+<g class="learning">
+<path d="M-16.05 59.89A62 62 0 0 1 -60.16 15.00" class="cycle" marker-end="url(#learning-arc)"/>
+</g>
+<text x="0" y="3" class="hub">Agent</text>
+<text x="0" y="21" class="hubNote">Self-Evolving</text>
+</g>
+</g>
+
+<!-- Shared interfaces -->
+<text x="320" y="572" class="eyebrow">SHARED INTERFACES</text>
+<rect x="320" y="584" width="184" height="60" rx="12" class="port"/>
+<text x="332" y="608" class="interface">LLM / VLM Inference</text>
+<text x="332" y="628" class="tools">Model Responses · Tool Calls</text>
+<rect x="512" y="584" width="172" height="60" rx="12" class="port"/>
+<text x="524" y="608" class="interface">Policy Inference</text>
+<text x="524" y="628" class="tools">Actions · Predictions</text>
+<rect x="692" y="584" width="188" height="60" rx="12" class="port"/>
+<text x="704" y="608" class="interface">Benchmark Environments</text>
+<text x="704" y="628" class="tools">Tasks · Observations</text>
+</svg>
