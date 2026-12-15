@@ -122,7 +122,7 @@ h1 { font-size: clamp(46px,5.45vw,74px); line-height: 1.045; letter-spacing: -.0
 .intro p a { color: #323235; font-weight: 520 }
 .intro p a:hover { text-decoration: underline }
 .hero .actions { margin-top: 32px }
-.resources { display: flex; align-items: center; gap: 24px; margin-top: 29px; color: #57575d; font-size: 14px; font-weight: 500; letter-spacing: -.015em; line-height: 1.5 }
+.resources { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 22px; margin-top: 29px; color: #57575d; font-size: 14px; font-weight: 500; letter-spacing: -.015em; line-height: 1.5 }
 .resource { display: flex; gap: 7px; align-items: center }
 .resource span { font-size: 16px }
 .resource:hover { color: #000; text-decoration: underline; text-underline-offset: 4px }
